@@ -153,5 +153,167 @@
       ]
     },
     "summary": "本期Hacker News热门内容聚焦于人工智能领域的影响与争议，包括对AI工具的性能质疑、恶意模型安全威胁以及AI生成内容的负面溢出效应。此外，科技行业对于数字产品消费权的保护以及工程领域的深度思考也引发了社区的广泛关注。"
+  },
+  "noon": {
+    "time": "2026-11-29 12:19",
+    "stories": [
+      {
+        "id": 50684400,
+        "title": "Attention Kmart shoppers – music played over the store PA",
+        "url": "https://www.attentionshoppers.net/",
+        "domain": "attentionshoppers.net",
+        "score": 47,
+        "descendants": 11,
+        "by": "ChrisArchitect",
+        "tags": [],
+        "summary": "一份汇集并记录了 Kmart 超市公共广播背景音乐的档案项目。"
+      },
+      {
+        "id": 50682659,
+        "title": "PocketBase has moved off GitHub",
+        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+        "domain": "github.com",
+        "score": 246,
+        "descendants": 100,
+        "by": "p2detar",
+        "tags": [
+          "Open Source"
+        ],
+        "summary": "知名后端平台 PocketBase 宣布正式迁移出 GitHub，引发对代码托管平台依赖性的讨论。"
+      },
+      {
+        "id": 50676723,
+        "title": "Audible removes download option for purchased audiobooks",
+        "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+        "domain": "consumerrights.wiki",
+        "score": 1207,
+        "descendants": 458,
+        "by": "DeepLogin",
+        "tags": [],
+        "summary": "Audible 移除了用户购买音频的本地下载选项，引起关于数字内容所有权和消费者权益的激烈争议。"
+      },
+      {
+        "id": 50681616,
+        "title": "Show HN: I made a tiny live replica of SFO",
+        "url": "https://tinysfo.com/",
+        "domain": "tinysfo.com",
+        "score": 353,
+        "descendants": 113,
+        "by": "eiiot",
+        "tags": [
+          "Show HN"
+        ],
+        "summary": "展示一个通过代码构建的旧金山国际机场（SFO）实时运行微缩模型。"
+      },
+      {
+        "id": 50682381,
+        "title": "The importance of understanding what the fuck is going on",
+        "url": "https://blog.jsbarretto.com/post/understanding",
+        "domain": "blog.jsbarretto.com",
+        "score": 201,
+        "descendants": 122,
+        "by": "notfried",
+        "tags": [],
+        "summary": "一篇关于在复杂的技术与工作环境中，理解底层逻辑与全局态势的重要性的文章。"
+      },
+      {
+        "id": 50641990,
+        "title": "Optimizing Rustc's next trait solver",
+        "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+        "domain": "donsz.nl",
+        "score": 24,
+        "descendants": 0,
+        "by": "g0xA52A2A",
+        "tags": [
+          "AI",
+          "Rust"
+        ],
+        "summary": "探讨 Rust 编译器新特质解析器（Trait Solver）的优化技术实践。"
+      },
+      {
+        "id": 50681509,
+        "title": "Gmail \"Send as\" ends January 2027",
+        "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+        "domain": "emailfa.st",
+        "score": 327,
+        "descendants": 197,
+        "by": "tombakerbuilds",
+        "tags": [
+          "AI"
+        ],
+        "summary": "谷歌确认 Gmail 的“代发邮箱（Send as）”功能将于 2027 年 1 月停止支持。"
+      },
+      {
+        "id": 50676390,
+        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "domain": "xinyadu.github.io",
+        "score": 942,
+        "descendants": 365,
+        "by": "abedelez",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "一项关于任务框架设置如何影响 Claude Code 自动化编程表现的初步调研。"
+      },
+      {
+        "id": 50679708,
+        "title": "Computer Disease (2020)",
+        "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+        "domain": "blog.adafruit.com",
+        "score": 218,
+        "descendants": 82,
+        "by": "jvanderbot",
+        "tags": [],
+        "summary": "回顾计算机科学中的“电脑病毒”概念及其在现代数字生态中的演变。"
+      },
+      {
+        "id": 50678901,
+        "title": "Silently degrading the model's capabilities is sabotage",
+        "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+        "domain": "twitter.com",
+        "score": 716,
+        "descendants": 292,
+        "by": "tosh",
+        "tags": [
+          "AI"
+        ],
+        "summary": "批判性讨论 AI 厂商在未明确告知的情况下降低模型能力的现象，将其定义为破坏用户信任的行为。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "attentionshoppers.net",
+          "count": 1
+        },
+        {
+          "domain": "github.com",
+          "count": 1
+        },
+        {
+          "domain": "consumerrights.wiki",
+          "count": 1
+        }
+      ],
+      "avg_score": 428,
+      "max_score": {
+        "title": "Audible removes download option for purchased audiobooks",
+        "score": 1207
+      },
+      "most_discussed": {
+        "title": "Audible removes download option for purchased audiobooks",
+        "comments": 458
+      },
+      "hot_tags": [
+        "AI",
+        "Open Source",
+        "Show HN",
+        "Rust",
+        "Science"
+      ]
+    },
+    "summary": "本期 Hacker News 焦点集中在科技生态的控制权与透明度问题，包括音频所有权、AI 模型能力退化以及主流平台的战略调整。开发者社区则关注软件分发架构的迁移及 AI 工具应用的深度实验与性能优化。"
   }
 }
