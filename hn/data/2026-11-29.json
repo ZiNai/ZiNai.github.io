@@ -315,5 +315,166 @@
       ]
     },
     "summary": "本期 Hacker News 焦点集中在科技生态的控制权与透明度问题，包括音频所有权、AI 模型能力退化以及主流平台的战略调整。开发者社区则关注软件分发架构的迁移及 AI 工具应用的深度实验与性能优化。"
+  },
+  "evening": {
+    "time": "2026-11-29 20:45",
+    "stories": [
+      {
+        "id": 50686688,
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "domain": "github.com",
+        "score": 112,
+        "descendants": 33,
+        "by": "bloopernova",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Google Antigravity ACP代理机制存在配额异常消耗问题，单Token消耗量高达正常值四倍。"
+      },
+      {
+        "id": 50685643,
+        "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+        "url": "https://arxiv.org/abs/2609.37693",
+        "domain": "arxiv.org",
+        "score": 124,
+        "descendants": 41,
+        "by": "peter_d_sherman",
+        "tags": [],
+        "summary": "探讨了不同精度格式在深度学习中的演变，对比了FP64、INT8及FP4/6/8在性能与需求间的权衡。"
+      },
+      {
+        "id": 50686093,
+        "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+        "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+        "domain": "science.org",
+        "score": 194,
+        "descendants": 108,
+        "by": "Alien1Being",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "一位科学家尽管资料齐全仍遭ICE逮捕，揭示了移民身份合规性在学术与现实工作中的复杂困境。"
+      },
+      {
+        "id": 50684400,
+        "title": "Attention Kmart shoppers – music played over the store PA",
+        "url": "https://www.attentionshoppers.net/",
+        "domain": "attentionshoppers.net",
+        "score": 339,
+        "descendants": 91,
+        "by": "ChrisArchitect",
+        "tags": [],
+        "summary": "深入挖掘Kmart商场内曾经播放的背景音乐，勾起读者的怀旧情绪与听觉记忆。"
+      },
+      {
+        "id": 50686078,
+        "title": "Get a Cable Modem Go to Jail (1999)",
+        "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+        "domain": "telecom.csail.mit.edu",
+        "score": 50,
+        "descendants": 8,
+        "by": "romania1",
+        "tags": [
+          "AI"
+        ],
+        "summary": "回顾1999年关于改装有线电视调制解调器所面临的法律诉讼与行业背景。"
+      },
+      {
+        "id": 50652028,
+        "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+        "url": "https://akkartik.name/post/straumli",
+        "domain": "akkartik.name",
+        "score": 25,
+        "descendants": 3,
+        "by": "akkartik",
+        "tags": [],
+        "summary": "重温科幻作家Vernor Vinge发表于1992年的经典文章，探讨技术与人类社会的未来课题。"
+      },
+      {
+        "id": 50629853,
+        "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+        "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+        "domain": "hashbangcode.com",
+        "score": 79,
+        "descendants": 51,
+        "by": "speckx",
+        "tags": [
+          "Open Source"
+        ],
+        "summary": "分析M-Vave FM-1合成器如何通过拥抱开源社区实现商业与技术上的成功。"
+      },
+      {
+        "id": 50683972,
+        "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+        "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+        "domain": "adamgreenough.net",
+        "score": 173,
+        "descendants": 74,
+        "by": "xadz",
+        "tags": [],
+        "summary": "警告称超过半数的WordPress站点仍在使用即将停止安全支持的过期PHP版本，安全隐患严重。"
+      },
+      {
+        "id": 50641990,
+        "title": "Optimizing Rustc's next trait solver",
+        "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+        "domain": "donsz.nl",
+        "score": 160,
+        "descendants": 15,
+        "by": "g0xA52A2A",
+        "tags": [
+          "AI",
+          "Rust"
+        ],
+        "summary": "详细解析Rust编译器针对Trait Solver模块的性能优化路径与技术决策。"
+      },
+      {
+        "id": 50682659,
+        "title": "PocketBase has moved off GitHub",
+        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+        "domain": "github.com",
+        "score": 350,
+        "descendants": 162,
+        "by": "p2detar",
+        "tags": [
+          "Open Source"
+        ],
+        "summary": "后端开发工具PocketBase宣布将代码仓库从GitHub迁移至自有平台，引发社区对平台依赖的讨论。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "arxiv.org",
+          "count": 1
+        },
+        {
+          "domain": "science.org",
+          "count": 1
+        }
+      ],
+      "avg_score": 161,
+      "max_score": {
+        "title": "PocketBase has moved off GitHub",
+        "score": 350
+      },
+      "most_discussed": {
+        "title": "PocketBase has moved off GitHub",
+        "comments": 162
+      },
+      "hot_tags": [
+        "AI",
+        "Open Source",
+        "Science",
+        "Rust"
+      ]
+    },
+    "summary": "今日Hacker News重点关注技术生态变迁与系统性安全风险，涵盖了AI底层算力优化、开源工具迁移趋势以及遗留系统带来的潜在漏洞。同时，社区也对科技界的社会伦理事件及怀旧技术史保持高度关注。"
   }
 }
