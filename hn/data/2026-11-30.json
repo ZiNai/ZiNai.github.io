@@ -1,0 +1,168 @@
+{
+  "morning": {
+    "time": "2026-11-30 03:51",
+    "stories": [
+      {
+        "id": 50690685,
+        "title": "Why I can't sell you a €1 email inbox",
+        "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+        "domain": "jannis.io",
+        "score": 166,
+        "descendants": 55,
+        "by": "amaccuish",
+        "tags": [
+          "AI"
+        ],
+        "summary": "博主深入探讨了经营个人电邮服务在技术、经济与合规性上的现实困境。"
+      },
+      {
+        "id": 50689903,
+        "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+        "url": "https://arxiv.org/abs/2611.27425",
+        "domain": "arxiv.org",
+        "score": 137,
+        "descendants": 53,
+        "by": "hvp1621",
+        "tags": [
+          "Security",
+          "Science"
+        ],
+        "summary": "研究人员提出通过权重空间编程技术，一次性植入并触发多模态大模型的后门。"
+      },
+      {
+        "id": 50689816,
+        "title": "If you want failover to work well, use it often",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "domain": "bencane.com",
+        "score": 129,
+        "descendants": 34,
+        "by": "madflojo",
+        "tags": [
+          "AI"
+        ],
+        "summary": "文章指出故障转移系统若不常被主动触发测试，往往在关键时刻会失效。"
+      },
+      {
+        "id": 50690043,
+        "title": "Nearly 2B credentials exposed in a publicly accessible database",
+        "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+        "domain": "expressvpn.com",
+        "score": 83,
+        "descendants": 37,
+        "by": "basilgohar",
+        "tags": [
+          "Database"
+        ],
+        "summary": "一个公开的数据库因配置错误导致近20亿条用户凭证泄露。"
+      },
+      {
+        "id": 50686688,
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "domain": "github.com",
+        "score": 514,
+        "descendants": 264,
+        "by": "bloopernova",
+        "tags": [
+          "AI"
+        ],
+        "summary": "开发者发现Google自定义AI代理在调用时存在严重的资源消耗冗余问题。"
+      },
+      {
+        "id": 50690694,
+        "title": "A curated selection of Arc-inspired browsers",
+        "url": "https://arclikes.com",
+        "domain": "arclikes.com",
+        "score": 12,
+        "descendants": 2,
+        "by": "lnrd",
+        "tags": [
+          "Web"
+        ],
+        "summary": "精选了一系列受到Arc浏览器界面风格启发的新兴浏览器项目。"
+      },
+      {
+        "id": 50687448,
+        "title": "Borland's DOS compilers, rebuilt from their own binaries",
+        "url": "https://github.com/abedegno/borland-reborn",
+        "domain": "github.com",
+        "score": 161,
+        "descendants": 64,
+        "by": "frostbyte7",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "开发者通过逆向工程和重构，成功让Borland的经典DOS编译器在现代环境下运行。"
+      },
+      {
+        "id": 50690687,
+        "title": "Show HN: Flat fee inference limited by speed, not tokens",
+        "url": "https://wideband.dev/app?promo=HACKERNEWS",
+        "domain": "wideband.dev",
+        "score": 13,
+        "descendants": 2,
+        "by": "valliveeti",
+        "tags": [
+          "AI",
+          "Show HN"
+        ],
+        "summary": "展示了一种基于速度而非Token数量计费的AI模型推理方案。"
+      },
+      {
+        "id": 50689469,
+        "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+        "url": "https://bbenchoff.com/pages/Salesforce.html",
+        "domain": "bbenchoff.com",
+        "score": 43,
+        "descendants": 17,
+        "by": "wanderingjew",
+        "tags": [],
+        "summary": "详述了如何通过改造Freescale开发板，将其伪装并运行Macintosh系统。"
+      },
+      {
+        "id": 50678242,
+        "title": "An exhaustive review of design tool hover areas",
+        "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+        "domain": "tldraw.dev",
+        "score": 128,
+        "descendants": 11,
+        "by": "bpierre",
+        "tags": [],
+        "summary": "深入分析了UI设计中Hover交互区域的精确定义及其对用户体验的影响。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "jannis.io",
+          "count": 1
+        },
+        {
+          "domain": "arxiv.org",
+          "count": 1
+        }
+      ],
+      "avg_score": 139,
+      "max_score": {
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "score": 514
+      },
+      "most_discussed": {
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "comments": 264
+      },
+      "hot_tags": [
+        "AI",
+        "Security",
+        "Science",
+        "Database",
+        "Web"
+      ]
+    },
+    "summary": "本期Hacker News关注焦点集中在底层技术与工程实践，涵盖了AI安全与性能瓶颈、系统架构设计以及复古计算领域的硬核研究。此外，网络安全漏洞披露和Web工具创新也引起了开发者社区的广泛讨论。"
+  }
+}
