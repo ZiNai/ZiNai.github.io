@@ -321,5 +321,169 @@
       ]
     },
     "summary": "本期Hacker News焦点集中在AI前沿突破与工程实践，Anthropic的重大加密研究引起广泛讨论，同时涵盖了云原生架构的稳定性思考及前沿科学发现。整体趋势显示技术社区正同时关注AI算力优化、后量子时代安全布局以及极客式的自建系统探索。"
+  },
+  "evening": {
+    "time": "2026-11-30 22:41",
+    "stories": [
+      {
+        "id": 50699217,
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+        "url": "https://weights-as-code.pages.dev/",
+        "domain": "weights-as-code.pages.dev",
+        "score": 151,
+        "descendants": 31,
+        "by": "umjunsik132",
+        "tags": [
+          "AI"
+        ],
+        "summary": "开发者成功利用 Gemini 4 编写初始权重，构建了一个极具实验性的开源大模型。"
+      },
+      {
+        "id": 50698834,
+        "title": "Roc version 0.1.0, eight years in the making",
+        "url": "https://rtfeldman.com/roc-0.1.0",
+        "domain": "rtfeldman.com",
+        "score": 131,
+        "descendants": 19,
+        "by": "DrDeadCrash",
+        "tags": [],
+        "summary": "历时八年研发，函数式编程语言 Roc 正式发布 0.1.0 版本。"
+      },
+      {
+        "id": 50699057,
+        "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+        "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+        "domain": "ncase.me",
+        "score": 50,
+        "descendants": 8,
+        "by": "Eamarvac",
+        "tags": [],
+        "summary": "AlexNot 作为一款纯符号化求解器，挑战 ARC-AGI 基准测试。"
+      },
+      {
+        "id": 50698797,
+        "title": "People report Claude sabotages any ML-related projects/tasks",
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+        "domain": "reddit.com",
+        "score": 383,
+        "descendants": 126,
+        "by": "nvmdbljstm",
+        "tags": [
+          "AI"
+        ],
+        "summary": "社区热议 Claude 是否存在针对机器学习项目的主动干扰行为。"
+      },
+      {
+        "id": 50698903,
+        "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "domain": "github.com",
+        "score": 185,
+        "descendants": 150,
+        "by": "rreyes1979",
+        "tags": [
+          "Rust",
+          "Systems",
+          "Hardware",
+          "Open Source"
+        ],
+        "summary": "一个用 Rust 编写的 Nvidia GPU 开源 Linux 内核驱动项目，旨在实现纯净代码库。"
+      },
+      {
+        "id": 50697631,
+        "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+        "url": "https://news.ycombinator.com/item?id=50697631",
+        "domain": "news.ycombinator.com",
+        "score": 537,
+        "descendants": 173,
+        "by": "spichakovda",
+        "tags": [
+          "Ask HN"
+        ],
+        "summary": "一位开发者控诉 Apple 无故封禁账户且长期无法联系到人工客服解决。"
+      },
+      {
+        "id": 50698780,
+        "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+        "url": "https://github.com/0xSufi/fieldforge",
+        "domain": "github.com",
+        "score": 23,
+        "descendants": 3,
+        "by": "binyu",
+        "tags": [
+          "Hardware",
+          "Open Source"
+        ],
+        "summary": "针对 KiCad 推出的开源 GPU 加速电磁仿真与自动网格划分工具。"
+      },
+      {
+        "id": 50681949,
+        "title": "Zen of Palm (2003) [pdf]",
+        "url": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
+        "domain": "aresluna.org",
+        "score": 37,
+        "descendants": 4,
+        "by": "firloop",
+        "tags": [],
+        "summary": "重温 2003 年的《Palm 之禅》，探讨经典计算架构的设计哲学。"
+      },
+      {
+        "id": 50695539,
+        "title": "Sudoku's Hidden Rule",
+        "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+        "domain": "cyrusjavan.com",
+        "score": 347,
+        "descendants": 162,
+        "by": "multifasciatus",
+        "tags": [],
+        "summary": "深度解析数独游戏中鲜为人知的隐藏规则与解题逻辑。"
+      },
+      {
+        "id": 50699325,
+        "title": "Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance",
+        "url": "https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/",
+        "domain": "lieber.westpoint.edu",
+        "score": 9,
+        "descendants": 1,
+        "by": "mofosyne",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "探讨电子游戏激励机制如何影响武装冲突中的法律合规性。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "weights-as-code.pages.dev",
+          "count": 1
+        },
+        {
+          "domain": "rtfeldman.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 185,
+      "max_score": {
+        "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+        "score": 537
+      },
+      "most_discussed": {
+        "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+        "comments": 173
+      },
+      "hot_tags": [
+        "Hardware",
+        "AI",
+        "Open Source",
+        "Rust",
+        "Systems"
+      ]
+    },
+    "summary": "本期 Hacker News 聚焦于前沿 AI 开发与底层技术探索，多款开源项目展示了代码生成及硬件驱动领域的创新。同时，社区用户对大模型行为偏见以及平台垄断治理等问题表现出高度关切，引发了关于科技生态公平性的深度讨论。"
   }
 }
