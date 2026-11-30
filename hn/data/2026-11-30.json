@@ -164,5 +164,162 @@
       ]
     },
     "summary": "本期Hacker News关注焦点集中在底层技术与工程实践，涵盖了AI安全与性能瓶颈、系统架构设计以及复古计算领域的硬核研究。此外，网络安全漏洞披露和Web工具创新也引起了开发者社区的广泛讨论。"
+  },
+  "noon": {
+    "time": "2026-11-30 12:52",
+    "stories": [
+      {
+        "id": 50695539,
+        "title": "Sudoku's Hidden Rule",
+        "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+        "domain": "cyrusjavan.com",
+        "score": 29,
+        "descendants": 6,
+        "by": "multifasciatus",
+        "tags": [],
+        "summary": "深入解析数独游戏中鲜为人知的逻辑规则与解题技巧。"
+      },
+      {
+        "id": 50693649,
+        "title": "Claude and I found a dwarf planet candidate",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "domain": "joshuawolk.com",
+        "score": 226,
+        "descendants": 101,
+        "by": "nhatcher",
+        "tags": [
+          "AI"
+        ],
+        "summary": "论述系统故障转移机制的可靠性：唯有频繁触发才能确保其在关键时刻有效工作。"
+      },
+      {
+        "id": 50693569,
+        "title": "Post-Quantum Encryption Adoption",
+        "url": "https://radar.cloudflare.com/post-quantum",
+        "domain": "radar.cloudflare.com",
+        "score": 162,
+        "descendants": 66,
+        "by": "mfiguiere",
+        "tags": [
+          "Security",
+          "Science"
+        ],
+        "summary": "Cloudflare技术博客探讨后量子加密技术在当前互联网生态中的应用与普及进程。"
+      },
+      {
+        "id": 50691466,
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+        "domain": "twitter.com",
+        "score": 324,
+        "descendants": 283,
+        "by": "bifftastic",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Anthropic团队在理论密码分析领域取得重大突破，引发社区热议。"
+      },
+      {
+        "id": 50689816,
+        "title": "If you want failover to work well, use it often",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "domain": "bencane.com",
+        "score": 339,
+        "descendants": 85,
+        "by": "madflojo",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 50693623,
+        "title": "Cyanobacterium can adapt to simulated Martian conditions",
+        "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+        "domain": "bioengineer.org",
+        "score": 66,
+        "descendants": 17,
+        "by": "hackthemack",
+        "tags": [],
+        "summary": "研究表明蓝藻菌具备在模拟火星极端环境下生存与适应的能力。"
+      },
+      {
+        "id": 50694426,
+        "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+        "url": "https://arxiv.org/abs/2611.33896",
+        "domain": "arxiv.org",
+        "score": 59,
+        "descendants": 9,
+        "by": "ComputedCamp995",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "AI领域新论文提出一种在保持输出质量前提下将文本生成速度提升7.5倍的方法。"
+      },
+      {
+        "id": 50693617,
+        "title": "Self-hosted software development factory",
+        "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+        "domain": "kudmitry.com",
+        "score": 79,
+        "descendants": 37,
+        "by": "ingve",
+        "tags": [],
+        "summary": "探讨如何从零构建一套属于自己的软件开发自动化工厂。"
+      },
+      {
+        "id": 50669096,
+        "title": "How to Brew Solar Powered Coffee",
+        "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
+        "domain": "solar.lowtechmagazine.com",
+        "score": 35,
+        "descendants": 20,
+        "by": "Sir_Twist",
+        "tags": [],
+        "summary": "低科技杂志分享如何利用太阳能热力技术进行咖啡冲煮的实验方案。"
+      },
+      {
+        "id": 50693315,
+        "title": "Banned from Google?",
+        "url": "https://bannedfromgoogle.com/",
+        "domain": "bannedfromgoogle.com",
+        "score": 385,
+        "descendants": 177,
+        "by": "ondas",
+        "tags": [],
+        "summary": "讨论关于用户被Google封禁账号后所面临的生存困境与申诉挑战。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "cyrusjavan.com",
+          "count": 1
+        },
+        {
+          "domain": "joshuawolk.com",
+          "count": 1
+        },
+        {
+          "domain": "radar.cloudflare.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 170,
+      "max_score": {
+        "title": "Banned from Google?",
+        "score": 385
+      },
+      "most_discussed": {
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "comments": 283
+      },
+      "hot_tags": [
+        "AI",
+        "Science",
+        "Security"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中在AI前沿突破与工程实践，Anthropic的重大加密研究引起广泛讨论，同时涵盖了云原生架构的稳定性思考及前沿科学发现。整体趋势显示技术社区正同时关注AI算力优化、后量子时代安全布局以及极客式的自建系统探索。"
   }
 }
