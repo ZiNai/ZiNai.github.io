@@ -1,0 +1,158 @@
+{
+  "morning": {
+    "time": "2026-12-02 06:01",
+    "stories": [
+      {
+        "id": 50718402,
+        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "domain": "aboutamazon.com",
+        "score": 584,
+        "descendants": 261,
+        "by": "mtw14",
+        "tags": [
+          "AI"
+        ],
+        "summary": "亚马逊发布Ergo模型，旨在提供一种高效率且经济的开源权重AI模型解决方案。"
+      },
+      {
+        "id": 50698717,
+        "title": "Advent of Code 2026",
+        "url": "https://adventofcode.com/",
+        "domain": "adventofcode.com",
+        "score": 227,
+        "descendants": 460,
+        "by": "saisundar",
+        "tags": [],
+        "summary": "Advent of Code 2026 编程挑战赛正式开启，吸引开发者探索算法解题。"
+      },
+      {
+        "id": 50719485,
+        "title": "ATProto's private data protocol is now in beta",
+        "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+        "domain": "atproto.com",
+        "score": 124,
+        "descendants": 43,
+        "by": "pfraze",
+        "tags": [],
+        "summary": "ATProto协议的私有数据功能进入测试阶段，旨在增强去中心化社交网络的数据隐私控制。"
+      },
+      {
+        "id": 50717444,
+        "title": "Ty 1.0: Fast Python type checker and language server",
+        "url": "https://astral.sh/blog/ty-1.0",
+        "domain": "astral.sh",
+        "score": 310,
+        "descendants": 75,
+        "by": "burntsushi",
+        "tags": [
+          "Python"
+        ],
+        "summary": "Ty 1.0版本发布，作为一款高性能的Python类型检查器与语言服务器，提升开发效能。"
+      },
+      {
+        "id": 50720975,
+        "title": "GTA 6 and the Weaponization of Copyright",
+        "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+        "domain": "blog.dera.page",
+        "score": 71,
+        "descendants": 48,
+        "by": "Mubelotix",
+        "tags": [],
+        "summary": "探讨GTA 6发行背景下版权法如何被滥用，引发关于数字内容保护与创作者权益的讨论。"
+      },
+      {
+        "id": 50721272,
+        "title": "15% of Black Friday and Cyber Monday Deals Were Fake",
+        "url": "https://pricelasso.com/blog/black-friday-cyber-monday-fake-deals",
+        "domain": "pricelasso.com",
+        "score": 15,
+        "descendants": 2,
+        "by": "bashevis",
+        "tags": [],
+        "summary": "研究报告指出黑五与网购星期一期间存在大量虚假折扣，提醒消费者警惕电商促销陷阱。"
+      },
+      {
+        "id": 50717029,
+        "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+        "domain": "requesty.ai",
+        "score": 280,
+        "descendants": 120,
+        "by": "danvdb",
+        "tags": [
+          "AI"
+        ],
+        "summary": "对比Claude与GPT的提示词缓存机制，深入剖析调用频率与停顿对计算成本的影响。"
+      },
+      {
+        "id": 50717614,
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "domain": "blog.google",
+        "score": 135,
+        "descendants": 29,
+        "by": "carlesonielfa",
+        "tags": [
+          "Science"
+        ],
+        "summary": "谷歌推出的CellGemma模型利用AI预测细胞响应，旨在加速癌症治疗与药物研发进程。"
+      },
+      {
+        "id": 50716305,
+        "title": "Cryptopocalypse",
+        "url": "https://www.argmin.net/p/cryptopocalypse",
+        "domain": "argmin.net",
+        "score": 384,
+        "descendants": 222,
+        "by": "_delirium",
+        "tags": [],
+        "summary": "深入分析加密协议面临的安全威胁与潜在风险，探讨现代数字基础设施的脆弱性。"
+      },
+      {
+        "id": 50687515,
+        "title": "TCP/IP over the air with LinHT",
+        "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+        "domain": "m17project.org",
+        "score": 81,
+        "descendants": 11,
+        "by": "otto-mate",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍如何通过LinHT项目实现无线电波上的TCP/IP通信，推动无线通信协议的创新应用。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "aboutamazon.com",
+          "count": 1
+        },
+        {
+          "domain": "adventofcode.com",
+          "count": 1
+        },
+        {
+          "domain": "atproto.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 221,
+      "max_score": {
+        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+        "score": 584
+      },
+      "most_discussed": {
+        "title": "Advent of Code 2026",
+        "comments": 460
+      },
+      "hot_tags": [
+        "AI",
+        "Python",
+        "Science"
+      ]
+    },
+    "summary": "本期Hacker News聚焦于前沿AI技术的迭代与实践，包括亚马逊的新型轻量模型及缓存优化方案，同时涵盖了网络协议升级、网络安全警告及开源工具的最新进展。开发者社区对Python生态工具的演进及行业内的版权争议表现出浓厚兴趣。"
+  }
+}
