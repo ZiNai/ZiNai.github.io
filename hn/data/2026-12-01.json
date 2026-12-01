@@ -168,5 +168,162 @@
       ]
     },
     "summary": "本期Hacker News焦点高度集中在AI领域的新发现与安全议题，特别是围绕加密算法漏洞及大模型技术的最新进展。同时，开源硬件驱动、网络安全漏洞利用及趣味性编程挑战也受到了社区的广泛关注。"
+  },
+  "evening": {
+    "time": "2026-12-01 20:44",
+    "stories": [
+      {
+        "id": 50712373,
+        "title": "Bob's Company",
+        "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+        "domain": "lucumr.pocoo.org",
+        "score": 206,
+        "descendants": 116,
+        "by": "BerislavLopac",
+        "tags": [],
+        "summary": "探讨了关于鲍勃公司（Bob's Company）的企业运营与技术视角。"
+      },
+      {
+        "id": 50713581,
+        "title": "Show HN: A GUI for polishing the text your coding agent writes",
+        "url": "https://draftmux.raine.dev/",
+        "domain": "draftmux.raine.dev",
+        "score": 23,
+        "descendants": 7,
+        "by": "rane",
+        "tags": [
+          "Show HN"
+        ],
+        "summary": "一个用于优化 AI 编程助手所生成文本的图形用户界面工具。"
+      },
+      {
+        "id": 50713966,
+        "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+        "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+        "domain": "lkml.iu.edu",
+        "score": 17,
+        "descendants": 3,
+        "by": "gpi",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Linux 内核邮件列表讨论，旨在修复 Squashfs 文件系统中与 AI 相关的代码及风格问题。"
+      },
+      {
+        "id": 50713737,
+        "title": "Baggins End",
+        "url": "https://www.bagginsend.net/",
+        "domain": "bagginsend.net",
+        "score": 14,
+        "descendants": 5,
+        "by": "tosh",
+        "tags": [],
+        "summary": "介绍关于 Baggins End 的建筑或社区项目背景。"
+      },
+      {
+        "id": 50707834,
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "url": "https://cirg.org/statements/1/",
+        "domain": "cirg.org",
+        "score": 705,
+        "descendants": 352,
+        "by": "nwcs",
+        "tags": [
+          "AI"
+        ],
+        "summary": "深度解析 Anthropic 关于格点密码学（Lattice Cryptography）安全性的相关研究发现。"
+      },
+      {
+        "id": 50707866,
+        "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+        "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+        "domain": "mediaplaynews.com",
+        "score": 490,
+        "descendants": 344,
+        "by": "kartik147",
+        "tags": [],
+        "summary": "百思买（Best Buy）决定重新在门店货架上销售 4K UHD 蓝光光盘。"
+      },
+      {
+        "id": 50710269,
+        "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+        "url": "https://blog.cloudflare.com/open-clairic/",
+        "domain": "blog.cloudflare.com",
+        "score": 204,
+        "descendants": 43,
+        "by": "reddmachine",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Cloudflare 宣布将其 Clairic System One 提取模型转为开放权重模式。"
+      },
+      {
+        "id": 50712416,
+        "title": "Hetzner Inference API",
+        "url": "https://www.hetzner.com/ai/inference-api/",
+        "domain": "hetzner.com",
+        "score": 263,
+        "descendants": 95,
+        "by": "PaoloBarbolini",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Hetzner 推出了针对 AI 推理任务的 API 服务。"
+      },
+      {
+        "id": 50709211,
+        "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+        "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+        "domain": "health.clevelandclinic.org",
+        "score": 207,
+        "descendants": 118,
+        "by": "illidan1000",
+        "tags": [],
+        "summary": "科学研究指出红发基因突变可能与人体对麻醉药物产生耐药性有关。"
+      },
+      {
+        "id": 50705136,
+        "title": "CrowdGPT – A Collaboratively Trained AI",
+        "url": "https://www.crowdgpt.net/",
+        "domain": "crowdgpt.net",
+        "score": 503,
+        "descendants": 193,
+        "by": "Vxtzq",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍一种名为 CrowdGPT 的协作式 AI 训练方法。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "lucumr.pocoo.org",
+          "count": 1
+        },
+        {
+          "domain": "draftmux.raine.dev",
+          "count": 1
+        },
+        {
+          "domain": "lkml.iu.edu",
+          "count": 1
+        }
+      ],
+      "avg_score": 263,
+      "max_score": {
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "score": 705
+      },
+      "most_discussed": {
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "comments": 352
+      },
+      "hot_tags": [
+        "AI",
+        "Show HN"
+      ]
+    },
+    "summary": "本期 Hacker News 焦点集中在 AI 技术与基础设施的演进，包括 AI 模型的开源化、推理服务部署以及 AI 对技术栈的深度整合。与此同时，生物学研究与复古科技消费趋势（如实体媒体回归）也引发了社区的广泛讨论。"
   }
 }
