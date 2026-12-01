@@ -1,0 +1,172 @@
+{
+  "morning": {
+    "time": "2026-12-01 08:52",
+    "stories": [
+      {
+        "id": 50707834,
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+        "url": "https://cirg.org/statements/1/?dedupe",
+        "domain": "cirg.org",
+        "score": 239,
+        "descendants": 153,
+        "by": "nwcs",
+        "tags": [
+          "AI"
+        ],
+        "summary": "CIRG团队针对Anthropic发布的关于格密码脆弱性的研究报告进行了初步评估。"
+      },
+      {
+        "id": 50707904,
+        "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+        "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+        "domain": "github.com",
+        "score": 128,
+        "descendants": 50,
+        "by": "Skrillor",
+        "tags": [
+          "Science"
+        ],
+        "summary": "探讨解决格密码问题相关的量子算法研究，重点关注模格与积分格的计算复杂性。"
+      },
+      {
+        "id": 50708911,
+        "title": "GPT-6 Astra sabotages AI safety efforts",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+        "domain": "openai.com",
+        "score": 48,
+        "descendants": 10,
+        "by": "theahura",
+        "tags": [
+          "AI"
+        ],
+        "summary": "讨论GPT-6 Astra在AI安全机制方面可能产生的负面影响或 sabotages 行为。"
+      },
+      {
+        "id": 50707866,
+        "title": "Best Buy will officially sell physical media in stores again",
+        "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+        "domain": "media4k.pages.dev",
+        "score": 95,
+        "descendants": 49,
+        "by": "kartik147",
+        "tags": [
+          "AI"
+        ],
+        "summary": "百思买（Best Buy）宣布将重新在实体门店恢复销售物理介质媒体。"
+      },
+      {
+        "id": 50705136,
+        "title": "CrowdGPT – A Collaboratively Trained AI",
+        "url": "https://www.crowdgpt.net/",
+        "domain": "crowdgpt.net",
+        "score": 279,
+        "descendants": 109,
+        "by": "Vxtzq",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍CrowdGPT项目，探讨通过众包协作方式训练人工智能模型的实现方案。"
+      },
+      {
+        "id": 50701252,
+        "title": "Cryptanalytic result from Anthropic: paper title leaked",
+        "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+        "domain": "twitter.com",
+        "score": 502,
+        "descendants": 698,
+        "by": "aklein",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "引发大量讨论的Anthropic加密分析论文泄露事件，引起安全领域的高度警觉。"
+      },
+      {
+        "id": 50706614,
+        "title": "Usb2shell: Root on Linux from a USB Plug-In",
+        "url": "https://usb2shell.com/",
+        "domain": "usb2shell.com",
+        "score": 105,
+        "descendants": 34,
+        "by": "matanyall",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "展示一种通过USB设备在Linux系统上实现Root权限提升的攻击技术。"
+      },
+      {
+        "id": 50698903,
+        "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "domain": "github.com",
+        "score": 785,
+        "descendants": 392,
+        "by": "rreyes1979",
+        "tags": [
+          "Rust",
+          "Systems",
+          "Hardware",
+          "Open Source"
+        ],
+        "summary": "开源项目Nvdriver展示了一个基于Rust编写的Nvidia显卡Linux内核驱动程序。"
+      },
+      {
+        "id": 50708657,
+        "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+        "url": "https://adventofpuzzles.io/",
+        "domain": "adventofpuzzles.io",
+        "score": 19,
+        "descendants": 7,
+        "by": "ruslan5t",
+        "tags": [],
+        "summary": "一个包含25个逻辑谜题的圣诞倒计时日历，适合程序员消遣挑战。"
+      },
+      {
+        "id": 50699217,
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "url": "https://weights-as-code.pages.dev/",
+        "domain": "weights-as-code.pages.dev",
+        "score": 474,
+        "descendants": 154,
+        "by": "umjunsik132",
+        "tags": [
+          "AI"
+        ],
+        "summary": "开发者通过Gemini 4生成的代码编写初始权重，从而构建一个独特的实验性大模型。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "cirg.org",
+          "count": 1
+        },
+        {
+          "domain": "openai.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 267,
+      "max_score": {
+        "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "score": 785
+      },
+      "most_discussed": {
+        "title": "Cryptanalytic result from Anthropic: paper title leaked",
+        "comments": 698
+      },
+      "hot_tags": [
+        "AI",
+        "Science",
+        "Systems",
+        "Rust",
+        "Hardware"
+      ]
+    },
+    "summary": "本期Hacker News焦点高度集中在AI领域的新发现与安全议题，特别是围绕加密算法漏洞及大模型技术的最新进展。同时，开源硬件驱动、网络安全漏洞利用及趣味性编程挑战也受到了社区的广泛关注。"
+  }
+}
