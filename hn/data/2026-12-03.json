@@ -1,0 +1,164 @@
+{
+  "morning": {
+    "time": "2026-12-03 02:54",
+    "stories": [
+      {
+        "id": 50730738,
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "domain": "nsa.gov",
+        "score": 789,
+        "descendants": 515,
+        "by": "intunderflow",
+        "tags": [
+          "Science"
+        ],
+        "summary": "NSA发布紧急指南，敦促各机构立即向后量子加密标准过渡以抵御未来算力威胁。"
+      },
+      {
+        "id": 50732864,
+        "title": "The end of freelance web development",
+        "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+        "domain": "marcarea.com",
+        "score": 48,
+        "descendants": 15,
+        "by": "vishnugupta",
+        "tags": [
+          "Web"
+        ],
+        "summary": "探讨AI工具普及后，传统自由职业网页开发者面临的市场生存危机。"
+      },
+      {
+        "id": 50732761,
+        "title": "Subminute CI",
+        "url": "https://engineering.moab.com/posts/subminute-ci/",
+        "domain": "engineering.moab.com",
+        "score": 62,
+        "descendants": 19,
+        "by": "tamentis",
+        "tags": [],
+        "summary": "分享如何构建能够将持续集成（CI）流程缩短至分钟级的高效工程实践。"
+      },
+      {
+        "id": 50716606,
+        "title": "Ask HN: Who is hiring? (December 2026)",
+        "url": "https://news.ycombinator.com/item?id=50716606",
+        "domain": "news.ycombinator.com",
+        "score": 71,
+        "descendants": 157,
+        "by": "whoishiring",
+        "tags": [
+          "Ask HN"
+        ],
+        "summary": "Y Combinator 社区发布的2026年12月招聘汇总帖，供求职者寻找机遇。"
+      },
+      {
+        "id": 50726701,
+        "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+        "url": "https://deepmind.google/models/gemma/cellgemma/",
+        "domain": "deepmind.google",
+        "score": 511,
+        "descendants": 106,
+        "by": "estebandalelr",
+        "tags": [
+          "AI"
+        ],
+        "summary": "DeepMind推出CellGemma模型，利用AI加速癌症治疗药物的研发发现。"
+      },
+      {
+        "id": 50731215,
+        "title": "Finding faster quantum algorithms with agents and formal verification",
+        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+        "domain": "deepmind.google",
+        "score": 51,
+        "descendants": 9,
+        "by": "rbanffy",
+        "tags": [
+          "Science"
+        ],
+        "summary": "介绍如何通过智能体与形式化验证技术，寻找比现有方案更快的量子算法。"
+      },
+      {
+        "id": 50730556,
+        "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+        "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+        "domain": "nextplatform.com",
+        "score": 59,
+        "descendants": 147,
+        "by": "jonbaer",
+        "tags": [
+          "Hardware",
+          "Science"
+        ]
+      },
+      {
+        "id": 50733552,
+        "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+        "url": "https://8e9f.github.io/amber_eye/",
+        "domain": "8e9f.github.io",
+        "score": 9,
+        "descendants": 0,
+        "by": "gcmeplz",
+        "tags": [],
+        "summary": "展示一个已达到顶尖竞技水平的《杀戮尖塔》（Slay the Spire）游戏引擎项目。"
+      },
+      {
+        "id": 50733106,
+        "title": "Kagi Us-East4 Outage",
+        "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+        "domain": "status.kagi.com",
+        "score": 33,
+        "descendants": 2,
+        "by": "natebc",
+        "tags": [],
+        "summary": "Kagi搜索服务报告其Us-East4区域发生的服务器中断故障情况。"
+      },
+      {
+        "id": 50728302,
+        "title": "Don't Trust People Who Talk Like This",
+        "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+        "domain": "honest-broker.com",
+        "score": 699,
+        "descendants": 330,
+        "by": "baud147258",
+        "tags": [
+          "Rust"
+        ],
+        "summary": "深度分析为何某些特定的说话方式和话术容易降低他人的信任感。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "deepmind.google",
+          "count": 2
+        },
+        {
+          "domain": "nsa.gov",
+          "count": 1
+        },
+        {
+          "domain": "marcarea.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 233,
+      "max_score": {
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "score": 789
+      },
+      "most_discussed": {
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "comments": 515
+      },
+      "hot_tags": [
+        "Science",
+        "Web",
+        "Ask HN",
+        "AI",
+        "Hardware"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中在量子计算的现实应用与安全挑战上，NSA与DeepMind分别就后量子密码过渡及量子算法发现提出了前沿方案。同时，科技行业正在探讨AI对自由职业的结构性影响，以及卫星数据中心等科幻级基建带来的技术讨论。"
+  }
+}
