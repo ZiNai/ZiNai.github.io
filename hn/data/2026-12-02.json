@@ -154,5 +154,164 @@
       ]
     },
     "summary": "本期Hacker News聚焦于前沿AI技术的迭代与实践，包括亚马逊的新型轻量模型及缓存优化方案，同时涵盖了网络协议升级、网络安全警告及开源工具的最新进展。开发者社区对Python生态工具的演进及行业内的版权争议表现出浓厚兴趣。"
+  },
+  "evening": {
+    "time": "2026-12-02 17:59",
+    "stories": [
+      {
+        "id": 50726701,
+        "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+        "url": "https://deepmind.google/models/gemma/cellgemma/",
+        "domain": "deepmind.google",
+        "score": 88,
+        "descendants": 15,
+        "by": "estebandalelr",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Google DeepMind推出CellGemma模型，旨在加速癌症新疗法的研发进程。"
+      },
+      {
+        "id": 50718402,
+        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "domain": "aboutamazon.com",
+        "score": 1473,
+        "descendants": 594,
+        "by": "mtw14",
+        "tags": [
+          "AI"
+        ],
+        "summary": "亚马逊发布Ergo模型，通过高效与高性价比的特性进一步丰富开源权重模型库。"
+      },
+      {
+        "id": 50724017,
+        "title": "Code-driven AI illustrations are more useful than images from image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "domain": "simonwillison.net",
+        "score": 217,
+        "descendants": 116,
+        "by": "gmays",
+        "tags": [
+          "AI"
+        ],
+        "summary": "探讨为何通过代码生成的AI插图在实用性和控制力上优于传统的图像生成模型。"
+      },
+      {
+        "id": 50724771,
+        "title": "TinyGo 0.45.0",
+        "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+        "domain": "github.com",
+        "score": 154,
+        "descendants": 14,
+        "by": "iaaan",
+        "tags": [],
+        "summary": "TinyGo发布0.45.0版本，持续优化微控制器与WebAssembly环境下的Go语言开发体验。"
+      },
+      {
+        "id": 50724381,
+        "title": "OpenMono: The open-source mono font",
+        "url": "https://openmono.com/",
+        "domain": "openmono.com",
+        "score": 175,
+        "descendants": 55,
+        "by": "hn-aarvin",
+        "tags": [
+          "Open Source"
+        ],
+        "summary": "介绍一款专为程序员设计的全新开源等宽字体OpenMono，兼顾易读性与现代感。"
+      },
+      {
+        "id": 50690049,
+        "title": "Paprika Powers This Village in Serbia",
+        "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+        "domain": "nytimes.com",
+        "score": 53,
+        "descendants": 14,
+        "by": "mooreds",
+        "tags": [],
+        "summary": "讲述了塞尔维亚一个村庄如何利用当地特产红椒产业支撑社区经济的生动故事。"
+      },
+      {
+        "id": 50698717,
+        "title": "Advent of Code 2026",
+        "url": "https://adventofcode.com/",
+        "domain": "adventofcode.com",
+        "score": 533,
+        "descendants": 588,
+        "by": "saisundar",
+        "tags": [],
+        "summary": "年度编程解谜盛事Advent of Code 2026正式开启，吸引开发者挑战各类算法难题。"
+      },
+      {
+        "id": 50726147,
+        "title": "Minimal dark mode styles for Hacker News",
+        "url": "https://antonz.org/hn-dark-mode/",
+        "domain": "antonz.org",
+        "score": 35,
+        "descendants": 18,
+        "by": "ingve",
+        "tags": [
+          "Security"
+        ],
+        "summary": "分享了一套专为Hacker News设计的极简深色模式样式表，提升网页阅读体验。"
+      },
+      {
+        "id": 50720734,
+        "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+        "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+        "domain": "today.ucsd.edu",
+        "score": 266,
+        "descendants": 94,
+        "by": "gmays",
+        "tags": [],
+        "summary": "研究人员借助在线游戏玩家的协作，成功识别出与炎症性肠病相关的特定细菌。"
+      },
+      {
+        "id": 50717444,
+        "title": "Ty 1.0: Fast Python type checker and language server",
+        "url": "https://astral.sh/blog/ty-1.0",
+        "domain": "astral.sh",
+        "score": 592,
+        "descendants": 137,
+        "by": "burntsushi",
+        "tags": [
+          "Python"
+        ],
+        "summary": "Astral发布Ty 1.0，这是一个主打极致性能的Python类型检查器及语言服务器。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "deepmind.google",
+          "count": 1
+        },
+        {
+          "domain": "aboutamazon.com",
+          "count": 1
+        },
+        {
+          "domain": "simonwillison.net",
+          "count": 1
+        }
+      ],
+      "avg_score": 359,
+      "max_score": {
+        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+        "score": 1473
+      },
+      "most_discussed": {
+        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+        "comments": 594
+      },
+      "hot_tags": [
+        "AI",
+        "Open Source",
+        "Security",
+        "Python"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中在AI模型与工具的最新进展，包括深度学习在生物医学领域的突破以及代码驱动的AI创作新趋势。同时，社区对高性能编程工具（如TinyGo、Ty）及开源设计资源保持高度关注，技术与科学应用的跨界创新依然是讨论核心。"
   }
 }
