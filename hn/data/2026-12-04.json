@@ -1,0 +1,164 @@
+{
+  "morning": {
+    "time": "2026-12-04 06:36",
+    "stories": [
+      {
+        "id": 50749376,
+        "title": "Prelude 9B open European model",
+        "url": "https://openeurollm.eu/blog/prelude-announcement",
+        "domain": "openeurollm.eu",
+        "score": 650,
+        "descendants": 161,
+        "by": "magru",
+        "tags": [
+          "AI"
+        ],
+        "summary": "欧洲发布全新 9B 参数开源模型 Prelude，强调本土研发与合规性。"
+      },
+      {
+        "id": 50752383,
+        "title": "Redmond WA Police secretly implemented AI mass surveillance",
+        "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+        "domain": "eastsidewatch.com",
+        "score": 135,
+        "descendants": 96,
+        "by": "outcome",
+        "tags": [
+          "AI"
+        ],
+        "summary": "调查揭露华盛顿州雷德蒙市警方在未公开情况下实施了大规模 AI 监控系统。"
+      },
+      {
+        "id": 50751083,
+        "title": "NixOS 26.11",
+        "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+        "domain": "nixos.org",
+        "score": 252,
+        "descendants": 99,
+        "by": "lostmsu",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "NixOS 26.11 版本正式发布，带来了系统配置与包管理的新改进。"
+      },
+      {
+        "id": 50751970,
+        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+        "domain": "axel-labs.com",
+        "score": 73,
+        "descendants": 17,
+        "by": "bobbitybobob",
+        "tags": [],
+        "summary": "技术演示：通过优化手段在单张 RTX 4090 显卡上运行 748B 大规模模型。"
+      },
+      {
+        "id": 50748168,
+        "title": "How Far Behind Are Open-Weight Models?",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "domain": "sebastianraschka.com",
+        "score": 431,
+        "descendants": 349,
+        "by": "ModelForge",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 50749139,
+        "title": "Rex is now available to everyone",
+        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "domain": "superlogical.com",
+        "score": 509,
+        "descendants": 197,
+        "by": "kylebarron",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Rex 平台正式向公众开放，标志着该生产力或逻辑工具进入大规模推广阶段。"
+      },
+      {
+        "id": 50750276,
+        "title": "Post-quantum key exchange in Tailscale v1.106",
+        "url": "https://tailscale.com/blog/pqc-key-exchange",
+        "domain": "tailscale.com",
+        "score": 222,
+        "descendants": 36,
+        "by": "tatersolid",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "Tailscale v1.106 更新引入抗量子密钥交换机制，增强网络通信的未来安全性。"
+      },
+      {
+        "id": 50748433,
+        "title": "Laravel for COBOL",
+        "url": "https://github.com/pihedy/laravel-cobol",
+        "domain": "github.com",
+        "score": 336,
+        "descendants": 110,
+        "by": "choult",
+        "tags": [],
+        "summary": "探讨将 Laravel 的现代开发框架理念引入 COBOL 这一老旧语言生态的可行性。"
+      },
+      {
+        "id": 50751763,
+        "title": "Vitalik Buterin: How to hard-fork to save most funds in a quantum emergency (2024)",
+        "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+        "domain": "ethresear.ch",
+        "score": 89,
+        "descendants": 22,
+        "by": "olaird25",
+        "tags": [
+          "Science"
+        ],
+        "summary": "Vitalik Buterin 分享了在量子计算威胁下如何通过硬分叉手段保护用户资产的应急方案。"
+      },
+      {
+        "id": 50752861,
+        "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+        "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+        "domain": "wojciechkulik.pl",
+        "score": 34,
+        "descendants": 16,
+        "by": "latexr",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "作者批评 macOS 27.3 新增的无障碍权限警告机制过于繁琐且设计不合理。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "openeurollm.eu",
+          "count": 1
+        },
+        {
+          "domain": "eastsidewatch.com",
+          "count": 1
+        },
+        {
+          "domain": "nixos.org",
+          "count": 1
+        }
+      ],
+      "avg_score": 273,
+      "max_score": {
+        "title": "Prelude 9B open European model",
+        "score": 650
+      },
+      "most_discussed": {
+        "title": "How Far Behind Are Open-Weight Models?",
+        "comments": 349
+      },
+      "hot_tags": [
+        "AI",
+        "Systems",
+        "Science"
+      ]
+    },
+    "summary": "本期 Hacker News 聚焦于 AI 技术的最新进展与社会议题，包括开源大模型更新、算力优化及 AI 监控引发的隐私担忧。同时，社区对操作系统更新、网络安全协议演进以及编程语言生态的跨界整合保持高度关注。"
+  }
+}
