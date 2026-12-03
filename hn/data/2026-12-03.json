@@ -160,5 +160,165 @@
       ]
     },
     "summary": "本期Hacker News焦点集中在量子计算的现实应用与安全挑战上，NSA与DeepMind分别就后量子密码过渡及量子算法发现提出了前沿方案。同时，科技行业正在探讨AI对自由职业的结构性影响，以及卫星数据中心等科幻级基建带来的技术讨论。"
+  },
+  "noon": {
+    "time": "2026-12-03 11:15",
+    "stories": [
+      {
+        "id": 50730738,
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "domain": "nsa.gov",
+        "score": 1705,
+        "descendants": 886,
+        "by": "intunderflow",
+        "tags": [
+          "Science"
+        ],
+        "summary": "美国国家安全局（NSA）发布紧急建议，敦促各机构立即启动向后量子加密算法的过渡以防御未来威胁。"
+      },
+      {
+        "id": 50736464,
+        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "domain": "lists.zx2c4.com",
+        "score": 521,
+        "descendants": 127,
+        "by": "cpach",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "WireGuard 项目负责人讨论了 PQC 协议集成及 WireGuard v2 的演进路径与 AI 技术的新进展。"
+      },
+      {
+        "id": 50734452,
+        "title": "What to Make of the NSA Advisory",
+        "url": "https://words.filippo.io/nsa-advisory/",
+        "domain": "words.filippo.io",
+        "score": 609,
+        "descendants": 186,
+        "by": "jvdheyden",
+        "tags": [],
+        "summary": "Filippo Valsorda 深入解读了 NSA 发布的加密转型指南，分析了其在现实世界部署中的技术难点与实施建议。"
+      },
+      {
+        "id": 50732864,
+        "title": "The end of freelance web development",
+        "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+        "domain": "marcarea.com",
+        "score": 387,
+        "descendants": 356,
+        "by": "vishnugupta",
+        "tags": [
+          "Web"
+        ],
+        "summary": "作者探讨了 AI 等自动化工具对传统自由职业网页开发市场的冲击，反思了行业的发展前景。"
+      },
+      {
+        "id": 50705804,
+        "title": "The E-ink Computing Challenge",
+        "url": "https://riddle.press/the-e-ink-computing-challenge/",
+        "domain": "riddle.press",
+        "score": 40,
+        "descendants": 8,
+        "by": "wilabroard",
+        "tags": [],
+        "summary": "探讨如何利用电子墨水屏（E-ink）技术构建低功耗计算设备，激发极客们的硬件创意。"
+      },
+      {
+        "id": 50730556,
+        "title": "Nvidia partners with SpaceX to launch datacenters into space",
+        "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+        "domain": "nextplatform.com",
+        "score": 343,
+        "descendants": 1013,
+        "by": "jonbaer",
+        "tags": [
+          "Hardware",
+          "Science"
+        ],
+        "summary": "英伟达与 SpaceX 达成合作，计划将高性能数据中心部署至太空环境以提升处理效率。"
+      },
+      {
+        "id": 50719276,
+        "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+        "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+        "domain": "jalopnik.com",
+        "score": 159,
+        "descendants": 204,
+        "by": "NaOH",
+        "tags": [],
+        "summary": "解析密歇根左转（Michigan Left）交通设计如何通过独特的道路规划有效降低路口左转事故率。"
+      },
+      {
+        "id": 50736864,
+        "title": "After a year of tinkering, my factory is finally running smoothly",
+        "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+        "domain": "twitter.com",
+        "score": 102,
+        "descendants": 173,
+        "by": "flimp",
+        "tags": [],
+        "summary": "一位创客分享了过去一年里调试工厂流程的经验，探讨将数字化运维引入小型制造的挑战与收获。"
+      },
+      {
+        "id": 50733552,
+        "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+        "url": "https://8e9f.github.io/amber_eye/",
+        "domain": "8e9f.github.io",
+        "score": 193,
+        "descendants": 91,
+        "by": "gcmeplz",
+        "tags": [],
+        "summary": "介绍一个旨在挑战《杀戮尖塔》顶尖玩家水平的 AI 引擎开发过程及技术思路。"
+      },
+      {
+        "id": 50733624,
+        "title": "Zig gets improved float parser/formatter",
+        "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+        "domain": "codeberg.org",
+        "score": 182,
+        "descendants": 46,
+        "by": "Retro_Dev",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "Zig 语言通过改进浮点数解析与格式化算法，进一步提升了其作为高性能系统级编程语言的精确度与性能。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "nsa.gov",
+          "count": 1
+        },
+        {
+          "domain": "lists.zx2c4.com",
+          "count": 1
+        },
+        {
+          "domain": "words.filippo.io",
+          "count": 1
+        }
+      ],
+      "avg_score": 424,
+      "max_score": {
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "score": 1705
+      },
+      "most_discussed": {
+        "title": "Nvidia partners with SpaceX to launch datacenters into space",
+        "comments": 1013
+      },
+      "hot_tags": [
+        "Science",
+        "AI",
+        "Web",
+        "Hardware",
+        "Systems"
+      ]
+    },
+    "summary": "本期 Hacker News 焦点集中在后量子密码学（PQC）的转型及其对未来网络安全协议的深远影响。与此同时，技术社区也在关注 AI 驱动下的行业变革，以及从工业制造到基础设施设计等垂直领域的创新与挑战。"
   }
 }
