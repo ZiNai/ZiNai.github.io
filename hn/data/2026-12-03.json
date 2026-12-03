@@ -320,5 +320,155 @@
       ]
     },
     "summary": "本期 Hacker News 焦点集中在后量子密码学（PQC）的转型及其对未来网络安全协议的深远影响。与此同时，技术社区也在关注 AI 驱动下的行业变革，以及从工业制造到基础设施设计等垂直领域的创新与挑战。"
+  },
+  "evening": {
+    "time": "2026-12-03 22:22",
+    "stories": [
+      {
+        "id": 50744748,
+        "title": "Stop It. Just Stop It",
+        "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+        "domain": "science.org",
+        "score": 462,
+        "descendants": 203,
+        "by": "surprisetalk",
+        "tags": []
+      },
+      {
+        "id": 50744609,
+        "title": "Cloudflare will be fully post-quantum in 2027",
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "domain": "blog.cloudflare.com",
+        "score": 249,
+        "descendants": 134,
+        "by": "jupenur",
+        "tags": [
+          "Science"
+        ]
+      },
+      {
+        "id": 50745164,
+        "title": "All Software Sucks",
+        "url": "https://harmful.cat-v.org/software/",
+        "domain": "harmful.cat-v.org",
+        "score": 41,
+        "descendants": 20,
+        "by": "archargelod",
+        "tags": []
+      },
+      {
+        "id": 50744619,
+        "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+        "url": "https://github.com/hyscaler/HyScribe",
+        "domain": "github.com",
+        "score": 39,
+        "descendants": 26,
+        "by": "Sid_Lmao",
+        "tags": [
+          "Rust",
+          "Show HN"
+        ]
+      },
+      {
+        "id": 50730738,
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "domain": "nsa.gov",
+        "score": 2461,
+        "descendants": 1198,
+        "by": "intunderflow",
+        "tags": [
+          "Science"
+        ]
+      },
+      {
+        "id": 50742477,
+        "title": "Anatomy of an AI Kill Chain",
+        "url": "https://ai-killchain.airwars.org",
+        "domain": "ai-killchain.airwars.org",
+        "score": 345,
+        "descendants": 247,
+        "by": "tastyface",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 50743564,
+        "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+        "url": "https://data.yappman.com/shelf-price-index/",
+        "domain": "data.yappman.com",
+        "score": 63,
+        "descendants": 42,
+        "by": "yappman",
+        "tags": []
+      },
+      {
+        "id": 50745210,
+        "title": "Transferring Human Thoughts into Qwen",
+        "url": "https://ruxytrace.com/research/thought-transfer/",
+        "domain": "ruxytrace.com",
+        "score": 22,
+        "descendants": 4,
+        "by": "pioborgelt",
+        "tags": []
+      },
+      {
+        "id": 50745275,
+        "title": "Workers' share of economic pie has slid to less than 50%",
+        "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+        "domain": "wsj.com",
+        "score": 59,
+        "descendants": 23,
+        "by": "ceejayoz",
+        "tags": []
+      },
+      {
+        "id": 50742379,
+        "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+        "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+        "domain": "github.com",
+        "score": 130,
+        "descendants": 39,
+        "by": "nonadhocproblem",
+        "tags": [
+          "Systems",
+          "Show HN"
+        ]
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "science.org",
+          "count": 1
+        },
+        {
+          "domain": "blog.cloudflare.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 387,
+      "max_score": {
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "score": 2461
+      },
+      "most_discussed": {
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "comments": 1198
+      },
+      "hot_tags": [
+        "Science",
+        "Show HN",
+        "Rust",
+        "AI",
+        "Systems"
+      ]
+    },
+    "summary": ""
   }
 }
