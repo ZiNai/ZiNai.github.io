@@ -316,5 +316,166 @@
       ]
     },
     "summary": "本期Hacker News焦点高度集中在AI模型与后量子密码学领域，展示了从大模型推理优化、开源模型性能演进到网络安全加密标准的快速迭代。同时，开发者社区对职业路径转换及古老语言与现代框架结合的跨界实验保持高度关注。"
+  },
+  "evening": {
+    "time": "2026-12-04 19:52",
+    "stories": [
+      {
+        "id": 50758376,
+        "title": "How I almost found the eMudhra d=4 Private Key",
+        "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+        "domain": "blog.hboeck.de",
+        "score": 111,
+        "descendants": 24,
+        "by": "hannob",
+        "tags": [],
+        "summary": "作者分享了其在研究过程中几乎发现eMudhra私钥的加密安全分析过程。"
+      },
+      {
+        "id": 50758542,
+        "title": "An OS with no threads: The Actor Model",
+        "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+        "domain": "timdbg.com",
+        "score": 64,
+        "descendants": 13,
+        "by": "ingve",
+        "tags": [
+          "AI",
+          "Systems"
+        ],
+        "summary": "探讨一种完全抛弃线程模型，转而采用Actor模型设计的操作系统架构。"
+      },
+      {
+        "id": 50756729,
+        "title": "Keeping HTTPS Connections Safe in Chrome",
+        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+        "domain": "blog.google",
+        "score": 290,
+        "descendants": 157,
+        "by": "arwt",
+        "tags": [
+          "Web"
+        ],
+        "summary": "谷歌官方介绍了Chrome浏览器为增强HTTPS连接安全性所采取的关键技术举措。"
+      },
+      {
+        "id": 50757548,
+        "title": "Avoiding embarrassment is getting expensive",
+        "url": "https://tornikeo.com/avoiding-embarrassment/",
+        "domain": "tornikeo.com",
+        "score": 115,
+        "descendants": 62,
+        "by": "tornikeo",
+        "tags": [],
+        "summary": "讨论在现代社会中，为了维持形象而付出的高昂心理与经济成本。"
+      },
+      {
+        "id": 50754860,
+        "title": "I quit big tech to build with AI",
+        "url": "https://drawsolve.com/blog/building-with-ai",
+        "domain": "drawsolve.com",
+        "score": 638,
+        "descendants": 309,
+        "by": "James_Stryker_D",
+        "tags": [
+          "AI"
+        ],
+        "summary": "一位资深工程师离开大厂，投身于独立构建AI应用后的心路历程与实践。"
+      },
+      {
+        "id": 50757517,
+        "title": "Intellectual Debt After Generative AI",
+        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "domain": "noemamag.com",
+        "score": 199,
+        "descendants": 174,
+        "by": "theanonymousone",
+        "tags": [
+          "AI",
+          "Hardware"
+        ],
+        "summary": "分析生成式AI时代下，人类面临的知识习得挑战与所谓的“智识债务”。"
+      },
+      {
+        "id": 50748168,
+        "title": "How far behind are open-weight models?",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "domain": "sebastianraschka.com",
+        "score": 686,
+        "descendants": 550,
+        "by": "ModelForge",
+        "tags": [
+          "AI"
+        ],
+        "summary": "深入对比分析当前开源模型与闭源模型在性能和技术上的差距。"
+      },
+      {
+        "id": 50749139,
+        "title": "Rex is now available to everyone",
+        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "domain": "superlogical.com",
+        "score": 906,
+        "descendants": 303,
+        "by": "kylebarron",
+        "tags": [
+          "AI"
+        ],
+        "summary": "正式宣布AI开发工具Rex面向公众全面开放使用。"
+      },
+      {
+        "id": 50756380,
+        "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+        "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+        "domain": "github.com",
+        "score": 103,
+        "descendants": 3,
+        "by": "FiderHi",
+        "tags": [],
+        "summary": "Memtest86+ v9.10版本更新，主要增加了对多插槽服务器NUMA架构的支持。"
+      },
+      {
+        "id": 50751970,
+        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+        "domain": "axel-labs.com",
+        "score": 347,
+        "descendants": 78,
+        "by": "bobbitybobob",
+        "tags": [],
+        "summary": "展示如何在单张RTX 4090显卡上运行未经修改的大型DeepSeek模型。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "blog.hboeck.de",
+          "count": 1
+        },
+        {
+          "domain": "timdbg.com",
+          "count": 1
+        },
+        {
+          "domain": "blog.google",
+          "count": 1
+        }
+      ],
+      "avg_score": 346,
+      "max_score": {
+        "title": "Rex is now available to everyone",
+        "score": 906
+      },
+      "most_discussed": {
+        "title": "How far behind are open-weight models?",
+        "comments": 550
+      },
+      "hot_tags": [
+        "AI",
+        "Systems",
+        "Web",
+        "Hardware"
+      ]
+    },
+    "summary": "本期Hacker News焦点高度集中在AI领域，涵盖了从大模型推理优化、开源权重现状到AI对智识影响的深入探讨。此外，技术社区还关注了信息安全漏洞分析、操作系统底层架构及高性能计算相关的工程实践。"
   }
 }
