@@ -1,0 +1,164 @@
+{
+  "morning": {
+    "time": "2026-12-05 04:14",
+    "stories": [
+      {
+        "id": 50762585,
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html",
+        "domain": "an.dywa.ng",
+        "score": 499,
+        "descendants": 328,
+        "by": "cbeuw",
+        "tags": [
+          "AI",
+          "Database"
+        ],
+        "summary": "讨论AI是否重新发现了NSA自2015年起便已掌握的某种加密攻击手段。"
+      },
+      {
+        "id": 50764475,
+        "title": "Claude still falls for old jailbreak exploits",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "domain": "spectrum.ieee.org",
+        "score": 144,
+        "descendants": 59,
+        "by": "speckx",
+        "tags": [
+          "AI"
+        ],
+        "summary": "指出Claude大模型在应对已知的旧式越狱攻击时依然显得脆弱。"
+      },
+      {
+        "id": 50764364,
+        "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+        "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+        "domain": "oaklandside.org",
+        "score": 96,
+        "descendants": 23,
+        "by": "gnabgib",
+        "tags": [],
+        "summary": "一起严重的卡车事故摧毁了珍稀书籍，彻底改变了奥克兰一名藏书者的未来。"
+      },
+      {
+        "id": 50762368,
+        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "url": "https://cleanyour.tv",
+        "domain": "cleanyour.tv",
+        "score": 228,
+        "descendants": 95,
+        "by": "kls0e",
+        "tags": [],
+        "summary": "一款旨在移除Android TV和Google TV内置广告与冗余应用的开源工具。"
+      },
+      {
+        "id": 50764602,
+        "title": "Our next chapter: Thunderbird Technologies Corporation",
+        "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+        "domain": "blog.thunderbird.net",
+        "score": 70,
+        "descendants": 15,
+        "by": "abraham",
+        "tags": [],
+        "summary": "Thunderbird宣布成立独立科技公司，开启发展新篇章。"
+      },
+      {
+        "id": 50763626,
+        "title": "Icewind Dale",
+        "url": "https://www.filfre.net/2026/12/icewind-dale/",
+        "domain": "filfre.net",
+        "score": 115,
+        "descendants": 68,
+        "by": "doppp",
+        "tags": [],
+        "summary": "对经典游戏《冰风谷》的历史回顾与深度解析。"
+      },
+      {
+        "id": 50764816,
+        "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+        "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+        "domain": "blog.darlinghq.org",
+        "score": 51,
+        "descendants": 6,
+        "by": "LubosD",
+        "tags": [
+          "Web",
+          "Systems"
+        ],
+        "summary": "探讨Darling项目在支持Steam、WebKit及Mac OS 9兼容性方面的技术进展。"
+      },
+      {
+        "id": 50762625,
+        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+        "url": "https://github.com/weavon/weavon",
+        "domain": "github.com",
+        "score": 134,
+        "descendants": 59,
+        "by": "deyvium",
+        "tags": [
+          "Rust",
+          "Show HN"
+        ],
+        "summary": "一个用Rust编写的高性能文档转换工具，旨在替代Pandoc并实现无TeX的PDF生成。"
+      },
+      {
+        "id": 50764235,
+        "title": "Into which trinitarian heresy hath ye fallen?",
+        "url": "https://blesswrong.com",
+        "domain": "blesswrong.com",
+        "score": 136,
+        "descendants": 85,
+        "by": "rachelshu",
+        "tags": [],
+        "summary": "一篇探讨三位一体论异端概念及其历史神学内涵的文章。"
+      },
+      {
+        "id": 50765708,
+        "title": "C64 3D first person game written in assembly by an LLM",
+        "url": "https://github.com/needlestack/lest-c64",
+        "domain": "github.com",
+        "score": 14,
+        "descendants": 1,
+        "by": "cyril-crutches",
+        "tags": [
+          "AI",
+          "Systems"
+        ],
+        "summary": "展示一个完全由大语言模型编写的Commodore 64汇编语言3D游戏。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "an.dywa.ng",
+          "count": 1
+        },
+        {
+          "domain": "spectrum.ieee.org",
+          "count": 1
+        }
+      ],
+      "avg_score": 149,
+      "max_score": {
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "score": 499
+      },
+      "most_discussed": {
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "comments": 328
+      },
+      "hot_tags": [
+        "AI",
+        "Systems",
+        "Database",
+        "Web",
+        "Rust"
+      ]
+    },
+    "summary": "今日Hacker News重点关注AI技术的伦理与安全挑战，包括其在加密领域的影响及防御机制的缺陷。同时，技术社区对复古计算、开源工具优化以及深度的数字文化史表现出持续的浓厚兴趣。"
+  }
+}
