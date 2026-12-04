@@ -160,5 +160,161 @@
       ]
     },
     "summary": "本期 Hacker News 聚焦于 AI 技术的最新进展与社会议题，包括开源大模型更新、算力优化及 AI 监控引发的隐私担忧。同时，社区对操作系统更新、网络安全协议演进以及编程语言生态的跨界整合保持高度关注。"
+  },
+  "noon": {
+    "time": "2026-12-04 12:52",
+    "stories": [
+      {
+        "id": 50756380,
+        "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+        "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+        "domain": "github.com",
+        "score": 17,
+        "descendants": 0,
+        "by": "FiderHi",
+        "tags": [],
+        "summary": "Memtest86 v9.10更新，正式加入对多插槽服务器NUMA架构的支持。"
+      },
+      {
+        "id": 50754860,
+        "title": "I quit big tech to build with AI",
+        "url": "https://drawsolve.com/blog/building-with-ai",
+        "domain": "drawsolve.com",
+        "score": 286,
+        "descendants": 173,
+        "by": "James_Stryker_D",
+        "tags": [
+          "AI"
+        ],
+        "summary": "作者分享从大厂离职并投入AI产品构建的个人心得与职业思考。"
+      },
+      {
+        "id": 50755448,
+        "title": "Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "domain": "huggingface.co",
+        "score": 332,
+        "descendants": 65,
+        "by": "Philpax",
+        "tags": [],
+        "summary": "介绍Qwen4-35B-A3B模型，展示其架构设计与性能表现。"
+      },
+      {
+        "id": 50751970,
+        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+        "domain": "axel-labs.com",
+        "score": 266,
+        "descendants": 54,
+        "by": "bobbitybobob",
+        "tags": [],
+        "summary": "技术演示如何在单张RTX 4090显卡上运行未修改的DeepSeek-v4.1-Flash大模型。"
+      },
+      {
+        "id": 50748168,
+        "title": "How far behind are open-weight models?",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "domain": "sebastianraschka.com",
+        "score": 582,
+        "descendants": 466,
+        "by": "ModelForge",
+        "tags": [
+          "AI"
+        ],
+        "summary": "深度分析开源权重模型与顶尖闭源模型之间的技术差距与发展现状。"
+      },
+      {
+        "id": 50749139,
+        "title": "Rex is now available to everyone",
+        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "domain": "superlogical.com",
+        "score": 745,
+        "descendants": 257,
+        "by": "kylebarron",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Rex平台正式向公众开放，详细说明其功能与应用前景。"
+      },
+      {
+        "id": 50750276,
+        "title": "Post-quantum key exchange in Tailscale v1.106",
+        "url": "https://tailscale.com/blog/pqc-key-exchange",
+        "domain": "tailscale.com",
+        "score": 364,
+        "descendants": 63,
+        "by": "tatersolid",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "Tailscale v1.106版本更新，引入抗量子计算的密钥交换协议。"
+      },
+      {
+        "id": 50744609,
+        "title": "Cloudflare will be fully post-quantum in 2027",
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "domain": "blog.cloudflare.com",
+        "score": 792,
+        "descendants": 416,
+        "by": "jupenur",
+        "tags": [
+          "Science"
+        ],
+        "summary": "Cloudflare宣布其网络基础设施将在2027年前全面升级至抗量子加密标准。"
+      },
+      {
+        "id": 50755775,
+        "title": "Qwen4 35B A3B – Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+        "domain": "artificialanalysis.ai",
+        "score": 10,
+        "descendants": 1,
+        "by": "cobychapple",
+        "tags": [],
+        "summary": "Artificial Analysis平台对Qwen4 35B A3B模型的基准性能评测报告。"
+      },
+      {
+        "id": 50748433,
+        "title": "Laravel for COBOL",
+        "url": "https://github.com/pihedy/laravel-cobol",
+        "domain": "github.com",
+        "score": 406,
+        "descendants": 126,
+        "by": "choult",
+        "tags": [],
+        "summary": "一项将现代Laravel框架思想引入COBOL语言的实验性项目。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "drawsolve.com",
+          "count": 1
+        },
+        {
+          "domain": "huggingface.co",
+          "count": 1
+        }
+      ],
+      "avg_score": 380,
+      "max_score": {
+        "title": "Cloudflare will be fully post-quantum in 2027",
+        "score": 792
+      },
+      "most_discussed": {
+        "title": "How far behind are open-weight models?",
+        "comments": 466
+      },
+      "hot_tags": [
+        "AI",
+        "Science"
+      ]
+    },
+    "summary": "本期Hacker News焦点高度集中在AI模型与后量子密码学领域，展示了从大模型推理优化、开源模型性能演进到网络安全加密标准的快速迭代。同时，开发者社区对职业路径转换及古老语言与现代框架结合的跨界实验保持高度关注。"
   }
 }
