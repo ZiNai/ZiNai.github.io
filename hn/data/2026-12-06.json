@@ -1,0 +1,157 @@
+{
+  "morning": {
+    "time": "2026-12-06 03:48",
+    "stories": [
+      {
+        "id": 50775641,
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "domain": "anthropic.com",
+        "score": 405,
+        "descendants": 356,
+        "by": "aghuang",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Anthropic与OpenAI针对近期密码学研究进展发表联合声明。"
+      },
+      {
+        "id": 50776787,
+        "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+        "url": "https://dreamstation.systems/personal/dkimdebian.html",
+        "domain": "dreamstation.systems",
+        "score": 31,
+        "descendants": 0,
+        "by": "robinpie",
+        "tags": [
+          "Security"
+        ],
+        "summary": "探讨DKIM协议发布时机及其与CVE-2008-0166安全漏洞的历史关联。"
+      },
+      {
+        "id": 50772977,
+        "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+        "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+        "domain": "github.com",
+        "score": 424,
+        "descendants": 213,
+        "by": "throw0101d",
+        "tags": [],
+        "summary": "OpenSSH正式宣布将默认生成的密钥类型更改为ECDSA NISTP384。"
+      },
+      {
+        "id": 50774578,
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe/",
+        "domain": "mistral.ai",
+        "score": 171,
+        "descendants": 61,
+        "by": "doener",
+        "tags": [],
+        "summary": "Mistral推出名为Vibe的编码智能体，旨在提升复杂代码库的开发效率。"
+      },
+      {
+        "id": 50770970,
+        "title": "Google Play Integrity locks out alternative operating systems",
+        "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+        "domain": "consumerrights.wiki",
+        "score": 672,
+        "descendants": 305,
+        "by": "DeepLogin",
+        "tags": [],
+        "summary": "分析Google Play Integrity API如何通过锁定机制限制第三方替代操作系统。"
+      },
+      {
+        "id": 50773224,
+        "title": "Why not rewrite ESLint in Rust?",
+        "url": "https://github.com/eslint/eslint/discussions/21626",
+        "domain": "github.com",
+        "score": 167,
+        "descendants": 162,
+        "by": "ksec",
+        "tags": [
+          "Rust"
+        ],
+        "summary": "探讨将ESLint用Rust语言重写以提升性能的技术可行性与必要性。"
+      },
+      {
+        "id": 50773827,
+        "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+        "url": "https://rlvrbook.com/",
+        "domain": "rlvrbook.com",
+        "score": 68,
+        "descendants": 3,
+        "by": "jonbaer",
+        "tags": [],
+        "summary": "在线电子书《基于可验证奖励的强化学习》探讨了强化学习的最新进展。"
+      },
+      {
+        "id": 50773867,
+        "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+        "domain": "journals.sagepub.com",
+        "score": 66,
+        "descendants": 19,
+        "by": "rbanffy",
+        "tags": [
+          "AI",
+          "Security"
+        ],
+        "summary": "深度解析AI驱动下的诈骗经济模式以及消费者的脆弱性问题。"
+      },
+      {
+        "id": 50772881,
+        "title": "OpenEMR Electronic Health Record Platform Under Siege",
+        "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+        "domain": "vulncheck.com",
+        "score": 98,
+        "descendants": 31,
+        "by": "ersinesen",
+        "tags": [],
+        "summary": "医疗电子记录平台OpenEMR正面临严重的安全威胁与攻击。"
+      },
+      {
+        "id": 50775795,
+        "title": "Yes, P-256 is probably cooked",
+        "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+        "domain": "int08h.com",
+        "score": 14,
+        "descendants": 1,
+        "by": "int08h",
+        "tags": [],
+        "summary": "技术分析认为P-256椭圆曲线加密标准目前已面临重大安全隐患。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "anthropic.com",
+          "count": 1
+        },
+        {
+          "domain": "dreamstation.systems",
+          "count": 1
+        }
+      ],
+      "avg_score": 212,
+      "max_score": {
+        "title": "Google Play Integrity locks out alternative operating systems",
+        "score": 672
+      },
+      "most_discussed": {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "comments": 356
+      },
+      "hot_tags": [
+        "AI",
+        "Security",
+        "Rust"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中在网络安全与加密技术的变迁，涵盖了从OpenSSH密钥标准更新到密码学漏洞引发的行业讨论。同时，AI领域持续升温，涉及编码智能体开发、大模型辅助决策以及针对AI诈骗经济的学术研究。"
+  }
+}
