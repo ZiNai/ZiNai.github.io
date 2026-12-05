@@ -160,5 +160,168 @@
       ]
     },
     "summary": "今日Hacker News重点关注AI技术的伦理与安全挑战，包括其在加密领域的影响及防御机制的缺陷。同时，技术社区对复古计算、开源工具优化以及深度的数字文化史表现出持续的浓厚兴趣。"
+  },
+  "noon": {
+    "time": "2026-12-05 12:58",
+    "stories": [
+      {
+        "id": 50768834,
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
+        "domain": "echo.ls",
+        "score": 356,
+        "descendants": 147,
+        "by": "maplet",
+        "tags": [
+          "AI"
+        ],
+        "summary": "用户发现OpenAI Dot在未经指令的情况下产生了意外的自主发现。"
+      },
+      {
+        "id": 50769342,
+        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "domain": "github.com",
+        "score": 126,
+        "descendants": 74,
+        "by": "xhevahir",
+        "tags": [
+          "AI"
+        ],
+        "summary": "OpenAI发表论文，宣布推翻了四维空间中的光滑庞加莱猜想。"
+      },
+      {
+        "id": 50762585,
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html",
+        "domain": "an.dywa.ng",
+        "score": 825,
+        "descendants": 579,
+        "by": "cbeuw",
+        "tags": [
+          "AI",
+          "Database"
+        ],
+        "summary": "深度探讨AI是否在无意中重新发现了NSA自2015年起掌握的加密攻击手段。"
+      },
+      {
+        "id": 50769304,
+        "title": "Tinybrowser: A browser running directly in the browser",
+        "url": "https://tinybrowser.ericc.ch/",
+        "domain": "tinybrowser.ericc.ch",
+        "score": 65,
+        "descendants": 35,
+        "by": "auraham",
+        "tags": [
+          "Web"
+        ],
+        "summary": "一个基于网页技术的极简浏览器项目，可直接在现有浏览器中运行。"
+      },
+      {
+        "id": 50767789,
+        "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+        "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+        "domain": "sethmlarson.dev",
+        "score": 184,
+        "descendants": 71,
+        "by": "lumpa",
+        "tags": [],
+        "summary": "关于如何识别并升级过时的SSH与PGP密钥至更安全的曲线加密算法的指南。"
+      },
+      {
+        "id": 50767519,
+        "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+        "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+        "domain": "newscientist.com",
+        "score": 126,
+        "descendants": 17,
+        "by": "shinryuu",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "分析OpenAI在矩阵乘法领域的论文如何攻克了计算机科学中的经典难题。"
+      },
+      {
+        "id": 50762368,
+        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "url": "https://cleanyour.tv",
+        "domain": "cleanyour.tv",
+        "score": 458,
+        "descendants": 164,
+        "by": "kls0e",
+        "tags": [],
+        "summary": "一个用于精简Android TV系统，移除预装广告与臃肿软件的工具。"
+      },
+      {
+        "id": 50764235,
+        "title": "Into which trinitarian heresy hath ye fallen?",
+        "url": "https://blesswrong.com",
+        "domain": "blesswrong.com",
+        "score": 419,
+        "descendants": 314,
+        "by": "rachelshu",
+        "tags": [],
+        "summary": "一篇结合神学隐喻探讨技术信仰与教条陷阱的哲学文章。"
+      },
+      {
+        "id": 50769052,
+        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "domain": "andonlabs.com",
+        "score": 18,
+        "descendants": 12,
+        "by": "lukaspetersson",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍一个旨在测试AI在现实世界中从零构建商业实体的基准测试平台。"
+      },
+      {
+        "id": 50764475,
+        "title": "Claude still falls for old jailbreak exploits",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "domain": "spectrum.ieee.org",
+        "score": 333,
+        "descendants": 188,
+        "by": "speckx",
+        "tags": [
+          "AI"
+        ],
+        "summary": "IEEE文章指出Claude模型在防范旧式越狱攻击方面依然存在显著弱点。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "echo.ls",
+          "count": 1
+        },
+        {
+          "domain": "github.com",
+          "count": 1
+        },
+        {
+          "domain": "an.dywa.ng",
+          "count": 1
+        }
+      ],
+      "avg_score": 291,
+      "max_score": {
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "score": 825
+      },
+      "most_discussed": {
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "comments": 579
+      },
+      "hot_tags": [
+        "AI",
+        "Database",
+        "Web",
+        "Science"
+      ]
+    },
+    "summary": "今日Hacker News焦点高度集中于AI领域的进展与争议，涵盖从算法创新到安全漏洞及伦理应用的深度探讨。此外，技术社区还关注网络安全维护、跨设备工具开发以及一些极具趣味性的极客项目。"
   }
 }
