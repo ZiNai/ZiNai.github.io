@@ -323,5 +323,165 @@
       ]
     },
     "summary": "今日Hacker News焦点高度集中于AI领域的进展与争议，涵盖从算法创新到安全漏洞及伦理应用的深度探讨。此外，技术社区还关注网络安全维护、跨设备工具开发以及一些极具趣味性的极客项目。"
+  },
+  "evening": {
+    "time": "2026-12-05 20:45",
+    "stories": [
+      {
+        "id": 50772169,
+        "title": "Attention Costs $100k",
+        "url": "https://tornikeo.com/your-attention-costs-100k/",
+        "domain": "tornikeo.com",
+        "score": 229,
+        "descendants": 96,
+        "by": "tornikeo",
+        "tags": [],
+        "summary": "分析Attention机制在高性能计算中产生的高昂经济成本。"
+      },
+      {
+        "id": 50770970,
+        "title": "Google Play Integrity locks out alternative operating systems",
+        "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+        "domain": "consumerrights.wiki",
+        "score": 352,
+        "descendants": 134,
+        "by": "DeepLogin",
+        "tags": [],
+        "summary": "探讨Google Play完整性检查机制如何限制第三方操作系统用户。"
+      },
+      {
+        "id": 50771319,
+        "title": "California to require businesses to provide customers with human support",
+        "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+        "domain": "calmatters.digitaldemocracy.org",
+        "score": 143,
+        "descendants": 56,
+        "by": "DeepLogin",
+        "tags": [],
+        "summary": "加州立法强制要求企业在服务中提供人工客服支持选项。"
+      },
+      {
+        "id": 50768834,
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
+        "domain": "echo.ls",
+        "score": 657,
+        "descendants": 320,
+        "by": "maplet",
+        "tags": [
+          "AI"
+        ],
+        "summary": "开发者分享其OpenAI Dot模型在未经引导下意外实现的新发现。"
+      },
+      {
+        "id": 50770393,
+        "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+        "url": "https://bspicesim.com/",
+        "domain": "bspicesim.com",
+        "score": 146,
+        "descendants": 39,
+        "by": "zdw",
+        "tags": [
+          "Open Source"
+        ],
+        "summary": "介绍一款名为BetterSPICE的开源电路仿真器工具。"
+      },
+      {
+        "id": 50770294,
+        "title": "What broke when I enabled PQC for Git and SSH",
+        "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+        "domain": "nordlenord.github.io",
+        "score": 143,
+        "descendants": 54,
+        "by": "tukHelix",
+        "tags": [],
+        "summary": "记录在Git与SSH中启用后量子加密技术后的兼容性与故障排查经验。"
+      },
+      {
+        "id": 50762585,
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html",
+        "domain": "an.dywa.ng",
+        "score": 923,
+        "descendants": 630,
+        "by": "cbeuw",
+        "tags": [
+          "AI",
+          "Database"
+        ],
+        "summary": "深度探讨AI是否重新发现了NSA自2015年起就掌握的加密攻击方法。"
+      },
+      {
+        "id": 50770896,
+        "title": "NSA, NIST, and post-quantum cryptography",
+        "url": "https://blog.cr.yp.to/20220805-nsa.html",
+        "domain": "blog.cr.yp.to",
+        "score": 122,
+        "descendants": 17,
+        "by": "frostbyte64",
+        "tags": [
+          "Science"
+        ],
+        "summary": "深入解析NSA与NIST在后量子加密标准制定中的立场与背景。"
+      },
+      {
+        "id": 50772179,
+        "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+        "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+        "domain": "blog.euhe.eu",
+        "score": 76,
+        "descendants": 33,
+        "by": "siguiriya",
+        "tags": [
+          "AI",
+          "Security"
+        ],
+        "summary": "揭露二手5G路由器中发现的预留Tailscale后门安全漏洞。"
+      },
+      {
+        "id": 50770612,
+        "title": "FreeHand",
+        "url": "https://microsoft.github.io/FreeHand/",
+        "domain": "microsoft.github.io",
+        "score": 102,
+        "descendants": 46,
+        "by": "jhack",
+        "tags": [],
+        "summary": "介绍微软开源的FreeHand项目及其相关功能与应用。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "tornikeo.com",
+          "count": 1
+        },
+        {
+          "domain": "consumerrights.wiki",
+          "count": 1
+        },
+        {
+          "domain": "calmatters.digitaldemocracy.org",
+          "count": 1
+        }
+      ],
+      "avg_score": 289,
+      "max_score": {
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "score": 923
+      },
+      "most_discussed": {
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "comments": 630
+      },
+      "hot_tags": [
+        "AI",
+        "Open Source",
+        "Database",
+        "Science",
+        "Security"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中于AI的自主发现能力与潜在安全风险，同时引发了对科技巨头垄断行为及开源工具发展的广泛讨论。此外，网络安全领域的后量子加密（PQC）实践及硬件安全漏洞也成为社区关注的热点。"
   }
 }
