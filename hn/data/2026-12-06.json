@@ -311,5 +311,162 @@
       ]
     },
     "summary": "本期Hacker News焦点聚焦于前沿人工智能与科研领域，AI技术在密码学、代理系统以及硬件控制上的创新应用成为讨论热点。此外，开源教育资源、复古计算工程以及天文观测数据的更新也吸引了极客社区的广泛关注。"
+  },
+  "evening": {
+    "time": "2026-12-06 20:43",
+    "stories": [
+      {
+        "id": 50781297,
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "domain": "github.com",
+        "score": 236,
+        "descendants": 47,
+        "by": "weeha",
+        "tags": [],
+        "summary": "OpenSSH正式引入对复合式ML-DSA与ECDSA算法的支持，强化了加密通信的安全性。"
+      },
+      {
+        "id": 50781892,
+        "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+        "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+        "domain": "tldrdailynews.com",
+        "score": 141,
+        "descendants": 62,
+        "by": "lucamark",
+        "tags": [
+          "Systems",
+          "Hardware"
+        ],
+        "summary": "英特尔证实旗下多款CPU存在超线程技术缺陷，引发硬件性能与安全隐忧。"
+      },
+      {
+        "id": 50780836,
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "domain": "microsoft.ai",
+        "score": 267,
+        "descendants": 84,
+        "by": "gmays",
+        "tags": [
+          "AI"
+        ],
+        "summary": "微软发布MAI Transcribe 2.5，宣称在语音识别技术上实现了新的性能突破。"
+      },
+      {
+        "id": 50775641,
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "domain": "anthropic.com",
+        "score": 1139,
+        "descendants": 759,
+        "by": "aghuang",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Anthropic与OpenAI罕见联合发声，探讨加密技术在AI领域的前沿应用与发展趋势。"
+      },
+      {
+        "id": 50781605,
+        "title": "Minisign 2 Is Here",
+        "url": "https://00f.net/2026/12/04/minisign2/",
+        "domain": "00f.net",
+        "score": 99,
+        "descendants": 10,
+        "by": "chmaynard",
+        "tags": [],
+        "summary": "文件签名工具Minisign发布2.0版本，带来更安全且高效的验证体验。"
+      },
+      {
+        "id": 50728683,
+        "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+        "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+        "domain": "academia.edu",
+        "score": 54,
+        "descendants": 4,
+        "by": "tsaki",
+        "tags": [],
+        "summary": "研究人员在亚历山大港发掘出疑似亚历山大大帝陵墓的相关考古证据。"
+      },
+      {
+        "id": 50722008,
+        "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+        "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+        "domain": "sciencefocus.com",
+        "score": 180,
+        "descendants": 38,
+        "by": "ColinWright",
+        "tags": [],
+        "summary": "慢镜头影像揭示了蛇类通过独特的侧翻动作进行快速移动的有趣行为。"
+      },
+      {
+        "id": 50780204,
+        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "domain": "esa.int",
+        "score": 204,
+        "descendants": 81,
+        "by": "rexbee",
+        "tags": [
+          "AI"
+        ],
+        "summary": "ESA盖亚任务发布了包含二十亿颗恒星的详尽星系地图，扩展了人类对银河系的认知。"
+      },
+      {
+        "id": 50779419,
+        "title": "The bitter lesson for agent memory",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "domain": "hatchery.build",
+        "score": 385,
+        "descendants": 122,
+        "by": "tosh",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "探讨AI智能体在长期记忆架构设计中面临的挑战与“苦涩教训”。"
+      },
+      {
+        "id": 50778049,
+        "title": "OpenBridge, a modern standard for industrial UIs",
+        "url": "https://www.openbridge.no",
+        "domain": "openbridge.no",
+        "score": 355,
+        "descendants": 75,
+        "by": "starkparker",
+        "tags": [],
+        "summary": "OpenBridge推出一套旨在统一工业用户界面设计的现代标准规范。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 1
+        },
+        {
+          "domain": "tldrdailynews.com",
+          "count": 1
+        },
+        {
+          "domain": "microsoft.ai",
+          "count": 1
+        }
+      ],
+      "avg_score": 306,
+      "max_score": {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "score": 1139
+      },
+      "most_discussed": {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "comments": 759
+      },
+      "hot_tags": [
+        "AI",
+        "Systems",
+        "Hardware"
+      ]
+    },
+    "summary": "今日Hacker News焦点聚焦于科技安全与人工智能领域的重大进展，尤其是密码学更新、AI架构优化及硬件安全漏洞。此外，科学界在天文学观测与生物学行为研究方面也展现出极高关注度。"
   }
 }
