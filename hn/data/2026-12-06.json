@@ -153,5 +153,163 @@
       ]
     },
     "summary": "本期Hacker News焦点集中在网络安全与加密技术的变迁，涵盖了从OpenSSH密钥标准更新到密码学漏洞引发的行业讨论。同时，AI领域持续升温，涉及编码智能体开发、大模型辅助决策以及针对AI诈骗经济的学术研究。"
+  },
+  "noon": {
+    "time": "2026-12-06 12:38",
+    "stories": [
+      {
+        "id": 50761662,
+        "title": "Owls in Towels",
+        "url": "https://owlsintowels.org/",
+        "domain": "owlsintowels.org",
+        "score": 340,
+        "descendants": 36,
+        "by": "jjgreen",
+        "tags": [],
+        "summary": "一个专注于猫头鹰救援与康复的非营利项目展示。"
+      },
+      {
+        "id": 50775641,
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "domain": "anthropic.com",
+        "score": 987,
+        "descendants": 697,
+        "by": "aghuang",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Anthropic与OpenAI就近期密码学进展发表的联合声明。"
+      },
+      {
+        "id": 50779419,
+        "title": "The bitter lesson for agent memory",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "domain": "hatchery.build",
+        "score": 179,
+        "descendants": 60,
+        "by": "tosh",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "探讨AI智能体在长期记忆架构设计上的核心逻辑与“苦涩教训”。"
+      },
+      {
+        "id": 50780145,
+        "title": "Open Music Theory",
+        "url": "https://viva.pressbooks.pub/openmusictheory/",
+        "domain": "viva.pressbooks.pub",
+        "score": 62,
+        "descendants": 10,
+        "by": "gregsadetsky",
+        "tags": [],
+        "summary": "一份全面且开源的音乐理论在线学习资源。"
+      },
+      {
+        "id": 50780836,
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "domain": "microsoft.ai",
+        "score": 15,
+        "descendants": 1,
+        "by": "gmays",
+        "tags": [
+          "AI"
+        ],
+        "summary": "微软推出的MAI Transcribe 2.5语音识别工具及性能提升介绍。"
+      },
+      {
+        "id": 50779630,
+        "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+        "url": "https://github.com/ActionRetro/nugget-linux",
+        "domain": "github.com",
+        "score": 84,
+        "descendants": 22,
+        "by": "hochmartinez",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "技术挑战：在仅有4MB内存的复古Macintosh Plus上运行Linux 7.3。"
+      },
+      {
+        "id": 50780204,
+        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "domain": "esa.int",
+        "score": 32,
+        "descendants": 3,
+        "by": "rexbee",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 50778976,
+        "title": "I gave Claude a $100 drone and some instructions",
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "domain": "oleksgorpynich.com",
+        "score": 94,
+        "descendants": 26,
+        "by": "oleksg",
+        "tags": [
+          "AI"
+        ],
+        "summary": "开发者尝试通过指令控制Claude引导无人机执行特定任务的实验记录。"
+      },
+      {
+        "id": 50778049,
+        "title": "OpenBridge, a modern standard for industrial UIs",
+        "url": "https://www.openbridge.no",
+        "domain": "openbridge.no",
+        "score": 228,
+        "descendants": 42,
+        "by": "starkparker",
+        "tags": [],
+        "summary": "工业界面UI设计的新标准OpenBridge及其应用规范。"
+      },
+      {
+        "id": 50780294,
+        "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+        "domain": "hazyresearch.stanford.edu",
+        "score": 22,
+        "descendants": 0,
+        "by": "tomrod",
+        "tags": [
+          "AI"
+        ],
+        "summary": "斯坦福研究展示如何通过旋转与缩放实现大模型间的特征表征互通。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "owlsintowels.org",
+          "count": 1
+        },
+        {
+          "domain": "anthropic.com",
+          "count": 1
+        },
+        {
+          "domain": "hatchery.build",
+          "count": 1
+        }
+      ],
+      "avg_score": 204,
+      "max_score": {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "score": 987
+      },
+      "most_discussed": {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "comments": 697
+      },
+      "hot_tags": [
+        "AI",
+        "Systems"
+      ]
+    },
+    "summary": "本期Hacker News焦点聚焦于前沿人工智能与科研领域，AI技术在密码学、代理系统以及硬件控制上的创新应用成为讨论热点。此外，开源教育资源、复古计算工程以及天文观测数据的更新也吸引了极客社区的广泛关注。"
   }
 }
