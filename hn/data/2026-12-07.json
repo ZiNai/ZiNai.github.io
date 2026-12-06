@@ -1,0 +1,160 @@
+{
+  "morning": {
+    "time": "2026-12-07 03:47",
+    "stories": [
+      {
+        "id": 50784883,
+        "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "domain": "hy.tencent.ai",
+        "score": 561,
+        "descendants": 206,
+        "by": "iamjs",
+        "tags": [
+          "AI",
+          "Science",
+          "Open Source"
+        ],
+        "summary": "探讨如何提升开源大模型在数学研究中的准确性与可靠性。"
+      },
+      {
+        "id": 50785014,
+        "title": "Cracking the cryptogram in a Zürich law firm's window",
+        "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+        "domain": "dogatekin.com",
+        "score": 219,
+        "descendants": 33,
+        "by": "thetrustworthy",
+        "tags": [],
+        "summary": "揭秘苏黎世一家律师事务所橱窗里隐藏的神秘密码及其破解过程。"
+      },
+      {
+        "id": 50785772,
+        "title": "How fast can you break an elliptic curve?",
+        "url": "https://ecdlp.live/",
+        "domain": "ecdlp.live",
+        "score": 98,
+        "descendants": 26,
+        "by": "grittygrease",
+        "tags": [],
+        "summary": "深度分析椭圆曲线密码学及其抗攻击能力的评估挑战。"
+      },
+      {
+        "id": 50716851,
+        "title": "I Randomly Started Caring About Coconut Water",
+        "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+        "domain": "natewooding.com",
+        "score": 114,
+        "descendants": 68,
+        "by": "mcbobgorge",
+        "tags": [],
+        "summary": "作者分享个人对椰子水这一细分消费品产生的兴趣与观察。"
+      },
+      {
+        "id": 50784058,
+        "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+        "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+        "domain": "blog.everstrike.io",
+        "score": 144,
+        "descendants": 75,
+        "by": "martin_hansen",
+        "tags": [],
+        "summary": "回顾Mt. Gox破产案，指出债权人补偿计划在12年后仍未完全结清。"
+      },
+      {
+        "id": 50785466,
+        "title": "Mid-conversation system instructions in the Gemini API",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "domain": "blog.google",
+        "score": 47,
+        "descendants": 10,
+        "by": "gmays",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍Gemini API中如何在对话过程中动态加入系统指令的功能。"
+      },
+      {
+        "id": 50783703,
+        "title": "LLM UI Smells and How to Avoid Them",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "domain": "gist.github.com",
+        "score": 429,
+        "descendants": 191,
+        "by": "supermatt",
+        "tags": [
+          "AI"
+        ],
+        "summary": "总结大模型用户界面的常见设计陷阱及优化建议。"
+      },
+      {
+        "id": 50785178,
+        "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+        "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+        "domain": "issei.space",
+        "score": 46,
+        "descendants": 32,
+        "by": "issei",
+        "tags": [
+          "Science"
+        ],
+        "summary": "分享在2026年继续使用第一代Kindle Paperwhite的怀旧体验与实用性评估。"
+      },
+      {
+        "id": 50716565,
+        "title": "How Hot Are Mitochondria?",
+        "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+        "domain": "matthewleighton.substack.com",
+        "score": 230,
+        "descendants": 79,
+        "by": "mleighton",
+        "tags": [],
+        "summary": "探讨关于线粒体实际温度的科学研究与争议。"
+      },
+      {
+        "id": 50786310,
+        "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+        "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+        "domain": "japannews.yomiuri.co.jp",
+        "score": 12,
+        "descendants": 7,
+        "by": "mushstory",
+        "tags": [
+          "Science"
+        ],
+        "summary": "日本秋田县研发机器人犬用于驱赶熊类，保障当地安全。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "hy.tencent.ai",
+          "count": 1
+        },
+        {
+          "domain": "dogatekin.com",
+          "count": 1
+        },
+        {
+          "domain": "ecdlp.live",
+          "count": 1
+        }
+      ],
+      "avg_score": 190,
+      "max_score": {
+        "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+        "score": 561
+      },
+      "most_discussed": {
+        "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+        "comments": 206
+      },
+      "hot_tags": [
+        "AI",
+        "Science",
+        "Open Source"
+      ]
+    },
+    "summary": "本期Hacker News热门内容涵盖了前沿人工智能的应用探索与交互优化，同时涉及加密货币历史遗留问题、科学领域的趣味探索以及复古科技的实测评价。技术类讨论聚焦于大模型在专业研究中的可靠性与UI交互设计，展现了社区对AI技术落地深度的持续关注。"
+  }
+}
