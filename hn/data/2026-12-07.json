@@ -314,5 +314,154 @@
       ]
     },
     "summary": "本期Hacker News焦点集中在AI前沿技术与数学研究的交叉应用，以及开源软硬件生态的发展。同时，关于AI安全性监管及加密技术领域的讨论成为社区关注的议题。"
+  },
+  "evening": {
+    "time": "2026-12-07 22:24",
+    "stories": [
+      {
+        "id": 50793983,
+        "title": "RCE Exploit in TeamViewer",
+        "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+        "domain": "teamviewer.com",
+        "score": 242,
+        "descendants": 56,
+        "by": "gaybees",
+        "tags": []
+      },
+      {
+        "id": 50793627,
+        "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+        "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+        "domain": "jakobmaier.at",
+        "score": 208,
+        "descendants": 55,
+        "by": "quintussss",
+        "tags": []
+      },
+      {
+        "id": 50794140,
+        "title": "The smooth 4D Poincaré conjecture is false",
+        "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+        "domain": "kim-em.github.io",
+        "score": 70,
+        "descendants": 30,
+        "by": "goatley",
+        "tags": []
+      },
+      {
+        "id": 50792971,
+        "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+        "url": "https://wasmdroid.dev/",
+        "domain": "wasmdroid.dev",
+        "score": 119,
+        "descendants": 29,
+        "by": "lucamark",
+        "tags": [
+          "Web",
+          "Systems"
+        ]
+      },
+      {
+        "id": 50753954,
+        "title": "Hardware design rules you should never break",
+        "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+        "domain": "predictabledesigns.com",
+        "score": 412,
+        "descendants": 117,
+        "by": "teleforce",
+        "tags": [
+          "Hardware"
+        ]
+      },
+      {
+        "id": 50723401,
+        "title": "Z86_PC – Full PC Platform and FPGA SoC for Z86",
+        "url": "https://github.com/nand2mario/z86_pc",
+        "domain": "github.com",
+        "score": 32,
+        "descendants": 3,
+        "by": "bananaboy",
+        "tags": [
+          "Hardware"
+        ]
+      },
+      {
+        "id": 50724117,
+        "title": "When your kids cut snowflakes this December, teach them prime factorization",
+        "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
+        "domain": "moultano.wordpress.com",
+        "score": 62,
+        "descendants": 31,
+        "by": "moultano",
+        "tags": []
+      },
+      {
+        "id": 50761432,
+        "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+        "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+        "domain": "dashbit.co",
+        "score": 92,
+        "descendants": 9,
+        "by": "encyclopedism",
+        "tags": []
+      },
+      {
+        "id": 50792109,
+        "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+        "domain": "vitalik.eth.limo",
+        "score": 122,
+        "descendants": 32,
+        "by": "fbrusch",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 50794338,
+        "title": "Tesla, SpaceX Call Off Merger Talks",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+        "domain": "wsj.com",
+        "score": 91,
+        "descendants": 43,
+        "by": "berkeleyjunk",
+        "tags": [
+          "Science"
+        ]
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "teamviewer.com",
+          "count": 1
+        },
+        {
+          "domain": "jakobmaier.at",
+          "count": 1
+        },
+        {
+          "domain": "kim-em.github.io",
+          "count": 1
+        }
+      ],
+      "avg_score": 145,
+      "max_score": {
+        "title": "Hardware design rules you should never break",
+        "score": 412
+      },
+      "most_discussed": {
+        "title": "Hardware design rules you should never break",
+        "comments": 117
+      },
+      "hot_tags": [
+        "Hardware",
+        "Web",
+        "Systems",
+        "AI",
+        "Science"
+      ]
+    },
+    "summary": ""
   }
 }
