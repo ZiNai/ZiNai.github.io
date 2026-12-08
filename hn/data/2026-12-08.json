@@ -302,5 +302,156 @@
       ]
     },
     "summary": "本期Hacker News焦点集中在系统安全与技术架构的前沿挑战，包括多个影响广泛的Linux内核漏洞披露及Zoom的代码审计。同时，社区围绕人工智能对人类技能及工作方式的重塑展开了深度讨论，展现出开发者对技术工具演进与职业价值的反思。"
+  },
+  "evening": {
+    "time": "2026-12-08 22:59",
+    "stories": [
+      {
+        "id": 50807594,
+        "title": "HashiCorp Has Been Breached",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "domain": "discuss.hashicorp.com",
+        "score": 396,
+        "descendants": 131,
+        "by": "Arqu",
+        "tags": []
+      },
+      {
+        "id": 50805617,
+        "title": "Ten years ago I asked HN for help",
+        "url": "https://news.ycombinator.com/item?id=50805617",
+        "domain": "news.ycombinator.com",
+        "score": 873,
+        "descendants": 139,
+        "by": "throwAwayXYZ69",
+        "tags": []
+      },
+      {
+        "id": 50807349,
+        "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+        "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+        "domain": "warthunder.com",
+        "score": 122,
+        "descendants": 89,
+        "by": "DeepLogin",
+        "tags": []
+      },
+      {
+        "id": 50807506,
+        "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+        "url": "https://superspl.at/scene/5a0f9818",
+        "domain": "superspl.at",
+        "score": 49,
+        "descendants": 11,
+        "by": "danybittel",
+        "tags": [
+          "Show HN"
+        ]
+      },
+      {
+        "id": 50798828,
+        "title": "Thank You HN: Six Years of Mathematics",
+        "url": "https://news.ycombinator.com/item?id=50798828",
+        "domain": "news.ycombinator.com",
+        "score": 1177,
+        "descendants": 142,
+        "by": "susam",
+        "tags": []
+      },
+      {
+        "id": 50778436,
+        "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+        "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+        "domain": "norsewanderer.com",
+        "score": 31,
+        "descendants": 18,
+        "by": "mheilemann",
+        "tags": [
+          "AI",
+          "Rust"
+        ]
+      },
+      {
+        "id": 50800677,
+        "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+        "domain": "openwall.com",
+        "score": 698,
+        "descendants": 159,
+        "by": "acossta",
+        "tags": [
+          "Systems"
+        ]
+      },
+      {
+        "id": 50797973,
+        "title": "Ask HN: Is learning a waste of time?",
+        "url": "https://news.ycombinator.com/item?id=50797973",
+        "domain": "news.ycombinator.com",
+        "score": 864,
+        "descendants": 758,
+        "by": "dylanhouli",
+        "tags": [
+          "Ask HN"
+        ]
+      },
+      {
+        "id": 50805459,
+        "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+        "url": "https://carol-lyh.github.io/Jeveration/",
+        "domain": "carol-lyh.github.io",
+        "score": 109,
+        "descendants": 17,
+        "by": "Naracion",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 50802204,
+        "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+        "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+        "domain": "twitter.com",
+        "score": 498,
+        "descendants": 463,
+        "by": "magoghm",
+        "tags": [
+          "AI"
+        ]
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 3
+        },
+        {
+          "domain": "discuss.hashicorp.com",
+          "count": 1
+        },
+        {
+          "domain": "warthunder.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 482,
+      "max_score": {
+        "title": "Thank You HN: Six Years of Mathematics",
+        "score": 1177
+      },
+      "most_discussed": {
+        "title": "Ask HN: Is learning a waste of time?",
+        "comments": 758
+      },
+      "hot_tags": [
+        "AI",
+        "Show HN",
+        "Rust",
+        "Systems",
+        "Ask HN"
+      ]
+    },
+    "summary": ""
   }
 }
