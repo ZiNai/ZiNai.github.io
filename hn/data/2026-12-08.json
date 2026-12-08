@@ -1,0 +1,157 @@
+{
+  "morning": {
+    "time": "2026-12-08 09:08",
+    "stories": [
+      {
+        "id": 50800677,
+        "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+        "domain": "openwall.com",
+        "score": 352,
+        "descendants": 71,
+        "by": "acossta",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "Linux内核自4.11版本以来存在的TCP端口劫持漏洞，允许非特权用户执行攻击。"
+      },
+      {
+        "id": 50798828,
+        "title": "Thank You HN: Six Years of Mathematics",
+        "url": "https://news.ycombinator.com/item?id=50798828",
+        "domain": "news.ycombinator.com",
+        "score": 624,
+        "descendants": 78,
+        "by": "susam",
+        "tags": [],
+        "summary": "作者回顾过去六年深入钻研数学的心路历程，分享其学术成长与HN社区的陪伴。"
+      },
+      {
+        "id": 50800830,
+        "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+        "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+        "domain": "orca.security",
+        "score": 135,
+        "descendants": 33,
+        "by": "talboren",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "一个隐藏21年的Linux内核漏洞被发现，可利用特制IPv6数据包绕过防火墙。"
+      },
+      {
+        "id": 50799662,
+        "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+        "url": "https://cohere.com/blog/transcribe-2",
+        "domain": "cohere.com",
+        "score": 235,
+        "descendants": 80,
+        "by": "handfuloflight",
+        "tags": [],
+        "summary": "Cohere发布新一代开源权重语音识别模型Transcribe 2，旨在提供高效的语音转文字能力。"
+      },
+      {
+        "id": 50802424,
+        "title": "Beyond the Theorem Economy",
+        "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+        "domain": "davidbessis.substack.com",
+        "score": 31,
+        "descendants": 7,
+        "by": "jlev1",
+        "tags": [],
+        "summary": "探讨学术界过度追求定理产出的现象，反思数学研究的实用意义与价值导向。"
+      },
+      {
+        "id": 50797510,
+        "title": "They are vibecoding in the field",
+        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+        "domain": "fig.blue",
+        "score": 429,
+        "descendants": 258,
+        "by": "nathanfig",
+        "tags": [],
+        "summary": "深度剖析当前流行的“Vibecoding”开发模式，探讨非结构化编程范式的影响。"
+      },
+      {
+        "id": 50797973,
+        "title": "Ask HN: Is Learning a Waste of Time?",
+        "url": "https://news.ycombinator.com/item?id=50797973",
+        "domain": "news.ycombinator.com",
+        "score": 299,
+        "descendants": 297,
+        "by": "dylanhouli",
+        "tags": [
+          "Ask HN"
+        ],
+        "summary": "引发社区关于“学习是否浪费时间”的讨论，对比知识获取与AI自动化时代的效率差异。"
+      },
+      {
+        "id": 50780079,
+        "title": "First footage of an anglerfish sucking prey into its toothed maw",
+        "url": "https://www.cbc.ca/lite/story/9.7447059",
+        "domain": "cbc.ca",
+        "score": 31,
+        "descendants": 5,
+        "by": "colinprince",
+        "tags": [],
+        "summary": "罕见视频捕捉到深海琵琶鱼利用特化下颚瞬间吞噬猎物的过程。"
+      },
+      {
+        "id": 50797321,
+        "title": "Small acts of kindness matter more than you think (2023)",
+        "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+        "domain": "vox.com",
+        "score": 275,
+        "descendants": 173,
+        "by": "NaOH",
+        "tags": [],
+        "summary": "探讨心理学研究成果，阐述日常小事中蕴含的深远社交与情感影响。"
+      },
+      {
+        "id": 50796504,
+        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+        "url": "https://news.ycombinator.com/item?id=50796504",
+        "domain": "news.ycombinator.com",
+        "score": 150,
+        "descendants": 140,
+        "by": "nonethewiser",
+        "tags": [
+          "AI",
+          "Ask HN"
+        ],
+        "summary": "探讨在生成式AI浪潮下，传统人类技能是否正在丧失核心竞争力。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 3
+        },
+        {
+          "domain": "openwall.com",
+          "count": 1
+        },
+        {
+          "domain": "orca.security",
+          "count": 1
+        }
+      ],
+      "avg_score": 256,
+      "max_score": {
+        "title": "Thank You HN: Six Years of Mathematics",
+        "score": 624
+      },
+      "most_discussed": {
+        "title": "Ask HN: Is Learning a Waste of Time?",
+        "comments": 297
+      },
+      "hot_tags": [
+        "Systems",
+        "Ask HN",
+        "AI"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中在Linux内核安全性与AI技术演进，安全领域曝出多个核心漏洞引发广泛关注。同时，社区围绕AI辅助编程及技能价值的讨论持续升温，呈现出技术实践与认知哲学并重的趋势。"
+  }
+}
