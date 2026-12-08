@@ -1,0 +1,158 @@
+{
+  "morning": {
+    "time": "2026-12-09 06:59",
+    "stories": [
+      {
+        "id": 50814491,
+        "title": "After the Lead Detonation in Iowa",
+        "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+        "domain": "science.org",
+        "score": 179,
+        "descendants": 66,
+        "by": "maxall4",
+        "tags": [],
+        "summary": "探讨爱荷华州铅爆破事件背后的科学背景与影响。"
+      },
+      {
+        "id": 50810966,
+        "title": "Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "domain": "blog.google",
+        "score": 728,
+        "descendants": 367,
+        "by": "ollin",
+        "tags": [],
+        "summary": "回顾并解读唐纳德·高德纳关于克劳德·香农与程序设计艺术的专题演讲。"
+      },
+      {
+        "id": 50813095,
+        "title": "Vega",
+        "url": "https://www.nianticspatial.com/blog/vega",
+        "domain": "nianticspatial.com",
+        "score": 214,
+        "descendants": 43,
+        "by": "lnivlac",
+        "tags": [],
+        "summary": "关于 Niantic 空间计算平台 Vega 的技术解析。"
+      },
+      {
+        "id": 50813672,
+        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+        "domain": "web.eecs.umich.edu",
+        "score": 101,
+        "descendants": 26,
+        "by": "tptacek",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "呼吁不要限制大模型在密码学研究中的使用，认为这不利于科学进步。"
+      },
+      {
+        "id": 50809071,
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "domain": "lesswrong.com",
+        "score": 564,
+        "descendants": 429,
+        "by": "encyclopedism",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 50810899,
+        "title": "State of AI, 2026",
+        "url": "https://openrouter.ai/state-of-ai/2026",
+        "domain": "openrouter.ai",
+        "score": 244,
+        "descendants": 93,
+        "by": "vinhnx",
+        "tags": [
+          "AI"
+        ],
+        "summary": "深度剖析 2026 年人工智能领域的技术走向与行业格局。"
+      },
+      {
+        "id": 50804628,
+        "title": "The New Autodidacts",
+        "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+        "domain": "yalereview.org",
+        "score": 69,
+        "descendants": 35,
+        "by": "samclemens",
+        "tags": [],
+        "summary": "探讨当代“新自学者”在信息爆炸时代下的学习方式演变。"
+      },
+      {
+        "id": 50773150,
+        "title": "Why did big pharmaceutical companies abandon antibiotics?",
+        "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+        "domain": "construction-physics.com",
+        "score": 50,
+        "descendants": 36,
+        "by": "Brajeshwar",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "分析大型制药公司为何逐渐放弃抗生素研发的经济与产业原因。"
+      },
+      {
+        "id": 50810573,
+        "title": "Life has seven secrets but I can only remember one at a time",
+        "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+        "domain": "experimental-history.com",
+        "score": 156,
+        "descendants": 44,
+        "by": "rafaelc",
+        "tags": [],
+        "summary": "关于生活七大秘密的哲学随笔，讨论记忆与认知的局限性。"
+      },
+      {
+        "id": 50806994,
+        "title": "Local LLM development is here?",
+        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+        "domain": "blog.klabbet.com",
+        "score": 190,
+        "descendants": 225,
+        "by": "mpweiher",
+        "tags": [
+          "AI"
+        ],
+        "summary": "探讨本地运行大语言模型（Local LLM）的技术可行性与开发现状。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "science.org",
+          "count": 1
+        },
+        {
+          "domain": "blog.google",
+          "count": 1
+        },
+        {
+          "domain": "nianticspatial.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 250,
+      "max_score": {
+        "title": "Nano Banana 3",
+        "score": 728
+      },
+      "most_discussed": {
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "comments": 429
+      },
+      "hot_tags": [
+        "AI",
+        "Science",
+        "Hardware"
+      ]
+    },
+    "summary": "本期 Hacker News 聚焦于人工智能的深度演进、学术研究与技术历史，涵盖了前沿 AI 趋势预测、LLM 开发应用及数学大家高德纳的相关讨论。同时，科学发现、药物研发挑战及个人成长叙事也引起了社区的广泛关注与讨论。"
+  }
+}
