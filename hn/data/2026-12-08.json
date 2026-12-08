@@ -153,5 +153,154 @@
       ]
     },
     "summary": "本期Hacker News焦点集中在Linux内核安全性与AI技术演进，安全领域曝出多个核心漏洞引发广泛关注。同时，社区围绕AI辅助编程及技能价值的讨论持续升温，呈现出技术实践与认知哲学并重的趋势。"
+  },
+  "noon": {
+    "time": "2026-12-08 16:52",
+    "stories": [
+      {
+        "id": 50800677,
+        "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+        "domain": "openwall.com",
+        "score": 597,
+        "descendants": 139,
+        "by": "acossta",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "Linux内核自4.11版本以来存在TCP端口劫持漏洞，允许非特权用户实施攻击。"
+      },
+      {
+        "id": 50798828,
+        "title": "Thank You HN: Six Years of Mathematics",
+        "url": "https://news.ycombinator.com/item?id=50798828",
+        "domain": "news.ycombinator.com",
+        "score": 957,
+        "descendants": 109,
+        "by": "susam",
+        "tags": [],
+        "summary": "作者分享了在Hacker News激励下，花费六年时间深入钻研数学领域的个人历程。"
+      },
+      {
+        "id": 50803268,
+        "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+        "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+        "domain": "techcrunch.com",
+        "score": 242,
+        "descendants": 122,
+        "by": "wglb",
+        "tags": [],
+        "summary": "Allstate CEO回应称近期引发大规模技术瘫痪的断网事件并非意外，而是刻意进行的“必要”调整。"
+      },
+      {
+        "id": 50803168,
+        "title": "Finding a zero-day RCE in Zoom's custom video codec",
+        "url": "https://mrbruh.com/zoom/",
+        "domain": "mrbruh.com",
+        "score": 188,
+        "descendants": 27,
+        "by": "mtlynch",
+        "tags": [
+          "Security"
+        ],
+        "summary": "安全研究员详细记录了如何在Zoom自定义视频编解码器中发现远程代码执行（RCE）漏洞的过程。"
+      },
+      {
+        "id": 50797973,
+        "title": "Ask HN: Is learning a waste of time?",
+        "url": "https://news.ycombinator.com/item?id=50797973",
+        "domain": "news.ycombinator.com",
+        "score": 653,
+        "descendants": 561,
+        "by": "dylanhouli",
+        "tags": [
+          "Ask HN"
+        ],
+        "summary": "社区热议“深度学习是否在当下仍有价值”，探讨技能获取在AI时代的回报率。"
+      },
+      {
+        "id": 50803387,
+        "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+        "url": "https://zhoujingyu.com/nedo/",
+        "domain": "zhoujingyu.com",
+        "score": 108,
+        "descendants": 12,
+        "by": "lnyan",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍一种新的神经网络可变形优化器，通过学习型迭代求解器提升布料模拟的效率与精度。"
+      },
+      {
+        "id": 50800830,
+        "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+        "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+        "domain": "orca.security",
+        "score": 264,
+        "descendants": 83,
+        "by": "talboren",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "披露一个潜伏21年的Linux内核漏洞，该漏洞利用特制的IPv6数据包绕过防火墙安全限制。"
+      },
+      {
+        "id": 50796504,
+        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+        "url": "https://news.ycombinator.com/item?id=50796504",
+        "domain": "news.ycombinator.com",
+        "score": 330,
+        "descendants": 293,
+        "by": "nonethewiser",
+        "tags": [
+          "AI",
+          "Ask HN"
+        ],
+        "summary": "讨论AI工具的广泛应用是否导致人类专业技能在评估职业价值时变得不再重要。"
+      },
+      {
+        "id": 50797510,
+        "title": "They are vibecoding in the field",
+        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+        "domain": "fig.blue",
+        "score": 550,
+        "descendants": 304,
+        "by": "nathanfig",
+        "tags": [],
+        "summary": "深度剖析在实地工作中兴起的“Vibecoding”趋势，探讨AI辅助编程带来的工作流范式转变。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 3
+        },
+        {
+          "domain": "openwall.com",
+          "count": 1
+        },
+        {
+          "domain": "techcrunch.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 432,
+      "max_score": {
+        "title": "Thank You HN: Six Years of Mathematics",
+        "score": 957
+      },
+      "most_discussed": {
+        "title": "Ask HN: Is learning a waste of time?",
+        "comments": 561
+      },
+      "hot_tags": [
+        "Systems",
+        "Ask HN",
+        "AI",
+        "Security"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中在系统安全与技术架构的前沿挑战，包括多个影响广泛的Linux内核漏洞披露及Zoom的代码审计。同时，社区围绕人工智能对人类技能及工作方式的重塑展开了深度讨论，展现出开发者对技术工具演进与职业价值的反思。"
   }
 }
