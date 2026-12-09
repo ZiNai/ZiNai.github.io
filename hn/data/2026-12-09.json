@@ -154,5 +154,166 @@
       ]
     },
     "summary": "本期 Hacker News 聚焦于人工智能的深度演进、学术研究与技术历史，涵盖了前沿 AI 趋势预测、LLM 开发应用及数学大家高德纳的相关讨论。同时，科学发现、药物研发挑战及个人成长叙事也引起了社区的广泛关注与讨论。"
+  },
+  "noon": {
+    "time": "2026-12-09 16:18",
+    "stories": [
+      {
+        "id": 50818064,
+        "title": "Anneal – Formal verification for Rust programs in Lean 4",
+        "url": "https://github.com/google/anneal",
+        "domain": "github.com",
+        "score": 243,
+        "descendants": 82,
+        "by": "droidjj",
+        "tags": [
+          "Rust"
+        ],
+        "summary": "利用Lean 4定理证明器为Rust程序提供形式化验证的开发工具。"
+      },
+      {
+        "id": 50810966,
+        "title": "Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "domain": "blog.google",
+        "score": 1019,
+        "descendants": 492,
+        "by": "ollin",
+        "tags": [],
+        "summary": "Chrome浏览器通过引入混合后量子算法MLDSA升级其配置签名安全性。"
+      },
+      {
+        "id": 50819142,
+        "title": "The Intel 8087 chip: logarithm algorithms",
+        "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+        "domain": "righto.com",
+        "score": 36,
+        "descendants": 6,
+        "by": "signa11",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "深入解析经典Intel 8087数学协处理器中对数算法的实现原理。"
+      },
+      {
+        "id": 50818663,
+        "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+        "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+        "domain": "kodak.com",
+        "score": 58,
+        "descendants": 24,
+        "by": "datruck",
+        "tags": [],
+        "summary": "柯达公司通过复兴微缩胶片技术，为长期数据归档提供物理级备份方案。"
+      },
+      {
+        "id": 50771154,
+        "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+        "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+        "domain": "twitter.com",
+        "score": 117,
+        "descendants": 19,
+        "by": "tech234a",
+        "tags": [
+          "Web",
+          "Science"
+        ]
+      },
+      {
+        "id": 50813672,
+        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+        "domain": "web.eecs.umich.edu",
+        "score": 329,
+        "descendants": 120,
+        "by": "tptacek",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "学术界呼吁反对限制LLM在密码学研究中的使用，认为这不利于科学进步。"
+      },
+      {
+        "id": 50809071,
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "domain": "lesswrong.com",
+        "score": 842,
+        "descendants": 560,
+        "by": "encyclopedism",
+        "tags": [
+          "AI"
+        ],
+        "summary": "关于高德纳教授《克劳德与计算机程序设计艺术》主题演讲的技术哲学讨论。"
+      },
+      {
+        "id": 50813095,
+        "title": "Vega",
+        "url": "https://www.nianticspatial.com/blog/vega",
+        "domain": "nianticspatial.com",
+        "score": 389,
+        "descendants": 92,
+        "by": "lnivlac",
+        "tags": [],
+        "summary": "Niantic推出的空间计算平台Vega，探索增强现实应用的新维度。"
+      },
+      {
+        "id": 50780575,
+        "title": "The 10 Levels of Shader Math",
+        "url": "https://fragcoord.xyz/t/tf1bv2g5",
+        "domain": "fragcoord.xyz",
+        "score": 16,
+        "descendants": 2,
+        "by": "azhenley",
+        "tags": [],
+        "summary": "探讨着色器数学（Shader Math）从基础到高级的十个进阶层级。"
+      },
+      {
+        "id": 50818260,
+        "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+        "url": "https://daemonless.io/",
+        "domain": "daemonless.io",
+        "score": 43,
+        "descendants": 3,
+        "by": "mr_person",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍Daemonless.io如何实现无需后台守护进程的FreeBSD原生OCI容器技术。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 1
+        },
+        {
+          "domain": "blog.google",
+          "count": 1
+        },
+        {
+          "domain": "righto.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 309,
+      "max_score": {
+        "title": "Nano Banana 3",
+        "score": 1019
+      },
+      "most_discussed": {
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "comments": 560
+      },
+      "hot_tags": [
+        "AI",
+        "Science",
+        "Rust",
+        "Hardware",
+        "Web"
+      ]
+    },
+    "summary": "本期Hacker News焦点涵盖了从底层计算机架构历史到前沿信息安全与编程验证的多样化议题。技术深度显著，不仅探讨了后量子加密与形式化验证等安全性保障，也展现了计算机图形学及经典算法研究的持续生命力。"
   }
 }
