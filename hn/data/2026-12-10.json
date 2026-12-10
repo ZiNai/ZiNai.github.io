@@ -1,157 +1,160 @@
 {
   "morning": {
-    "time": "2026-12-10 01:28",
+    "time": "2026-12-10 10:14",
     "stories": [
       {
+        "id": 50826306,
+        "title": "The internet needs new locks. Don't let NSA pick them",
+        "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+        "domain": "soghoian.net",
+        "score": 761,
+        "descendants": 274,
+        "by": "charlieok",
+        "tags": [],
+        "summary": "探讨互联网加密技术的演进，呼吁构建更强的安全锁以抵御NSA等机构的监听。"
+      },
+      {
+        "id": 50831338,
+        "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+        "domain": "sec.cloudapps.cisco.com",
+        "score": 60,
+        "descendants": 26,
+        "by": "wondersky",
+        "tags": [
+          "AI"
+        ],
+        "summary": "思科安全电子邮件网关被曝存在未经身份验证的远程代码执行漏洞，目前正处于活跃攻击中。"
+      },
+      {
+        "id": 50829167,
+        "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+        "url": "https://olo-desktop.com/",
+        "domain": "olo-desktop.com",
+        "score": 228,
+        "descendants": 131,
+        "by": "akka47",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "介绍一款秉承BeOS设计理念的Linux桌面环境Olo，强调极简与高效的交互体验。"
+      },
+      {
+        "id": 50831882,
+        "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+        "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+        "domain": "fortiguard.com",
+        "score": 18,
+        "descendants": 1,
+        "by": "wondersky",
+        "tags": [],
+        "summary": "Fortinet证实其FortiManager存在高危身份验证绕过漏洞，CVSS评分达9.6且已被利用。"
+      },
+      {
+        "id": 50828982,
+        "title": "After Oakland installed classroom air purifiers, kids missed less school",
+        "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+        "domain": "oaklandside.org",
+        "score": 373,
+        "descendants": 193,
+        "by": "ceejayoz",
+        "tags": [
+          "AI"
+        ],
+        "summary": "研究表明安装教室空气净化器后，学生因病缺勤率显著下降，量化了环境改善对健康的价值。"
+      },
+      {
         "id": 50823377,
-        "title": "Theta. The first foundation model of neural networks",
+        "title": "Theta – A foundation model trained on neural network weights directly",
         "url": "https://weightspacelabs.ai/theta/",
         "domain": "weightspacelabs.ai",
-        "score": 217,
-        "descendants": 98,
+        "score": 487,
+        "descendants": 165,
         "by": "goatley",
         "tags": [
           "AI"
         ],
-        "summary": "介绍一种名为Theta的全新神经网络基础模型。"
+        "summary": "Theta模型创新性地直接通过神经网络权重进行训练，为AI模型架构研究提供了新思路。"
       },
       {
-        "id": 50822944,
-        "title": "Why are we taking AI executives seriously?",
-        "url": "https://news.ycombinator.com/item?id=50822944",
-        "domain": "news.ycombinator.com",
-        "score": 497,
-        "descendants": 386,
-        "by": "blackcatsec",
+        "id": 50828804,
+        "title": ".NET Framework flaw lets unauthenticated attackers run code",
+        "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+        "domain": "radar.cloudflare.com",
+        "score": 96,
+        "descendants": 37,
+        "by": "testemailfordg2",
+        "tags": [],
+        "summary": ".NET Framework存在重大漏洞，允许未授权攻击者在目标系统上执行任意代码。"
+      },
+      {
+        "id": 50827147,
+        "title": "GPUI Has Its Own Repository",
+        "url": "https://zed.dev/blog/gpui-own-repository",
+        "domain": "zed.dev",
+        "score": 152,
+        "descendants": 35,
+        "by": "vquemener",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "Zed开发团队宣布将高性能UI框架GPUI拆分为独立的代码库，方便开发者集成使用。"
+      },
+      {
+        "id": 50829443,
+        "title": "Anthropic announces Explore, a Claude artifacts app store",
+        "url": "https://claude.com/resources/articles/explore-artifacts",
+        "domain": "claude.com",
+        "score": 45,
+        "descendants": 28,
+        "by": "bartekrutkowski",
         "tags": [
           "AI"
         ],
-        "summary": "一篇引发热议的评论，质疑公众为何应盲目信任AI高管的观点。"
+        "summary": "Anthropic发布Explore，旨在打造一个Claude Artifacts应用商店以扩展AI协作场景。"
       },
       {
-        "id": 50818064,
-        "title": "Anneal – Formal verification for Rust programs in Lean 4",
-        "url": "https://github.com/google/anneal",
-        "domain": "github.com",
-        "score": 638,
-        "descendants": 188,
-        "by": "droidjj",
-        "tags": [
-          "Rust"
-        ],
-        "summary": "介绍利用Lean 4为Rust程序进行形式化验证的工具Anneal。"
-      },
-      {
-        "id": 50774622,
-        "title": "Understanding the VP ≠ VNP Proof",
-        "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
-        "domain": "daniellowengrub.com",
-        "score": 40,
-        "descendants": 11,
-        "by": "lowdanie",
+        "id": 50826766,
+        "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+        "url": "https://twitter.com/i/trending/2130681329087906197",
+        "domain": "twitter.com",
+        "score": 662,
+        "descendants": 353,
+        "by": "bigwheels",
         "tags": [],
-        "summary": "深入解析计算复杂性理论中关于VP与VNP证明的相关概念。"
-      },
-      {
-        "id": 50818663,
-        "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-        "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-        "domain": "kodak.com",
-        "score": 381,
-        "descendants": 171,
-        "by": "datruck",
-        "tags": [],
-        "summary": "柯达重新启用微缩胶卷技术，旨在为数字时代提供长期的物理数据归档方案。"
-      },
-      {
-        "id": 50810966,
-        "title": "Nano Banana 3",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-        "domain": "blog.google",
-        "score": 1236,
-        "descendants": 568,
-        "by": "ollin",
-        "tags": [],
-        "summary": "谷歌发布Nano Banana 3，引发社区极大关注与讨论。"
-      },
-      {
-        "id": 50780575,
-        "title": "The 10 Levels of Shader Math",
-        "url": "https://fragcoord.xyz/t/tf1bv2g5",
-        "domain": "fragcoord.xyz",
-        "score": 264,
-        "descendants": 59,
-        "by": "azhenley",
-        "tags": [],
-        "summary": "系统性梳理图形编程中从基础到进阶的十个着色器数学级别。"
-      },
-      {
-        "id": 50823972,
-        "title": "Hetzner threatened to lock out BetterStack",
-        "url": "https://betterstack.com/blog/hetzner-locks-our-servers/",
-        "domain": "betterstack.com",
-        "score": 138,
-        "descendants": 93,
-        "by": "Liriel",
-        "tags": [],
-        "summary": "BetterStack公开披露Hetzner曾威胁锁定其账户的争议事件。"
-      },
-      {
-        "id": 50825328,
-        "title": "Anthropic tries to block Claude from being used to crack security systems",
-        "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-        "domain": "bbc.com",
-        "score": 13,
-        "descendants": 6,
-        "by": "geox",
-        "tags": [
-          "AI",
-          "Security"
-        ],
-        "summary": "Anthropic采取技术措施，旨在防止Claude模型被用于破解安全系统。"
-      },
-      {
-        "id": 50822639,
-        "title": "SwiftCrossUI",
-        "url": "https://swiftcrossui.dev",
-        "domain": "swiftcrossui.dev",
-        "score": 26,
-        "descendants": 3,
-        "by": "frizlab",
-        "tags": [],
-        "summary": "介绍SwiftCrossUI，一个致力于跨平台Swift用户界面开发的框架。"
+        "summary": "诉讼文件披露Anthropic CEO Dario Amodei曾批准抓取LibGen的500万本图书用于模型训练。"
       }
     ],
     "insights": {
       "top_domains": [
         {
-          "domain": "weightspacelabs.ai",
+          "domain": "soghoian.net",
           "count": 1
         },
         {
-          "domain": "news.ycombinator.com",
+          "domain": "sec.cloudapps.cisco.com",
           "count": 1
         },
         {
-          "domain": "github.com",
+          "domain": "olo-desktop.com",
           "count": 1
         }
       ],
-      "avg_score": 345,
+      "avg_score": 288,
       "max_score": {
-        "title": "Nano Banana 3",
-        "score": 1236
+        "title": "The internet needs new locks. Don't let NSA pick them",
+        "score": 761
       },
       "most_discussed": {
-        "title": "Nano Banana 3",
-        "comments": 568
+        "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+        "comments": 353
       },
       "hot_tags": [
         "AI",
-        "Rust",
-        "Security"
+        "Systems",
+        "Hardware"
       ]
     },
-    "summary": "本期Hacker News焦点聚焦于AI领域的行业争议与技术前沿，讨论涵盖了AI高管的信誉质疑、模型安全性控制以及神经网络的新架构探索。同时，硬核技术开发资源（如Rust形式化验证、着色器数学）与独特的工业历史复兴（柯达微缩胶卷）也吸引了广泛的技术社区关注。"
+    "summary": "本期Hacker News焦点集中在重大安全漏洞的持续暴露，包括Cisco、Fortinet及.NET框架的RCE风险，反映了企业级基础设施的紧迫挑战。同时，AI领域动态频出，涵盖了Anthropic新功能、模型研究以及关于数据抓取的法律争议，技术创新与治理议题并重。"
   }
 }
