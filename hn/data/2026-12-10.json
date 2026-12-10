@@ -156,5 +156,151 @@
       ]
     },
     "summary": "本期Hacker News焦点集中在重大安全漏洞的持续暴露，包括Cisco、Fortinet及.NET框架的RCE风险，反映了企业级基础设施的紧迫挑战。同时，AI领域动态频出，涵盖了Anthropic新功能、模型研究以及关于数据抓取的法律争议，技术创新与治理议题并重。"
+  },
+  "evening": {
+    "time": "2026-12-10 19:51",
+    "stories": [
+      {
+        "id": 50836606,
+        "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+        "url": "https://maccus.fr/en/theta-danish-social-network/",
+        "domain": "maccus.fr",
+        "score": 69,
+        "descendants": 11,
+        "by": "qznc",
+        "tags": []
+      },
+      {
+        "id": 50836021,
+        "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+        "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+        "domain": "blog.cloudflare.com",
+        "score": 270,
+        "descendants": 176,
+        "by": "janee",
+        "tags": []
+      },
+      {
+        "id": 50833569,
+        "title": "Run iOS 27 as an App on Android",
+        "url": "https://github.com/tiann/iDroid",
+        "domain": "github.com",
+        "score": 325,
+        "descendants": 120,
+        "by": "jeswin",
+        "tags": [
+          "Systems"
+        ]
+      },
+      {
+        "id": 50835942,
+        "title": "Apple tests locking iPhone apps over missed device payments",
+        "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+        "domain": "geekspin.co",
+        "score": 47,
+        "descendants": 34,
+        "by": "walterbell",
+        "tags": []
+      },
+      {
+        "id": 50826306,
+        "title": "The internet needs new locks. Don't let NSA pick them",
+        "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+        "domain": "soghoian.net",
+        "score": 1135,
+        "descendants": 439,
+        "by": "charlieok",
+        "tags": []
+      },
+      {
+        "id": 50817238,
+        "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+        "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+        "domain": "rollingstone.com",
+        "score": 109,
+        "descendants": 55,
+        "by": "toomuchtodo",
+        "tags": [
+          "AI",
+          "Systems"
+        ]
+      },
+      {
+        "id": 50835779,
+        "title": "Stolen ebike recovery, the FLIT way",
+        "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+        "domain": "flit.bike",
+        "score": 36,
+        "descendants": 31,
+        "by": "mark_undoio",
+        "tags": []
+      },
+      {
+        "id": 50835309,
+        "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+        "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+        "domain": "ollyconn.com",
+        "score": 42,
+        "descendants": 12,
+        "by": "romania1",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 50807851,
+        "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+        "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+        "domain": "blog.bosscher.ch",
+        "score": 199,
+        "descendants": 65,
+        "by": "LaurensBER",
+        "tags": [
+          "Systems"
+        ]
+      },
+      {
+        "id": 50832741,
+        "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+        "url": "https://github.com/facebookresearch/universal-brain",
+        "domain": "github.com",
+        "score": 252,
+        "descendants": 145,
+        "by": "wondersky",
+        "tags": [
+          "AI"
+        ]
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "maccus.fr",
+          "count": 1
+        },
+        {
+          "domain": "blog.cloudflare.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 248,
+      "max_score": {
+        "title": "The internet needs new locks. Don't let NSA pick them",
+        "score": 1135
+      },
+      "most_discussed": {
+        "title": "The internet needs new locks. Don't let NSA pick them",
+        "comments": 439
+      },
+      "hot_tags": [
+        "Systems",
+        "AI"
+      ]
+    },
+    "summary": ""
   }
 }
