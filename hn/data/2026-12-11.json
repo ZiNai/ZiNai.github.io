@@ -1,0 +1,158 @@
+{
+  "morning": {
+    "time": "2026-12-11 03:00",
+    "stories": [
+      {
+        "id": 50842022,
+        "title": "Private equity is making pet care worse, vets and owners say",
+        "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+        "domain": "berkeleyside.org",
+        "score": 127,
+        "descendants": 80,
+        "by": "anigbrowl",
+        "tags": [],
+        "summary": "兽医与宠物主人指出，私募股权的介入正在导致宠物医疗服务质量下滑及成本上升。"
+      },
+      {
+        "id": 50841026,
+        "title": "Gemini Transcribe 1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "domain": "blog.google",
+        "score": 186,
+        "descendants": 74,
+        "by": "acossta",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Google 介绍了一项基于 Gemini 的转录技术，展示了其在处理多语言与复杂音频环境下的潜力。"
+      },
+      {
+        "id": 50836606,
+        "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+        "url": "https://maccus.fr/en/theta-danish-social-network/",
+        "domain": "maccus.fr",
+        "score": 709,
+        "descendants": 325,
+        "by": "qznc",
+        "tags": [],
+        "summary": "一个丹麦非营利性社交平台作为 Facebook 的替代品，在上线两天内即达成两年期的用户增长目标。"
+      },
+      {
+        "id": 50837516,
+        "title": "Qwen-SVG",
+        "url": "https://github.com/QwenLM/Qwen-SVG",
+        "domain": "github.com",
+        "score": 457,
+        "descendants": 72,
+        "by": "theanonymousone",
+        "tags": [],
+        "summary": "开源项目 Qwen-SVG 展示了如何利用模型能力直接生成和编辑 SVG 矢量图形。"
+      },
+      {
+        "id": 50838361,
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "domain": "deepmind.google",
+        "score": 194,
+        "descendants": 23,
+        "by": "acossta",
+        "tags": [],
+        "summary": "DeepMind 推出 AlphaFold Kinome，旨在通过精准建模激酶结构来揭示细胞内部的信号传导机制。"
+      },
+      {
+        "id": 50837118,
+        "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+        "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+        "domain": "hyperknot.com",
+        "score": 2538,
+        "descendants": 639,
+        "by": "hyperknot",
+        "tags": [
+          "Open Source"
+        ],
+        "summary": "GitHub Sponsors 被曝出在处理一笔 1000 美元的捐款时收取了等额的手续费，引发社区对平台抽成透明度的质疑。"
+      },
+      {
+        "id": 50836021,
+        "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+        "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+        "domain": "blog.cloudflare.com",
+        "score": 873,
+        "descendants": 539,
+        "by": "janee",
+        "tags": [],
+        "summary": "Cloudflare 详细解释了因比利时司法管辖区要求，被迫撤下 1.1.1.1 服务及其对用户的影响。"
+      },
+      {
+        "id": 50798046,
+        "title": "Raspberry Pi 5 sees suspend to RAM support",
+        "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
+        "domain": "blog.adafruit.com",
+        "score": 186,
+        "descendants": 76,
+        "by": "ishikawa",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "Raspberry Pi 5 终于获得“挂起到内存”（Suspend to RAM）支持，显著提升了低功耗场景的实用性。"
+      },
+      {
+        "id": 50821619,
+        "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+        "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+        "domain": "latimes.com",
+        "score": 153,
+        "descendants": 68,
+        "by": "mooreds",
+        "tags": [],
+        "summary": "揭秘通用药品名称背后的历史，讲述了芝加哥两名女性如何定义了现代药物的命名规范。"
+      },
+      {
+        "id": 50840177,
+        "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+        "url": "https://news.ycombinator.com/item?id=50840177",
+        "domain": "news.ycombinator.com",
+        "score": 86,
+        "descendants": 74,
+        "by": "ilyaster",
+        "tags": [
+          "AI",
+          "Startup"
+        ],
+        "summary": "社区讨论在 AI 融资热潮下，Y Combinator 是否依然愿意接纳非 AI 领域的初创企业。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "berkeleyside.org",
+          "count": 1
+        },
+        {
+          "domain": "blog.google",
+          "count": 1
+        },
+        {
+          "domain": "maccus.fr",
+          "count": 1
+        }
+      ],
+      "avg_score": 551,
+      "max_score": {
+        "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+        "score": 2538
+      },
+      "most_discussed": {
+        "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+        "comments": 639
+      },
+      "hot_tags": [
+        "AI",
+        "Open Source",
+        "Hardware",
+        "Startup"
+      ]
+    },
+    "summary": "本期 Hacker News 焦点集中于科技行业对公共服务及生态的影响，引发了关于云服务合规性、平台收费机制以及非人工智能初创企业生存空间的广泛讨论。同时，AI 模型在科学科研（如 AlphaFold）及 SVG 生成等领域的应用依然保持着较高的热度。"
+  }
+}
