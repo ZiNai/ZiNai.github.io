@@ -154,5 +154,165 @@
       ]
     },
     "summary": "本期 Hacker News 焦点集中于科技行业对公共服务及生态的影响，引发了关于云服务合规性、平台收费机制以及非人工智能初创企业生存空间的广泛讨论。同时，AI 模型在科学科研（如 AlphaFold）及 SVG 生成等领域的应用依然保持着较高的热度。"
+  },
+  "noon": {
+    "time": "2026-12-11 13:10",
+    "stories": [
+      {
+        "id": 50843712,
+        "title": "GitLab pushes a prompt injection to every instance",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+        "domain": "blog.dera.page",
+        "score": 515,
+        "descendants": 289,
+        "by": "gwehrli",
+        "tags": [
+          "Open Source"
+        ],
+        "summary": "GitLab被指通过更新向所有实例推送Prompt注入漏洞，引发安全担忧。"
+      },
+      {
+        "id": 50847451,
+        "title": "Pretraining Data Can Play a Large Role in Misalignment",
+        "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+        "domain": "alignment.anthropic.com",
+        "score": 100,
+        "descendants": 65,
+        "by": "mlmonkey",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Anthropic研究指出，预训练数据在AI模型产生错位行为中扮演了关键角色。"
+      },
+      {
+        "id": 50847856,
+        "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+        "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+        "domain": "twitter.com",
+        "score": 240,
+        "descendants": 111,
+        "by": "toss1",
+        "tags": [
+          "AI"
+        ],
+        "summary": "传言称美国政府与顶级AI实验室正密谋限制开源AI模型的发展。"
+      },
+      {
+        "id": 50844197,
+        "title": "Bring back netbooks please",
+        "url": "https://jetgirl.art/bring-back-netbooks-please/",
+        "domain": "jetgirl.art",
+        "score": 278,
+        "descendants": 300,
+        "by": "speckx",
+        "tags": [],
+        "summary": "作者呼吁科技界回归小巧便携、专注于生产力的上网本（Netbook）概念。"
+      },
+      {
+        "id": 50842081,
+        "title": "Evangelion UI",
+        "url": "https://www.ff.bio/ui/evangelion",
+        "domain": "ff.bio",
+        "score": 455,
+        "descendants": 103,
+        "by": "frownyface",
+        "tags": [],
+        "summary": "展示了一套灵感源自《新世纪福音战士》的复杂UI设计方案。"
+      },
+      {
+        "id": 50843521,
+        "title": "Attention really is all you need",
+        "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+        "domain": "nickalexander.org",
+        "score": 442,
+        "descendants": 161,
+        "by": "nick007",
+        "tags": [],
+        "summary": "深入解析Transformer核心论文《Attention Is All You Need》的数学原理。"
+      },
+      {
+        "id": 50841026,
+        "title": "Gemini Transcribe 1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "domain": "blog.google",
+        "score": 459,
+        "descendants": 255,
+        "by": "acossta",
+        "tags": [
+          "AI"
+        ],
+        "summary": "谷歌发布Gemini Transcribe，展示了多模态模型在音频转录领域的最新进展。"
+      },
+      {
+        "id": 50821077,
+        "title": "The Leverage Compiler: What the Diamond Age Got Right About the AI Divide",
+        "url": "https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/",
+        "domain": "cloudnetworking.pro",
+        "score": 22,
+        "descendants": 3,
+        "by": "InfraScaler",
+        "tags": [
+          "AI",
+          "Systems"
+        ],
+        "summary": "探讨《钻石时代》中的“杠杆编译器”概念，分析AI时代的技术鸿沟。"
+      },
+      {
+        "id": 50846306,
+        "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+        "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+        "domain": "binary.ninja",
+        "score": 110,
+        "descendants": 42,
+        "by": "piotrgrabowski",
+        "tags": [],
+        "summary": "逆向工程系列文章，详细拆解了如何从固件中提取密钥以破解HDCP 2.x协议。"
+      },
+      {
+        "id": 50823234,
+        "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+        "url": "https://thanosapollo.org/posts/romacs-intro/",
+        "domain": "thanosapollo.org",
+        "score": 170,
+        "descendants": 82,
+        "by": "gjvc",
+        "tags": [
+          "Rust"
+        ],
+        "summary": "介绍使用Rust重写的Romacs编辑器，号称速度快180倍且支持多线程。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "blog.dera.page",
+          "count": 1
+        },
+        {
+          "domain": "alignment.anthropic.com",
+          "count": 1
+        },
+        {
+          "domain": "twitter.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 279,
+      "max_score": {
+        "title": "GitLab pushes a prompt injection to every instance",
+        "score": 515
+      },
+      "most_discussed": {
+        "title": "Bring back netbooks please",
+        "comments": 300
+      },
+      "hot_tags": [
+        "AI",
+        "Open Source",
+        "Systems",
+        "Rust"
+      ]
+    },
+    "summary": "今日Hacker News重点关注AI技术的安全性与伦理挑战，包括模型错位风险及对开源模型的监管讨论。同时，技术界对于高性能开发工具（如Rust重构的Emacs）及硬件复古风潮（Netbooks）表现出浓厚兴趣。"
   }
 }
