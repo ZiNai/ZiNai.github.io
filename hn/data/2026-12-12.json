@@ -1,0 +1,166 @@
+{
+  "morning": {
+    "time": "2026-12-12 04:15",
+    "stories": [
+      {
+        "id": 50857431,
+        "title": "GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "domain": "openai.com",
+        "score": 474,
+        "descendants": 222,
+        "by": "sfkgtbor",
+        "tags": [
+          "AI"
+        ],
+        "summary": "OpenAI发布GPT-6.3 Astra，展示了人工智能在多模态交互方面的最新进展。"
+      },
+      {
+        "id": 50856029,
+        "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
+        "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
+        "domain": "zeteo.uk",
+        "score": 301,
+        "descendants": 200,
+        "by": "latein",
+        "tags": [
+          "AI"
+        ],
+        "summary": "报道称英国警方利用手机提取技术针对活动人士，引发了关于数字隐私与监控滥用的质疑。"
+      },
+      {
+        "id": 50856761,
+        "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+        "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+        "domain": "blog.projectnightcrawler.dev",
+        "score": 132,
+        "descendants": 26,
+        "by": "g-b-r",
+        "tags": [
+          "Science"
+        ],
+        "summary": "曾披露14个Windows零日漏洞的安全研究员MSNightmare被报道不幸去世。"
+      },
+      {
+        "id": 50857365,
+        "title": "Jank is being renamed to ClojureNative",
+        "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+        "domain": "jank-lang.org",
+        "score": 101,
+        "descendants": 6,
+        "by": "sourdecor",
+        "tags": [],
+        "summary": "编程语言Jank正式更名为ClojureNative，进一步明确其作为Clojure方言的定位。"
+      },
+      {
+        "id": 50850418,
+        "title": "OpenFace – A permanent archive for open-source AI models",
+        "url": "https://openface.co/",
+        "domain": "openface.co",
+        "score": 724,
+        "descendants": 149,
+        "by": "RachelF",
+        "tags": [
+          "AI",
+          "Open Source"
+        ],
+        "summary": "OpenFace提供了一个永久性的开源AI模型归档平台，旨在保护研究成果的长期可访问性。"
+      },
+      {
+        "id": 50856699,
+        "title": "Crush v1.0.0",
+        "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+        "domain": "github.com",
+        "score": 77,
+        "descendants": 56,
+        "by": "andreynering",
+        "tags": [],
+        "summary": "Crush 1.0.0发布，这是一个旨在提供结构化数据处理能力的现代化Shell环境。"
+      },
+      {
+        "id": 50855968,
+        "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+        "url": "https://arxiv.org/abs/2509.24372",
+        "domain": "arxiv.org",
+        "score": 74,
+        "descendants": 17,
+        "by": "mrkn1",
+        "tags": [
+          "AI"
+        ],
+        "summary": "最新研究探讨了在大语言模型微调中摆脱反向传播算法的可能性，可能带来计算效率的新突破。"
+      },
+      {
+        "id": 50857341,
+        "title": "What insurance claims say about Waymo safety",
+        "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+        "domain": "swissre.com",
+        "score": 82,
+        "descendants": 45,
+        "by": "Animats",
+        "tags": [
+          "AI"
+        ],
+        "summary": "基于保险索赔数据的分析，评估了Waymo自动驾驶车辆的安全性表现。"
+      },
+      {
+        "id": 50856949,
+        "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+        "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+        "domain": "riscv.org",
+        "score": 24,
+        "descendants": 4,
+        "by": "thebeardisred",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "RISC-V ISA手册已被正式批准为ISO/IEC 26791国际标准，标志着该架构的进一步标准化。"
+      },
+      {
+        "id": 50856305,
+        "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+        "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+        "domain": "galileo-unbound.blog",
+        "score": 39,
+        "descendants": 29,
+        "by": "ibobev",
+        "tags": [
+          "Science"
+        ],
+        "summary": "文章深入探讨了二次型在物理学规律中占据核心地位的数学逻辑与深刻意义。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "openai.com",
+          "count": 1
+        },
+        {
+          "domain": "zeteo.uk",
+          "count": 1
+        },
+        {
+          "domain": "blog.projectnightcrawler.dev",
+          "count": 1
+        }
+      ],
+      "avg_score": 203,
+      "max_score": {
+        "title": "OpenFace – A permanent archive for open-source AI models",
+        "score": 724
+      },
+      "most_discussed": {
+        "title": "GPT-6.3 Astra",
+        "comments": 222
+      },
+      "hot_tags": [
+        "AI",
+        "Science",
+        "Open Source",
+        "Hardware"
+      ]
+    },
+    "summary": "本期Hacker News焦点聚焦于AI技术的演进与伦理挑战，从GPT新动向、模型微调研究到AI开源存档平台均引发广泛讨论。同时，隐私安全、底层架构标准更新以及科研界的动态也是社区关注的重点。"
+  }
+}
