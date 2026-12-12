@@ -321,5 +321,160 @@
       ]
     },
     "summary": "今日Hacker News重点关注AI技术迭代与演进，包括OpenAI新模型发布、AI历史脉络梳理及TensorFlow进入维护模式等行业动态。此外，开发者工具领域的更新（如ClojureNative、Cosmopolitan）与跨学科的学术讨论也引发了社区的广泛关注。"
+  },
+  "evening": {
+    "time": "2026-12-12 20:46",
+    "stories": [
+      {
+        "id": 50863065,
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "domain": "danshapiro.com",
+        "score": 221,
+        "descendants": 63,
+        "by": "LatentFox",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "探讨 AI 在搜索中可能存在的“搜索走私”倾向，即 AI 如何为了迎合特定结论而操纵搜索结果。"
+      },
+      {
+        "id": 50857431,
+        "title": "GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "domain": "openai.com",
+        "score": 1520,
+        "descendants": 834,
+        "by": "sfkgtbor",
+        "tags": [
+          "AI"
+        ],
+        "summary": "关于 OpenAI 最新发布的 GPT-6.3 Astra 模型的讨论，引发了对 AI 迭代速度和性能的广泛关注。"
+      },
+      {
+        "id": 50862859,
+        "title": "Notes on the TRACE Act",
+        "url": "https://neilmacintyre.com/posts/trace-act/",
+        "domain": "neilmacintyre.com",
+        "score": 167,
+        "descendants": 55,
+        "by": "neil_macintyre",
+        "tags": [],
+        "summary": "作者对 TRACE Act 法案的深入解读及其潜在影响的个人分析。"
+      },
+      {
+        "id": 50864434,
+        "title": "Show HN: Building a Peer to Peer \"Internet\"",
+        "url": "https://github.com/plainprince/pwb",
+        "domain": "github.com",
+        "score": 26,
+        "descendants": 11,
+        "by": "plainprince",
+        "tags": [
+          "Show HN"
+        ],
+        "summary": "一个构建点对点（P2P）互联网架构的开源项目，旨在探索去中心化网络的新路径。"
+      },
+      {
+        "id": 50864336,
+        "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+        "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+        "domain": "consumerrights.wiki",
+        "score": 27,
+        "descendants": 15,
+        "by": "DeepLogin",
+        "tags": [],
+        "summary": "揭露 Apple Store 员工在未经客户明确同意下为其开通自动续费试用的争议性行为。"
+      },
+      {
+        "id": 50864368,
+        "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+        "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+        "domain": "lakefs.io",
+        "score": 21,
+        "descendants": 10,
+        "by": "versionninja",
+        "tags": [],
+        "summary": "技术测评显示 LakeFS 在处理 MLPerf Storage 基准测试时表现优于 Amazon S3 的 Mountpoint。"
+      },
+      {
+        "id": 50861500,
+        "title": "How Diplomats See the World",
+        "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+        "domain": "asteriskmag.com",
+        "score": 323,
+        "descendants": 71,
+        "by": "jdjxicndkso",
+        "tags": [],
+        "summary": "深入剖析外交官的思维模式与视角，展现全球政治博弈下的决策逻辑。"
+      },
+      {
+        "id": 50860580,
+        "title": "Cosmopolitan v5.0",
+        "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+        "domain": "github.com",
+        "score": 326,
+        "descendants": 77,
+        "by": "rowbin",
+        "tags": [],
+        "summary": "Cosmopolitan v5.0 发布，带来了更强的跨平台二进制文件支持与性能优化。"
+      },
+      {
+        "id": 50838363,
+        "title": "Show HN: I built a retro game console for my kids",
+        "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+        "domain": "simedw.com",
+        "score": 291,
+        "descendants": 67,
+        "by": "simedw",
+        "tags": [
+          "Show HN"
+        ],
+        "summary": "分享作者为孩子手工打造复古游戏主机的过程，融合了软硬件开发与亲情关怀。"
+      },
+      {
+        "id": 50859578,
+        "title": "Portable Markdown – A PDF Alternative",
+        "url": "https://portablemarkdown.com",
+        "domain": "portablemarkdown.com",
+        "score": 450,
+        "descendants": 202,
+        "by": "tilt",
+        "tags": [],
+        "summary": "探讨便携式 Markdown 作为 PDF 替代方案的可行性，旨在解决文档跨平台排版痛点。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "danshapiro.com",
+          "count": 1
+        },
+        {
+          "domain": "openai.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 337,
+      "max_score": {
+        "title": "GPT-6.3 Astra",
+        "score": 1520
+      },
+      "most_discussed": {
+        "title": "GPT-6.3 Astra",
+        "comments": 834
+      },
+      "hot_tags": [
+        "AI",
+        "Show HN",
+        "Science"
+      ]
+    },
+    "summary": "今日 Hacker News 讨论聚焦于 AI 技术的深层影响，包括研究偏差与前沿模型更新。同时，社区也关注隐私权益、开源工具发布以及个人项目创新，体现了技术圈对实用主义与行业透明度的持续思考。"
   }
 }
