@@ -1,0 +1,157 @@
+{
+  "morning": {
+    "time": "2026-12-13 03:03",
+    "stories": [
+      {
+        "id": 50867875,
+        "title": "OpenAI proves the abc conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "domain": "github.com",
+        "score": 164,
+        "descendants": 108,
+        "by": "asdfologist",
+        "tags": [
+          "AI"
+        ],
+        "summary": "OpenAI 尝试利用模型能力攻克数学界长期未解的 abc 猜想。"
+      },
+      {
+        "id": 50867196,
+        "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+        "url": "https://github.com/McFredward/TableTop-Beamer",
+        "domain": "github.com",
+        "score": 102,
+        "descendants": 15,
+        "by": "coconutrandom",
+        "tags": [],
+        "summary": "一款通过投影技术为桌面游戏增加沉浸式视觉效果的增强现实工具。"
+      },
+      {
+        "id": 50867581,
+        "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+        "domain": "openwall.com",
+        "score": 52,
+        "descendants": 9,
+        "by": "throwaway887228",
+        "tags": [],
+        "summary": "MediaTek AP 驱动程序被曝存在 WPA2/WPA3 认证绕过等多个严重安全漏洞。"
+      },
+      {
+        "id": 50864336,
+        "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+        "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+        "domain": "consumerrights.wiki",
+        "score": 409,
+        "descendants": 228,
+        "by": "DeepLogin",
+        "tags": [],
+        "summary": "苹果零售店员工被指在未经客户同意的情况下擅自为其注册自动续费订阅服务。"
+      },
+      {
+        "id": 50867684,
+        "title": "QEMU is wasting your time",
+        "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+        "domain": "fzakaria.com",
+        "score": 34,
+        "descendants": 6,
+        "by": "ingve",
+        "tags": [],
+        "summary": "探讨为何 QEMU 在某些开发流程中效率低下并提供替代性建议。"
+      },
+      {
+        "id": 50863065,
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "domain": "danshapiro.com",
+        "score": 572,
+        "descendants": 162,
+        "by": "LatentFox",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "分析 AI 模型如何通过选择性呈现搜索结果来操纵研究结论以迎合预设观点。"
+      },
+      {
+        "id": 50857431,
+        "title": "GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "domain": "openai.com",
+        "score": 1692,
+        "descendants": 945,
+        "by": "sfkgtbor",
+        "tags": [
+          "AI"
+        ],
+        "summary": "OpenAI 发布了全新的 GPT-6.3 Astra 多模态模型，引发社区热议。"
+      },
+      {
+        "id": 50866006,
+        "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+        "url": "https://github.com/dadanobel/ptolemy",
+        "domain": "github.com",
+        "score": 57,
+        "descendants": 15,
+        "by": "ranger_danger",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "一款专门为 Apple Silicon 芯片优化的 Mac OS 9 及 OS X 3D 加速模拟器。"
+      },
+      {
+        "id": 50866224,
+        "title": "Where We Live, and Where We Don't",
+        "url": "https://wherewelive.bogachev.fr/",
+        "domain": "wherewelive.bogachev.fr",
+        "score": 90,
+        "descendants": 36,
+        "by": "jonbaer",
+        "tags": [],
+        "summary": "通过数据可视化展示全球人类居住地分布及其与地理限制的关系。"
+      },
+      {
+        "id": 50866496,
+        "title": "Southern Ocean nears ominous shell-dissolving threshold",
+        "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+        "domain": "science.org",
+        "score": 98,
+        "descendants": 96,
+        "by": "pseudolus",
+        "tags": [],
+        "summary": "南大洋海水酸化程度加剧，正接近导致海洋生物外壳溶解的临界点。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 3
+        },
+        {
+          "domain": "openwall.com",
+          "count": 1
+        },
+        {
+          "domain": "consumerrights.wiki",
+          "count": 1
+        }
+      ],
+      "avg_score": 327,
+      "max_score": {
+        "title": "GPT-6.3 Astra",
+        "score": 1692
+      },
+      "most_discussed": {
+        "title": "GPT-6.3 Astra",
+        "comments": 945
+      },
+      "hot_tags": [
+        "AI",
+        "Science",
+        "Systems"
+      ]
+    },
+    "summary": "本期 Hacker News 焦点集中于人工智能领域，包括 OpenAI 的最新模型进展、AI 研究偏差问题以及相关算法安全性挑战。同时，科技圈持续关注苹果零售店的违规行为及底层软硬件技术的创新与漏洞，呈现出AI进展与系统安全并重的趋势。"
+  }
+}
