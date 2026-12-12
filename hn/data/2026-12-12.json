@@ -162,5 +162,164 @@
       ]
     },
     "summary": "本期Hacker News焦点聚焦于AI技术的演进与伦理挑战，从GPT新动向、模型微调研究到AI开源存档平台均引发广泛讨论。同时，隐私安全、底层架构标准更新以及科研界的动态也是社区关注的重点。"
+  },
+  "noon": {
+    "time": "2026-12-12 12:59",
+    "stories": [
+      {
+        "id": 50857431,
+        "title": "GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "domain": "openai.com",
+        "score": 1260,
+        "descendants": 714,
+        "by": "sfkgtbor",
+        "tags": [
+          "AI"
+        ],
+        "summary": "OpenAI发布GPT-6.3 Astra，展示了新一代AI模型的能力与性能提升。"
+      },
+      {
+        "id": 50860580,
+        "title": "Cosmopolitan v5.0",
+        "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+        "domain": "github.com",
+        "score": 193,
+        "descendants": 39,
+        "by": "rowbin",
+        "tags": [],
+        "summary": "Cosmopolitan发布5.0版本，继续推进跨平台C语言库的兼容性与便携性。"
+      },
+      {
+        "id": 50859578,
+        "title": "Portable Markdown – A PDF Alternative",
+        "url": "https://portablemarkdown.com",
+        "domain": "portablemarkdown.com",
+        "score": 282,
+        "descendants": 133,
+        "by": "tilt",
+        "tags": [],
+        "summary": "提出一种名为Portable Markdown的格式，旨在作为PDF文档的现代化轻量替代方案。"
+      },
+      {
+        "id": 50838363,
+        "title": "Show HN: I built a retro game console for my kids",
+        "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+        "domain": "simedw.com",
+        "score": 162,
+        "descendants": 41,
+        "by": "simedw",
+        "tags": [
+          "Show HN"
+        ],
+        "summary": "一位开发者分享了为孩子亲手制作复古游戏机的过程与技术实现。"
+      },
+      {
+        "id": 50859662,
+        "title": "Detecting unreported random number generation in scientific papers",
+        "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+        "domain": "moreisdifferent.blog",
+        "score": 211,
+        "descendants": 30,
+        "by": "RachelF",
+        "tags": [
+          "Science"
+        ],
+        "summary": "探讨如何通过技术手段检测科研论文中潜在的不当随机数生成行为，维护学术诚信。"
+      },
+      {
+        "id": 50857365,
+        "title": "Jank is being renamed to ClojureNative",
+        "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+        "domain": "jank-lang.org",
+        "score": 328,
+        "descendants": 63,
+        "by": "sourdecor",
+        "tags": [],
+        "summary": "编程语言Jank正式更名为ClojureNative，旨在强化其作为Clojure原生实现的角色。"
+      },
+      {
+        "id": 50861500,
+        "title": "How Diplomats See the World",
+        "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+        "domain": "asteriskmag.com",
+        "score": 75,
+        "descendants": 22,
+        "by": "jdjxicndkso",
+        "tags": [],
+        "summary": "深入分析外交官群体如何看待国际关系及世界秩序的构建。"
+      },
+      {
+        "id": 50859459,
+        "title": "A kind thing more people should do",
+        "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+        "domain": "unturnedhovel.bearblog.dev",
+        "score": 141,
+        "descendants": 36,
+        "by": "lioeters",
+        "tags": [],
+        "summary": "一篇关于鼓励人们进行简单善举，旨在提升社会温度与连接的随笔。"
+      },
+      {
+        "id": 50861666,
+        "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+        "url": "https://eraofai.org/",
+        "domain": "eraofai.org",
+        "score": 25,
+        "descendants": 8,
+        "by": "baursha",
+        "tags": [
+          "AI",
+          "Show HN",
+          "Hardware"
+        ],
+        "summary": "一个开源的时间轴项目，记录了自1700年以来人工智能领域的重要发展里程碑。"
+      },
+      {
+        "id": 50860741,
+        "title": "TensorFlow Enters Maintenance Mode",
+        "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+        "domain": "developers.googleblog.com",
+        "score": 47,
+        "descendants": 7,
+        "by": "bear_with_me",
+        "tags": [
+          "AI"
+        ],
+        "summary": "谷歌官方宣布TensorFlow进入维护模式，标志着深度学习框架生态的重大转折。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "openai.com",
+          "count": 1
+        },
+        {
+          "domain": "github.com",
+          "count": 1
+        },
+        {
+          "domain": "portablemarkdown.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 272,
+      "max_score": {
+        "title": "GPT-6.3 Astra",
+        "score": 1260
+      },
+      "most_discussed": {
+        "title": "GPT-6.3 Astra",
+        "comments": 714
+      },
+      "hot_tags": [
+        "AI",
+        "Show HN",
+        "Science",
+        "Hardware"
+      ]
+    },
+    "summary": "今日Hacker News重点关注AI技术迭代与演进，包括OpenAI新模型发布、AI历史脉络梳理及TensorFlow进入维护模式等行业动态。此外，开发者工具领域的更新（如ClojureNative、Cosmopolitan）与跨学科的学术讨论也引发了社区的广泛关注。"
   }
 }
