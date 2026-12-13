@@ -1,0 +1,160 @@
+{
+  "morning": {
+    "time": "2026-12-14 02:36",
+    "stories": [
+      {
+        "id": 50875702,
+        "title": "Apple's password reset is offline with error 503",
+        "url": "https://iforgot.apple.com/",
+        "domain": "iforgot.apple.com",
+        "score": 285,
+        "descendants": 137,
+        "by": "sandebert",
+        "tags": [],
+        "summary": "苹果密码重置页面遭遇 503 错误，导致相关服务大面积不可用。"
+      },
+      {
+        "id": 50876644,
+        "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+        "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+        "domain": "quesma.com",
+        "score": 179,
+        "descendants": 89,
+        "by": "kotrys_bartas",
+        "tags": [],
+        "summary": "作者利用旧 Echo Dot 音箱开发，将家乡实景转化为 144 平方公里的开放世界游戏。"
+      },
+      {
+        "id": 50876782,
+        "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+        "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+        "domain": "github.com",
+        "score": 114,
+        "descendants": 23,
+        "by": "thepirateface",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍一种为开源 AI 模型生成确定性 BitTorrent 信息哈希的标准化方案。"
+      },
+      {
+        "id": 50876802,
+        "title": "First Steps on a New Server",
+        "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+        "domain": "david.alvarezrosa.com",
+        "score": 206,
+        "descendants": 112,
+        "by": "dalvrosa",
+        "tags": [],
+        "summary": "详细总结了配置一台新服务器时的最佳实践与安全加固步骤。"
+      },
+      {
+        "id": 50875205,
+        "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+        "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+        "domain": "kaust.edu.sa",
+        "score": 170,
+        "descendants": 67,
+        "by": "giuliomagnifico",
+        "tags": [],
+        "summary": "科研团队开发出一种新型工程织物，可在极端高温下为人体皮肤降温高达 12°C。"
+      },
+      {
+        "id": 50872798,
+        "title": "Ask HN: What are you optimistic about?",
+        "url": "https://news.ycombinator.com/item?id=50872798",
+        "domain": "news.ycombinator.com",
+        "score": 480,
+        "descendants": 910,
+        "by": "joddystreet",
+        "tags": [
+          "Ask HN"
+        ],
+        "summary": "Hacker News 年度热门讨论：询问社区成员对未来的哪些方面抱有乐观态度。"
+      },
+      {
+        "id": 50839509,
+        "title": "Lap: A Lisp Assembly Program for x86-64",
+        "url": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
+        "domain": "funcall.blogspot.com",
+        "score": 34,
+        "descendants": 4,
+        "by": "nemoniac",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "介绍一个面向 x86-64 架构的轻量级 Lisp 汇编程序设计项目。"
+      },
+      {
+        "id": 50874752,
+        "title": "Disappearing White Christmas",
+        "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+        "domain": "adriankrebs.ch",
+        "score": 282,
+        "descendants": 158,
+        "by": "hubraumhugo",
+        "tags": [],
+        "summary": "通过气象数据分析气候变化如何导致“白色圣诞节”景象日益消失。"
+      },
+      {
+        "id": 50809004,
+        "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
+        "url": "https://garo-lang.interjectedfuture.com/",
+        "domain": "garo-lang.interjectedfuture.com",
+        "score": 72,
+        "descendants": 21,
+        "by": "iamwil",
+        "tags": [
+          "Show HN"
+        ],
+        "summary": "展示一种将数组编程语言特性与朝鲜文字（Hangul）结合的实验性编程语言。"
+      },
+      {
+        "id": 50870018,
+        "title": "I found re-used images in Alzheimer's papers",
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "domain": "science.caseyhandmer.com",
+        "score": 664,
+        "descendants": 300,
+        "by": "momentmaker",
+        "tags": [
+          "Science"
+        ],
+        "summary": "作者深入调查并揭露了阿尔茨海默病研究论文中存在图片重复使用的学术不端行为。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "iforgot.apple.com",
+          "count": 1
+        },
+        {
+          "domain": "quesma.com",
+          "count": 1
+        },
+        {
+          "domain": "github.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 249,
+      "max_score": {
+        "title": "I found re-used images in Alzheimer's papers",
+        "score": 664
+      },
+      "most_discussed": {
+        "title": "Ask HN: What are you optimistic about?",
+        "comments": 910
+      },
+      "hot_tags": [
+        "AI",
+        "Ask HN",
+        "Systems",
+        "Show HN",
+        "Science"
+      ]
+    },
+    "summary": "本期 Hacker News 焦点集中在 AI 研究的工程实践、科研诚信调查以及基础设施故障等技术议题。同时，社区也展现了对跨界技术应用与未来乐观主义的广泛讨论，反映了开发者对深度技术挑战和学术伦理关注的持续热度。"
+  }
+}
