@@ -153,5 +153,162 @@
       ]
     },
     "summary": "本期 Hacker News 焦点集中于人工智能领域，包括 OpenAI 的最新模型进展、AI 研究偏差问题以及相关算法安全性挑战。同时，科技圈持续关注苹果零售店的违规行为及底层软硬件技术的创新与漏洞，呈现出AI进展与系统安全并重的趋势。"
+  },
+  "noon": {
+    "time": "2026-12-13 11:48",
+    "stories": [
+      {
+        "id": 50870018,
+        "title": "I found re-used images in Alzheimer's papers",
+        "url": "https://science.caseyhandmer.com/alzheimers/",
+        "domain": "science.caseyhandmer.com",
+        "score": 364,
+        "descendants": 160,
+        "by": "momentmaker",
+        "tags": [
+          "Science"
+        ],
+        "summary": "研究人员发现多篇阿尔茨海默病相关的学术论文存在图像重复利用的造假嫌疑。"
+      },
+      {
+        "id": 50870672,
+        "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+        "url": "https://math.mit.edu/~drew/erh/",
+        "domain": "math.mit.edu",
+        "score": 222,
+        "descendants": 131,
+        "by": "pelican0",
+        "tags": [
+          "AI"
+        ],
+        "summary": "OpenAI 针对扩展黎曼猜想提出的证明方案已成功通过 Lean 自动化定理证明器的校验。"
+      },
+      {
+        "id": 50867875,
+        "title": "The abc conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "domain": "github.com",
+        "score": 504,
+        "descendants": 481,
+        "by": "asdfologist",
+        "tags": [],
+        "summary": "关于数学界著名难题“abc猜想”的详细技术文档与讨论。"
+      },
+      {
+        "id": 50871717,
+        "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+        "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+        "domain": "quantumcomputingreport.com",
+        "score": 29,
+        "descendants": 6,
+        "by": "gmays",
+        "tags": [],
+        "summary": "S-Transistors 宣布石墨烯晶体管在试点晶圆生产线上的良品率已达到 99.86%。"
+      },
+      {
+        "id": 50871407,
+        "title": "Installing PWA just became way easier",
+        "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+        "domain": "blogs.windows.com",
+        "score": 84,
+        "descendants": 22,
+        "by": "sandromaglione",
+        "tags": [],
+        "summary": "Windows 平台改进了渐进式 Web 应用（PWA）的安装流程，降低了用户使用门槛。"
+      },
+      {
+        "id": 50867196,
+        "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+        "url": "https://github.com/McFredward/TableTop-Beamer",
+        "domain": "github.com",
+        "score": 294,
+        "descendants": 58,
+        "by": "coconutrandom",
+        "tags": [],
+        "summary": "一种将大气投影映射技术应用于桌面棋盘游戏的开源实现方案。"
+      },
+      {
+        "id": 50869674,
+        "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+        "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+        "domain": "tunbury.org",
+        "score": 102,
+        "descendants": 5,
+        "by": "UncleOxidant",
+        "tags": [
+          "Systems",
+          "Hardware"
+        ],
+        "summary": "介绍一个在 FPGA 上实现的、能够运行 OCaml 字节码的 CPU 设计项目。"
+      },
+      {
+        "id": 50869171,
+        "title": "Cat Petting Simulator",
+        "url": "https://pet-the-cat.pages.dev/",
+        "domain": "pet-the-cat.pages.dev",
+        "score": 158,
+        "descendants": 62,
+        "by": "cainxinth",
+        "tags": [],
+        "summary": "一个旨在模拟撸猫体验的休闲互动网页游戏。"
+      },
+      {
+        "id": 50867581,
+        "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+        "domain": "openwall.com",
+        "score": 292,
+        "descendants": 89,
+        "by": "throwaway887228",
+        "tags": [],
+        "summary": "MediaTek AP 驱动程序被发现存在多个严重安全漏洞，涉及认证绕过与密钥恢复。"
+      },
+      {
+        "id": 50825662,
+        "title": "Teaching distributed SQLite to agree on what time it is",
+        "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
+        "domain": "philipotoole.com",
+        "score": 14,
+        "descendants": 0,
+        "by": "otoolep",
+        "tags": [
+          "Database"
+        ],
+        "summary": "探讨如何让分布式 SQLite 数据库在节点间达成统一的时间共识。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "science.caseyhandmer.com",
+          "count": 1
+        },
+        {
+          "domain": "math.mit.edu",
+          "count": 1
+        }
+      ],
+      "avg_score": 206,
+      "max_score": {
+        "title": "The abc conjecture [pdf]",
+        "score": 504
+      },
+      "most_discussed": {
+        "title": "The abc conjecture [pdf]",
+        "comments": 481
+      },
+      "hot_tags": [
+        "Science",
+        "AI",
+        "Systems",
+        "Hardware",
+        "Database"
+      ]
+    },
+    "summary": "本期 Hacker News 焦点集中在硬核科学与数学领域，关于阿尔茨海默病研究图像造假及黎曼猜想证明的讨论引发广泛关注。同时，科技圈对芯片技术突破、操作系统交互优化以及开源软硬件项目也表现出浓厚兴趣。"
   }
 }
