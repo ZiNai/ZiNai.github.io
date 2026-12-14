@@ -1,0 +1,158 @@
+{
+  "morning": {
+    "time": "2026-12-15 04:10",
+    "stories": [
+      {
+        "id": 50895017,
+        "title": "Skydive",
+        "url": "https://openai.com/index/meet-skydive/",
+        "domain": "openai.com",
+        "score": 341,
+        "descendants": 293,
+        "by": "amima",
+        "tags": [],
+        "summary": "OpenAI推出的Skydive项目引发了社区对其技术目标与应用场景的热议。"
+      },
+      {
+        "id": 50889013,
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+        "domain": "api-docs.deepseek.com",
+        "score": 1517,
+        "descendants": 673,
+        "by": "dares2573",
+        "tags": [],
+        "summary": "DeepSeek发布了v4.1-Flash版本，进一步展示了国产大模型在效率与性能上的持续迭代。"
+      },
+      {
+        "id": 50894458,
+        "title": "Permission received from Arm to keep running this site",
+        "url": "https://arm.jonpalmisc.com/?date=20261214",
+        "domain": "arm.jonpalmisc.com",
+        "score": 392,
+        "descendants": 50,
+        "by": "tech234a",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "开发者获Arm官方授权，得以继续运营其记录相关技术信息的独立站点。"
+      },
+      {
+        "id": 50893169,
+        "title": "Gemini Agent",
+        "url": "https://gemini.google/overview/agent/",
+        "domain": "gemini.google",
+        "score": 189,
+        "descendants": 107,
+        "by": "asdfologist",
+        "tags": [
+          "AI"
+        ],
+        "summary": "谷歌推出的Gemini Agent展示了AI模型向自主代理模式演进的新动向。"
+      },
+      {
+        "id": 50893491,
+        "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+        "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+        "domain": "lighthousereports.com",
+        "score": 130,
+        "descendants": 13,
+        "by": "bhrlady",
+        "tags": [
+          "Systems",
+          "Security"
+        ],
+        "summary": "调查指出美国网络安全公司Kryptos Logic曾为Predator间谍软件提供核心技术支持。"
+      },
+      {
+        "id": 50894248,
+        "title": "No home",
+        "url": "https://ethanmarcotte.com/wrote/no-home/",
+        "domain": "ethanmarcotte.com",
+        "score": 97,
+        "descendants": 34,
+        "by": "mikhael",
+        "tags": [],
+        "summary": "作者通过个人叙事探讨了在数字化与职业生活中寻找归属感的困境。"
+      },
+      {
+        "id": 50893962,
+        "title": "I cut GTA Online loading times by 70% (2021)",
+        "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+        "domain": "nee.lv",
+        "score": 103,
+        "descendants": 31,
+        "by": "ohy",
+        "tags": [],
+        "summary": "重温经典技术案例：开发者如何通过底层优化将GTA Online的加载时间缩短70%。"
+      },
+      {
+        "id": 50891222,
+        "title": "Service Degradation on Microsoft 365",
+        "url": "https://status.cloud.microsoft/#2026-12-14",
+        "domain": "status.cloud.microsoft",
+        "score": 200,
+        "descendants": 88,
+        "by": "rmedaer",
+        "tags": [],
+        "summary": "微软365服务出现大面积性能降级，影响了全球用户的办公协同体验。"
+      },
+      {
+        "id": 50894740,
+        "title": "Simulating iOS and Android",
+        "url": "https://peachsim.com/why",
+        "domain": "peachsim.com",
+        "score": 42,
+        "descendants": 3,
+        "by": "nwienert",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "介绍一款用于模拟iOS和Android环境的测试工具及其在开发中的应用。"
+      },
+      {
+        "id": 50889233,
+        "title": "HashiCorp HCP Terraform is still down after the weekend",
+        "url": "https://status.hashicorp.com",
+        "domain": "status.hashicorp.com",
+        "score": 421,
+        "descendants": 262,
+        "by": "Atreiden",
+        "tags": [],
+        "summary": "HashiCorp的HCP Terraform服务在经历周末后依然处于宕机状态，引发用户对云基础设施可靠性的担忧。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "openai.com",
+          "count": 1
+        },
+        {
+          "domain": "api-docs.deepseek.com",
+          "count": 1
+        },
+        {
+          "domain": "arm.jonpalmisc.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 343,
+      "max_score": {
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "score": 1517
+      },
+      "most_discussed": {
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "comments": 673
+      },
+      "hot_tags": [
+        "Systems",
+        "Hardware",
+        "AI",
+        "Security"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中于人工智能领域的快速演进与争议，DeepSeek新模型发布与OpenAI的Skydive项目引发高度关注。此外，多项云服务与基础设施的稳定性问题，以及关于网络安全与软件优化的技术讨论构成了当下的技术社区热点。"
+  }
+}
