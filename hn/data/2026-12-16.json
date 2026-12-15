@@ -1,0 +1,162 @@
+{
+  "morning": {
+    "time": "2026-12-16 01:22",
+    "stories": [
+      {
+        "id": 50906571,
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "domain": "github.com",
+        "score": 447,
+        "descendants": 155,
+        "by": "edent",
+        "tags": [
+          "Systems",
+          "Security",
+          "Science"
+        ],
+        "summary": "研究员因苹果未响应，选择公开 iOS 零日漏洞细节。"
+      },
+      {
+        "id": 50906896,
+        "title": "Amazon is stealing your voice",
+        "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+        "domain": "ericdidierbolton.com",
+        "score": 85,
+        "descendants": 29,
+        "by": "edbltn",
+        "tags": [],
+        "summary": "文章质疑亚马逊非法利用用户声音数据，引发关于科技巨头隐私权的辩论。"
+      },
+      {
+        "id": 50903585,
+        "title": "Principles of Loop Engineering",
+        "url": "https://jonathannen.com/principles-of-loop-engineering/",
+        "domain": "jonathannen.com",
+        "score": 374,
+        "descendants": 244,
+        "by": "goatley",
+        "tags": [],
+        "summary": "深度解析循环工程（Loop Engineering）的核心原则及其在系统设计中的应用。"
+      },
+      {
+        "id": 50906074,
+        "title": "Ask HN: How do I stop getting dumber",
+        "url": "https://news.ycombinator.com/item?id=50906074",
+        "domain": "news.ycombinator.com",
+        "score": 133,
+        "descendants": 132,
+        "by": "akapadia4",
+        "tags": [
+          "Ask HN"
+        ],
+        "summary": "Hacker News 社区探讨如何对抗认知退化，分享提升个人思维质量的策略。"
+      },
+      {
+        "id": 50905922,
+        "title": "Perplexity: The Browser in the Agent API",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+        "domain": "perplexity.ai",
+        "score": 53,
+        "descendants": 25,
+        "by": "gmays",
+        "tags": [
+          "Web"
+        ],
+        "summary": "Perplexity 宣布推出 Agent API，进一步推动浏览器向自动化智能代理演进。"
+      },
+      {
+        "id": 50905672,
+        "title": "This Weight Does Not Spark Joy",
+        "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+        "domain": "ianbarber.blog",
+        "score": 50,
+        "descendants": 3,
+        "by": "hasheddan",
+        "tags": [],
+        "summary": "探讨体重管理与健康生活方式，反思个人习惯与自我效能感。"
+      },
+      {
+        "id": 50906936,
+        "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "domain": "help.openai.com",
+        "score": 16,
+        "descendants": 3,
+        "by": "polyrand",
+        "tags": [
+          "AI"
+        ],
+        "summary": "OpenAI 宣布 ChatGPT 的聊天、工作与代码模式将共享统一的使用限制额度。"
+      },
+      {
+        "id": 50906148,
+        "title": "ZRuby: A Ruby Implementation in Zig",
+        "url": "https://github.com/tenderlove/zruby",
+        "domain": "github.com",
+        "score": 22,
+        "descendants": 0,
+        "by": "ksec",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "一个基于 Zig 语言实现的高性能 Ruby 解释器项目。"
+      },
+      {
+        "id": 50872035,
+        "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+        "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+        "domain": "nytimes.com",
+        "score": 41,
+        "descendants": 26,
+        "by": "bookofjoe",
+        "tags": [],
+        "summary": "波士顿地区发生多起猫头鹰袭击行人的事件，尽管首要嫌疑鸟已被捕，攻击却仍在持续。"
+      },
+      {
+        "id": 50887502,
+        "title": "Polish Diacritics: How To?",
+        "url": "https://www.twardoch.com/download/polishhowto/index.html",
+        "domain": "twardoch.com",
+        "score": 96,
+        "descendants": 56,
+        "by": "pndy",
+        "tags": [],
+        "summary": "详尽指南，介绍如何在不同计算平台和环境下高效输入与处理波兰语变音符号。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "ericdidierbolton.com",
+          "count": 1
+        },
+        {
+          "domain": "jonathannen.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 132,
+      "max_score": {
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "score": 447
+      },
+      "most_discussed": {
+        "title": "Principles of Loop Engineering",
+        "comments": 244
+      },
+      "hot_tags": [
+        "Systems",
+        "Security",
+        "Science",
+        "Ask HN",
+        "Web"
+      ]
+    },
+    "summary": "本期 Hacker News 焦点集中在网络安全漏洞披露与科技巨头争议，涵盖了从 iOS 零日漏洞、亚马逊语音隐私忧虑到 AI 工具迭代的广泛技术议题。讨论内容兼具深度的系统架构探讨与个人成长焦虑，展现了开发者群体对前沿技术实践及其社会影响的持续关注。"
+  }
+}
