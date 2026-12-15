@@ -154,5 +154,156 @@
       ]
     },
     "summary": "本期Hacker News焦点集中于人工智能领域的快速演进与争议，DeepSeek新模型发布与OpenAI的Skydive项目引发高度关注。此外，多项云服务与基础设施的稳定性问题，以及关于网络安全与软件优化的技术讨论构成了当下的技术社区热点。"
+  },
+  "evening": {
+    "time": "2026-12-15 17:22",
+    "stories": [
+      {
+        "id": 50899404,
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "domain": "simonwillison.net",
+        "score": 587,
+        "descendants": 261,
+        "by": "bigwheels",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍GPT-6.3 Astra在视频生成与3D建模领域展现出的强劲性能与技术突破。"
+      },
+      {
+        "id": 50895017,
+        "title": "Skydive",
+        "url": "https://openai.com/index/meet-skydive/",
+        "domain": "openai.com",
+        "score": 1390,
+        "descendants": 1186,
+        "by": "amima",
+        "tags": [],
+        "summary": "OpenAI发布名为Skydive的新项目，引发社区对模型功能与未来应用的广泛猜测与讨论。"
+      },
+      {
+        "id": 50889013,
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+        "domain": "api-docs.deepseek.com",
+        "score": 2141,
+        "descendants": 903,
+        "by": "dares2573",
+        "tags": [],
+        "summary": "DeepSeek v4.1-Flash版本上线，展示了其在高效大模型推理与API性能上的最新进展。"
+      },
+      {
+        "id": 50902382,
+        "title": "Beal's Conjecture Solved [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+        "domain": "github.com",
+        "score": 22,
+        "descendants": 7,
+        "by": "bananaflag",
+        "tags": [],
+        "summary": "数学界重大新闻：有报告称贝尔猜想（Beal's Conjecture）已被成功证明。"
+      },
+      {
+        "id": 50854178,
+        "title": "How to get P-384 certificates from Let's Encrypt",
+        "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+        "domain": "sslboard.com",
+        "score": 136,
+        "descendants": 49,
+        "by": "weddpros",
+        "tags": [
+          "Security"
+        ],
+        "summary": "指导如何在Let's Encrypt环境中配置并获取P-384椭圆曲线加密证书的技术教程。"
+      },
+      {
+        "id": 50872804,
+        "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+        "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+        "domain": "notebookcheck.net",
+        "score": 52,
+        "descendants": 32,
+        "by": "thunderbong",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "Oxide Computer公司分享其内部技术评审流程，探讨如何构建高质量的工程决策体系。"
+      },
+      {
+        "id": 50895419,
+        "title": "Technical Review at Oxide",
+        "url": "https://rfd.shared.oxide.computer/rfd/0801",
+        "domain": "rfd.shared.oxide.computer",
+        "score": 363,
+        "descendants": 108,
+        "by": "steveklabnik",
+        "tags": []
+      },
+      {
+        "id": 50865952,
+        "title": "Mecari – Japanese pronunciation and pitch accent predictor",
+        "url": "https://google.github.io/mecari/",
+        "domain": "google.github.io",
+        "score": 28,
+        "descendants": 5,
+        "by": "glebm",
+        "tags": [],
+        "summary": "介绍谷歌开源的Mecari项目，旨在辅助用户预测日语单词的发音与声调。"
+      },
+      {
+        "id": 50896804,
+        "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+        "url": "https://github.com/ds-kimi/keytremor",
+        "domain": "github.com",
+        "score": 321,
+        "descendants": 95,
+        "by": "daRealDodo",
+        "tags": [],
+        "summary": "研究发现MacBook内置的运动传感器可能被恶意利用以窃取用户的键盘输入信息。"
+      },
+      {
+        "id": 50897197,
+        "title": "Unauthorized access to the information system of France's Ministry of Finance",
+        "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+        "domain": "presse.economie.gouv.fr",
+        "score": 221,
+        "descendants": 56,
+        "by": "LelouBil",
+        "tags": [],
+        "summary": "法国财政部信息系统遭到未经授权的访问，引发了关于政府机构网络安全防护的关注。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "simonwillison.net",
+          "count": 1
+        },
+        {
+          "domain": "openai.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 526,
+      "max_score": {
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "score": 2141
+      },
+      "most_discussed": {
+        "title": "Skydive",
+        "comments": 1186
+      },
+      "hot_tags": [
+        "AI",
+        "Security",
+        "Hardware"
+      ]
+    },
+    "summary": "今日Hacker News的关注重点集中在AI前沿技术的爆发与安全隐患上，DeepSeek与OpenAI的新模型发布引发了关于生成式能力的热烈讨论。此外，硬件传感器隐私问题及国家级金融系统安全漏洞也成为技术社区关注的焦点。"
   }
 }
