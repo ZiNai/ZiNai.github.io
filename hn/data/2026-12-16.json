@@ -1,128 +1,134 @@
 {
   "morning": {
-    "time": "2026-12-16 01:22",
+    "time": "2026-12-16 07:55",
     "stories": [
       {
         "id": 50906571,
         "title": "Researcher releases iOS zero-day after no response from Apple",
         "url": "https://github.com/lostfnm/hotd0g",
         "domain": "github.com",
-        "score": 447,
-        "descendants": 155,
+        "score": 1640,
+        "descendants": 820,
         "by": "edent",
         "tags": [
           "Systems",
           "Security",
           "Science"
         ],
-        "summary": "研究员因苹果未响应，选择公开 iOS 零日漏洞细节。"
+        "summary": "研究人员在苹果公司未回应的情况下，公开了iOS零日漏洞的具体细节。"
       },
       {
-        "id": 50906896,
-        "title": "Amazon is stealing your voice",
-        "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
-        "domain": "ericdidierbolton.com",
-        "score": 85,
-        "descendants": 29,
-        "by": "edbltn",
-        "tags": [],
-        "summary": "文章质疑亚马逊非法利用用户声音数据，引发关于科技巨头隐私权的辩论。"
+        "id": 50910525,
+        "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+        "url": "https://www.health100.com/phr_privacy_policy",
+        "domain": "health100.com",
+        "score": 239,
+        "descendants": 77,
+        "by": "sklargh",
+        "tags": [
+          "AI"
+        ],
+        "summary": "CVS强制用户使用处方应用程序，被指利用健康数据训练AI并进行商业广告变现。"
       },
       {
-        "id": 50903585,
-        "title": "Principles of Loop Engineering",
-        "url": "https://jonathannen.com/principles-of-loop-engineering/",
-        "domain": "jonathannen.com",
-        "score": 374,
-        "descendants": 244,
-        "by": "goatley",
+        "id": 50909348,
+        "title": "OpenPilot 1.0",
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "domain": "blog.comma.ai",
+        "score": 489,
+        "descendants": 178,
+        "by": "aghuang",
         "tags": [],
-        "summary": "深度解析循环工程（Loop Engineering）的核心原则及其在系统设计中的应用。"
+        "summary": "Comma.ai正式发布自动驾驶开源系统OpenPilot 1.0版本。"
+      },
+      {
+        "id": 50911482,
+        "title": "Gemini Decision 2",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "domain": "blog.google",
+        "score": 82,
+        "descendants": 34,
+        "by": "ravenical",
+        "tags": [
+          "AI"
+        ],
+        "summary": "谷歌官方博客发布关于Gemini决策过程的后续更新说明。"
+      },
+      {
+        "id": 50905886,
+        "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+        "url": "https://news.ycombinator.com/item?id=50905886",
+        "domain": "news.ycombinator.com",
+        "score": 74,
+        "descendants": 32,
+        "by": "windsor",
+        "tags": [
+          "Show HN"
+        ],
+        "summary": "Dedalus Machines项目尝试通过优化架构，重塑EC2云计算的执行效率。"
       },
       {
         "id": 50906074,
         "title": "Ask HN: How do I stop getting dumber",
         "url": "https://news.ycombinator.com/item?id=50906074",
         "domain": "news.ycombinator.com",
-        "score": 133,
-        "descendants": 132,
+        "score": 538,
+        "descendants": 395,
         "by": "akapadia4",
         "tags": [
           "Ask HN"
         ],
-        "summary": "Hacker News 社区探讨如何对抗认知退化，分享提升个人思维质量的策略。"
+        "summary": "Hacker News社区针对如何保持认知敏锐度、防止智力退化展开的热烈讨论。"
       },
       {
-        "id": 50905922,
-        "title": "Perplexity: The Browser in the Agent API",
-        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-        "domain": "perplexity.ai",
-        "score": 53,
-        "descendants": 25,
-        "by": "gmays",
-        "tags": [
-          "Web"
-        ],
-        "summary": "Perplexity 宣布推出 Agent API，进一步推动浏览器向自动化智能代理演进。"
-      },
-      {
-        "id": 50905672,
-        "title": "This Weight Does Not Spark Joy",
-        "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-        "domain": "ianbarber.blog",
-        "score": 50,
-        "descendants": 3,
-        "by": "hasheddan",
-        "tags": [],
-        "summary": "探讨体重管理与健康生活方式，反思个人习惯与自我效能感。"
-      },
-      {
-        "id": 50906936,
-        "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "domain": "help.openai.com",
-        "score": 16,
-        "descendants": 3,
-        "by": "polyrand",
-        "tags": [
-          "AI"
-        ],
-        "summary": "OpenAI 宣布 ChatGPT 的聊天、工作与代码模式将共享统一的使用限制额度。"
-      },
-      {
-        "id": 50906148,
-        "title": "ZRuby: A Ruby Implementation in Zig",
-        "url": "https://github.com/tenderlove/zruby",
+        "id": 50907779,
+        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+        "url": "https://github.com/rfgplk/fibmalloc",
         "domain": "github.com",
-        "score": 22,
-        "descendants": 0,
-        "by": "ksec",
+        "score": 132,
+        "descendants": 32,
+        "by": "rfgplk",
         "tags": [
           "Systems"
         ],
-        "summary": "一个基于 Zig 语言实现的高性能 Ruby 解释器项目。"
+        "summary": "Fibmalloc作为一种新型通用内存分配器，声称在性能上优于现有主流方案。"
       },
       {
-        "id": 50872035,
-        "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
-        "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
-        "domain": "nytimes.com",
-        "score": 41,
-        "descendants": 26,
-        "by": "bookofjoe",
-        "tags": [],
-        "summary": "波士顿地区发生多起猫头鹰袭击行人的事件，尽管首要嫌疑鸟已被捕，攻击却仍在持续。"
+        "id": 50905666,
+        "title": "Go Contributions in the LLM Era",
+        "url": "https://go.dev/blog/llm-era",
+        "domain": "go.dev",
+        "score": 290,
+        "descendants": 95,
+        "by": "technics256",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Go语言官方探讨在大模型时代背景下，代码贡献模式与开发实践的演变。"
       },
       {
-        "id": 50887502,
-        "title": "Polish Diacritics: How To?",
-        "url": "https://www.twardoch.com/download/polishhowto/index.html",
-        "domain": "twardoch.com",
-        "score": 96,
-        "descendants": 56,
-        "by": "pndy",
+        "id": 50906767,
+        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "url": "https://jo3-l.dev/posts/chonky-sdk/",
+        "domain": "jo3-l.dev",
+        "score": 153,
+        "descendants": 94,
+        "by": "jo3_l",
+        "tags": [
+          "AI"
+        ],
+        "summary": "开发者吐槽引入Anthropic和OpenAI SDK导致Go二进制文件体积暴增75MB的经历。"
+      },
+      {
+        "id": 50910904,
+        "title": "Statement on Blacklight Findings",
+        "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+        "domain": "ipd.uw.edu",
+        "score": 31,
+        "descendants": 3,
+        "by": "nradov",
         "tags": [],
-        "summary": "详尽指南，介绍如何在不同计算平台和环境下高效输入与处理波兰语变音符号。"
+        "summary": "华盛顿大学蛋白质设计研究所针对Blacklight研究发现发表正式声明。"
       }
     ],
     "insights": {
@@ -132,31 +138,31 @@
           "count": 2
         },
         {
-          "domain": "ericdidierbolton.com",
-          "count": 1
+          "domain": "news.ycombinator.com",
+          "count": 2
         },
         {
-          "domain": "jonathannen.com",
+          "domain": "health100.com",
           "count": 1
         }
       ],
-      "avg_score": 132,
+      "avg_score": 367,
       "max_score": {
         "title": "Researcher releases iOS zero-day after no response from Apple",
-        "score": 447
+        "score": 1640
       },
       "most_discussed": {
-        "title": "Principles of Loop Engineering",
-        "comments": 244
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "comments": 820
       },
       "hot_tags": [
+        "AI",
         "Systems",
         "Security",
         "Science",
-        "Ask HN",
-        "Web"
+        "Show HN"
       ]
     },
-    "summary": "本期 Hacker News 焦点集中在网络安全漏洞披露与科技巨头争议，涵盖了从 iOS 零日漏洞、亚马逊语音隐私忧虑到 AI 工具迭代的广泛技术议题。讨论内容兼具深度的系统架构探讨与个人成长焦虑，展现了开发者群体对前沿技术实践及其社会影响的持续关注。"
+    "summary": "本期Hacker News焦点集中在AI技术应用、大语言模型对开发工具链的影响，以及网络安全隐私挑战。开发者们正密切关注AI工具带来的二进制膨胀等工程副作用，同时围绕iOS漏洞披露及企业数据隐私行为引发了关于技术开放与商业伦理的广泛讨论。"
   }
 }
