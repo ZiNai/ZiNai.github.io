@@ -326,5 +326,161 @@
       ]
     },
     "summary": "今日Hacker News讨论焦点主要集中在AI技术的发展与安全监管、iOS安全漏洞披露以及科技行业中的测试伦理问题。开源AI的未来方向、AI辅助工具在安全领域的应用以及技术基础设施的性能优化，反映了社区在推动技术进步的同时，对行业透明度和安全性的高度关注。"
+  },
+  "evening": {
+    "time": "2026-12-16 18:28",
+    "stories": [
+      {
+        "id": 50917218,
+        "title": "Fiat EV for €9990",
+        "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+        "domain": "autonext.co",
+        "score": 33,
+        "descendants": 17,
+        "by": "tosh",
+        "tags": [],
+        "summary": "菲亚特推出售价仅9990欧元的电动汽车，旨在进一步压低入门级电车价格。"
+      },
+      {
+        "id": 50912948,
+        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+        "domain": "youtube.com",
+        "score": 698,
+        "descendants": 176,
+        "by": "zdw",
+        "tags": [],
+        "summary": "Google发布Gemini决策更新，继续完善其大模型的技术逻辑与产品路径。"
+      },
+      {
+        "id": 50906571,
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "domain": "github.com",
+        "score": 2205,
+        "descendants": 1097,
+        "by": "edent",
+        "tags": [
+          "Systems",
+          "Security",
+          "Science"
+        ],
+        "summary": "一名研究人员因苹果长期无视漏洞反馈，直接在GitHub上公开了iOS零日漏洞详情。"
+      },
+      {
+        "id": 50914441,
+        "title": "AI attack tools are making margin calls on tech debt",
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "domain": "krebsonsecurity.com",
+        "score": 235,
+        "descendants": 153,
+        "by": "notfried",
+        "tags": [
+          "AI"
+        ],
+        "summary": "安全专家警告，自动化AI攻击工具正在加速利用企业的技术债务引发连锁风险。"
+      },
+      {
+        "id": 50909348,
+        "title": "OpenPilot 1.0",
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "domain": "blog.comma.ai",
+        "score": 882,
+        "descendants": 312,
+        "by": "aghuang",
+        "tags": [],
+        "summary": "Comma.ai发布OpenPilot 1.0版本，标志着其开源驾驶辅助系统进入正式稳定阶段。"
+      },
+      {
+        "id": 50873515,
+        "title": "Myths of Maths: The Golden Ratio",
+        "url": "https://plus.maths.org/myths-maths-golden-ratio",
+        "domain": "plus.maths.org",
+        "score": 28,
+        "descendants": 5,
+        "by": "vismit2000",
+        "tags": [],
+        "summary": "文章深入探讨了关于黄金分割率的常见数学迷思与误区。"
+      },
+      {
+        "id": 50910525,
+        "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+        "url": "https://www.health100.com/phr_privacy_policy",
+        "domain": "health100.com",
+        "score": 372,
+        "descendants": 106,
+        "by": "sklargh",
+        "tags": [
+          "Security"
+        ],
+        "summary": "Health100个人健康记录服务更新了其隐私与安全政策，引发用户对数据合规的关注。"
+      },
+      {
+        "id": 50911482,
+        "title": "Gemini Decision 2",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "domain": "blog.google",
+        "score": 436,
+        "descendants": 126,
+        "by": "ravenical",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 50916849,
+        "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+        "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+        "domain": "upi.com",
+        "score": 45,
+        "descendants": 15,
+        "by": "nephihaha",
+        "tags": [],
+        "summary": "报告指出，2026年全球加密货币被盗案件中，有83%的攻击行为与朝鲜相关。"
+      },
+      {
+        "id": 50914594,
+        "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+        "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+        "domain": "github.com",
+        "score": 111,
+        "descendants": 34,
+        "by": "vedanshbhartia",
+        "tags": [],
+        "summary": "论文探讨了在L[1/2]时间复杂度下求解椭圆曲线离散对数问题的研究进展。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "autonext.co",
+          "count": 1
+        },
+        {
+          "domain": "youtube.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 504,
+      "max_score": {
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "score": 2205
+      },
+      "most_discussed": {
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "comments": 1097
+      },
+      "hot_tags": [
+        "Security",
+        "AI",
+        "Systems",
+        "Science"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中在技术安全与隐私争议，包括iOS零日漏洞披露与电视厂商作弊丑闻。同时，行业在前沿算法、AI治理及自动驾驶领域展现出持续的技术演进与监管讨论。"
   }
 }
