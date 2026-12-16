@@ -1,0 +1,168 @@
+{
+  "morning": {
+    "time": "2026-12-17 04:42",
+    "stories": [
+      {
+        "id": 50924202,
+        "title": "The End of Anna's Archive",
+        "url": "https://annas-archive.gl/",
+        "domain": "annas-archive.gl",
+        "score": 898,
+        "descendants": 208,
+        "by": "jarboot",
+        "tags": [],
+        "summary": "知名学术资源库Anna's Archive宣布关停，引发了关于知识传播与版权边界的激烈讨论。"
+      },
+      {
+        "id": 50924548,
+        "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+        "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+        "domain": "dbg.re",
+        "score": 101,
+        "descendants": 17,
+        "by": "MrFinch",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "安全研究人员发现iOS系统在拒绝相机权限后，特定应用仍存在绕过限制调用摄像头的风险。"
+      },
+      {
+        "id": 50925298,
+        "title": "Gemini Live 1 and Gemini Live Duplex 1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "domain": "blog.google",
+        "score": 41,
+        "descendants": 2,
+        "by": "acossta",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Google正式推出Gemini Live及Duplex功能，旨在提升AI的实时互动与语音交互能力。"
+      },
+      {
+        "id": 50925154,
+        "title": "Own Your Phone Initiative",
+        "url": "https://www.ownyourphone.org/",
+        "domain": "ownyourphone.org",
+        "score": 44,
+        "descendants": 3,
+        "by": "todsacerdoti",
+        "tags": [],
+        "summary": "“Own Your Phone”倡议呼吁用户夺回移动设备控制权，抵制软件闭源与生态围墙。"
+      },
+      {
+        "id": 50923985,
+        "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+        "domain": "redis.io",
+        "score": 87,
+        "descendants": 21,
+        "by": "wondersky",
+        "tags": [
+          "Database"
+        ],
+        "summary": "Redis官方证实遭遇数据泄露，涉及26个客户数据库的约8.4MB备份文件被窃取。"
+      },
+      {
+        "id": 50924467,
+        "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+        "domain": "math.mit.edu",
+        "score": 53,
+        "descendants": 14,
+        "by": "throwway262515",
+        "tags": [
+          "AI"
+        ],
+        "summary": "数学领域探讨Alpöge-Anon-Claude研究之后，关于函数场算术几何定理的进一步进展。"
+      },
+      {
+        "id": 50920167,
+        "title": "Micron and Apple expand partnership with American-made memory",
+        "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+        "domain": "apple.com",
+        "score": 339,
+        "descendants": 135,
+        "by": "frizlab",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "苹果与美光科技深化合作伙伴关系，强调扩大美国本土制造的存储芯片供应。"
+      },
+      {
+        "id": 50921804,
+        "title": "AI undermines decades of research on effective problem solving",
+        "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+        "domain": "fast.ai",
+        "score": 214,
+        "descendants": 88,
+        "by": "eigenBasis",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "Fast.ai文章指出，AI技术的普及可能正在削弱数十年来积累的问题解决研究方法论。"
+      },
+      {
+        "id": 50920909,
+        "title": "Opensky – Open-source alternative to OpenAI Skydive",
+        "url": "https://github.com/saadkamal/opensky",
+        "domain": "github.com",
+        "score": 308,
+        "descendants": 87,
+        "by": "alfanick",
+        "tags": [
+          "AI",
+          "Open Source"
+        ],
+        "summary": "Opensky项目作为OpenAI Skydive的开源替代品，致力于提供透明且可控的网络性能分析工具。"
+      },
+      {
+        "id": 50921547,
+        "title": "Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "domain": "blog.google",
+        "score": 540,
+        "descendants": 247,
+        "by": "acossta",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Google发布Gemini Titanium模型，针对复杂任务的推理性能进行了重大性能升级。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "blog.google",
+          "count": 2
+        },
+        {
+          "domain": "annas-archive.gl",
+          "count": 1
+        },
+        {
+          "domain": "dbg.re",
+          "count": 1
+        }
+      ],
+      "avg_score": 262,
+      "max_score": {
+        "title": "The End of Anna's Archive",
+        "score": 898
+      },
+      "most_discussed": {
+        "title": "Gemini Titanium",
+        "comments": 247
+      },
+      "hot_tags": [
+        "AI",
+        "Systems",
+        "Database",
+        "Science",
+        "Open Source"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中在科技巨头动态与安全隐私议题，包括Gemini系列模型的发布与争议，以及Redis数据泄露和iOS权限管理的潜在漏洞。此外，开源倡议与学术界的深度讨论也引发了社区对技术自主权及AI研究影响的广泛关注。"
+  }
+}
