@@ -328,159 +328,161 @@
     "summary": "今日Hacker News讨论焦点主要集中在AI技术的发展与安全监管、iOS安全漏洞披露以及科技行业中的测试伦理问题。开源AI的未来方向、AI辅助工具在安全领域的应用以及技术基础设施的性能优化，反映了社区在推动技术进步的同时，对行业透明度和安全性的高度关注。"
   },
   "evening": {
-    "time": "2026-12-16 18:28",
+    "time": "2026-12-16 22:57",
     "stories": [
       {
-        "id": 50917218,
-        "title": "Fiat EV for €9990",
-        "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
-        "domain": "autonext.co",
-        "score": 33,
-        "descendants": 17,
-        "by": "tosh",
+        "id": 50917360,
+        "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+        "url": "https://cloud-lab-lovis.vercel.app",
+        "domain": "cloud-lab-lovis.vercel.app",
+        "score": 270,
+        "descendants": 47,
+        "by": "Ericuka",
+        "tags": [
+          "Web"
+        ],
+        "summary": "通过 WebGL 2 技术在浏览器端实时渲染体积云的视觉演示。"
+      },
+      {
+        "id": 50919789,
+        "title": "Decoupling the Unix Dynamic Linker from the C Library",
+        "url": "https://arxiv.org/abs/2612.23815",
+        "domain": "arxiv.org",
+        "score": 35,
+        "descendants": 7,
+        "by": "mfrw",
         "tags": [],
-        "summary": "菲亚特推出售价仅9990欧元的电动汽车，旨在进一步压低入门级电车价格。"
+        "summary": "探讨将 Unix 动态链接器与 C 库分离的研究论文。"
+      },
+      {
+        "id": 50918356,
+        "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+        "url": "https://blog.ui.com/article/introducing-unifi-remote",
+        "domain": "blog.ui.com",
+        "score": 89,
+        "descendants": 35,
+        "by": "reimertz",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "Ubiquiti 发布 UniFi 远程管理及硬件 KVM 设备，扩充其网络硬件生态。"
       },
       {
         "id": 50912948,
         "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
         "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
         "domain": "youtube.com",
-        "score": 698,
-        "descendants": 176,
+        "score": 862,
+        "descendants": 256,
         "by": "zdw",
         "tags": [],
-        "summary": "Google发布Gemini决策更新，继续完善其大模型的技术逻辑与产品路径。"
+        "summary": "Rtings 发现某电视厂商通过固件识别其评测设备以进行针对性作弊。"
       },
       {
         "id": 50906571,
         "title": "Researcher releases iOS zero-day after no response from Apple",
         "url": "https://github.com/lostfnm/hotd0g",
         "domain": "github.com",
-        "score": 2205,
-        "descendants": 1097,
+        "score": 2365,
+        "descendants": 1175,
         "by": "edent",
         "tags": [
           "Systems",
           "Security",
           "Science"
         ],
-        "summary": "一名研究人员因苹果长期无视漏洞反馈，直接在GitHub上公开了iOS零日漏洞详情。"
+        "summary": "研究员因多次反馈无果，公开披露了苹果 iOS 系统的一个零日漏洞。"
       },
       {
         "id": 50914441,
         "title": "AI attack tools are making margin calls on tech debt",
         "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
         "domain": "krebsonsecurity.com",
-        "score": 235,
-        "descendants": 153,
+        "score": 343,
+        "descendants": 218,
         "by": "notfried",
         "tags": [
           "AI"
         ],
-        "summary": "安全专家警告，自动化AI攻击工具正在加速利用企业的技术债务引发连锁风险。"
-      },
-      {
-        "id": 50909348,
-        "title": "OpenPilot 1.0",
-        "url": "https://blog.comma.ai/openpilot1.0/",
-        "domain": "blog.comma.ai",
-        "score": 882,
-        "descendants": 312,
-        "by": "aghuang",
-        "tags": [],
-        "summary": "Comma.ai发布OpenPilot 1.0版本，标志着其开源驾驶辅助系统进入正式稳定阶段。"
+        "summary": "分析 AI 攻击工具如何加速暴露企业系统中的技术债务问题。"
       },
       {
         "id": 50873515,
         "title": "Myths of Maths: The Golden Ratio",
         "url": "https://plus.maths.org/myths-maths-golden-ratio",
         "domain": "plus.maths.org",
-        "score": 28,
-        "descendants": 5,
+        "score": 116,
+        "descendants": 29,
         "by": "vismit2000",
         "tags": [],
-        "summary": "文章深入探讨了关于黄金分割率的常见数学迷思与误区。"
+        "summary": "数学科普文章，通过揭露关于黄金分割率的常见误区进行正本清源。"
       },
       {
-        "id": 50910525,
-        "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-        "url": "https://www.health100.com/phr_privacy_policy",
-        "domain": "health100.com",
-        "score": 372,
-        "descendants": 106,
-        "by": "sklargh",
-        "tags": [
-          "Security"
-        ],
-        "summary": "Health100个人健康记录服务更新了其隐私与安全政策，引发用户对数据合规的关注。"
-      },
-      {
-        "id": 50911482,
-        "title": "Gemini Decision 2",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-        "domain": "blog.google",
-        "score": 436,
-        "descendants": 126,
-        "by": "ravenical",
-        "tags": [
-          "AI"
-        ]
-      },
-      {
-        "id": 50916849,
-        "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-        "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-        "domain": "upi.com",
-        "score": 45,
-        "descendants": 15,
-        "by": "nephihaha",
+        "id": 50909348,
+        "title": "OpenPilot 1.0",
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "domain": "blog.comma.ai",
+        "score": 989,
+        "descendants": 343,
+        "by": "aghuang",
         "tags": [],
-        "summary": "报告指出，2026年全球加密货币被盗案件中，有83%的攻击行为与朝鲜相关。"
+        "summary": "Comma.ai 正式发布 OpenPilot 1.0 版本，标志着其开源驾驶辅助系统进入成熟期。"
       },
       {
-        "id": 50914594,
-        "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-        "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-        "domain": "github.com",
-        "score": 111,
-        "descendants": 34,
-        "by": "vedanshbhartia",
+        "id": 50917420,
+        "title": "Pwned Rewind: Your Data Breach History in Review",
+        "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+        "domain": "troyhunt.com",
+        "score": 59,
+        "descendants": 18,
+        "by": "meysamazad",
         "tags": [],
-        "summary": "论文探讨了在L[1/2]时间复杂度下求解椭圆曲线离散对数问题的研究进展。"
+        "summary": "Troy Hunt 推出“Pwned Rewind”服务，回顾年度个人数据泄露风险历史。"
+      },
+      {
+        "id": 50887950,
+        "title": "WD TrackFlex switches between conventional and shingled capacity levels",
+        "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
+        "domain": "blocksandfiles.com",
+        "score": 7,
+        "descendants": 0,
+        "by": "rbanffy",
+        "tags": [],
+        "summary": "WD TrackFlex 技术揭示了硬盘如何在传统记录模式与叠瓦式磁记录之间切换。"
       }
     ],
     "insights": {
       "top_domains": [
         {
-          "domain": "github.com",
-          "count": 2
-        },
-        {
-          "domain": "autonext.co",
+          "domain": "cloud-lab-lovis.vercel.app",
           "count": 1
         },
         {
-          "domain": "youtube.com",
+          "domain": "arxiv.org",
+          "count": 1
+        },
+        {
+          "domain": "blog.ui.com",
           "count": 1
         }
       ],
-      "avg_score": 504,
+      "avg_score": 514,
       "max_score": {
         "title": "Researcher releases iOS zero-day after no response from Apple",
-        "score": 2205
+        "score": 2365
       },
       "most_discussed": {
         "title": "Researcher releases iOS zero-day after no response from Apple",
-        "comments": 1097
+        "comments": 1175
       },
       "hot_tags": [
-        "Security",
-        "AI",
+        "Web",
+        "Hardware",
         "Systems",
+        "Security",
         "Science"
       ]
     },
-    "summary": "本期Hacker News焦点集中在技术安全与隐私争议，包括iOS零日漏洞披露与电视厂商作弊丑闻。同时，行业在前沿算法、AI治理及自动驾驶领域展现出持续的技术演进与监管讨论。"
+    "summary": "今日 Hacker News 重点关注前沿技术与网络安全风险，涵盖从 WebGL 云渲染到 AI 对基础设施影响的技术趋势。同时，针对苹果零日漏洞处理、厂商固件操纵以及数据泄露等安全议题引发了社区的高度讨论与争议。"
   }
 }
