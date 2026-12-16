@@ -164,5 +164,167 @@
       ]
     },
     "summary": "本期Hacker News焦点集中在AI技术应用、大语言模型对开发工具链的影响，以及网络安全隐私挑战。开发者们正密切关注AI工具带来的二进制膨胀等工程副作用，同时围绕iOS漏洞披露及企业数据隐私行为引发了关于技术开放与商业伦理的广泛讨论。"
+  },
+  "noon": {
+    "time": "2026-12-16 13:30",
+    "stories": [
+      {
+        "id": 50912948,
+        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+        "domain": "youtube.com",
+        "score": 406,
+        "descendants": 86,
+        "by": "zdw",
+        "tags": [],
+        "summary": "Rtings发现电视固件针对其评测标准进行了针对性优化，引发关于硬件测试透明度的质疑。"
+      },
+      {
+        "id": 50906571,
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "domain": "github.com",
+        "score": 1960,
+        "descendants": 1013,
+        "by": "edent",
+        "tags": [
+          "Systems",
+          "Security",
+          "Science"
+        ],
+        "summary": "研究人员因苹果未及时响应漏洞报告，公开了iOS零日漏洞的具体细节。"
+      },
+      {
+        "id": 50909348,
+        "title": "OpenPilot 1.0",
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "domain": "blog.comma.ai",
+        "score": 718,
+        "descendants": 273,
+        "by": "aghuang",
+        "tags": [],
+        "summary": "Comma.ai发布OpenPilot 1.0版本，标志着其开源驾驶辅助系统进入新的里程碑。"
+      },
+      {
+        "id": 50910525,
+        "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+        "url": "https://www.health100.com/phr_privacy_policy",
+        "domain": "health100.com",
+        "score": 356,
+        "descendants": 101,
+        "by": "sklargh",
+        "tags": [
+          "Security"
+        ],
+        "summary": "关于Health100个人健康记录隐私政策的分析，探讨了医疗数据安全与隐私合规问题。"
+      },
+      {
+        "id": 50914441,
+        "title": "AI attack tools are making margin calls on tech debt",
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "domain": "krebsonsecurity.com",
+        "score": 79,
+        "descendants": 46,
+        "by": "notfried",
+        "tags": [
+          "AI"
+        ],
+        "summary": "分析AI攻击工具如何利用技术债务，加剧企业安全系统的风险与维护压力。"
+      },
+      {
+        "id": 50911482,
+        "title": "Gemini Decision 2",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "domain": "blog.google",
+        "score": 311,
+        "descendants": 93,
+        "by": "ravenical",
+        "tags": [
+          "AI"
+        ],
+        "summary": "谷歌分享关于Gemini模型决策机制的最新技术进展与说明。"
+      },
+      {
+        "id": 50913660,
+        "title": "Way faster lossless compression with LLMs",
+        "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+        "domain": "blog.voyageai.com",
+        "score": 77,
+        "descendants": 26,
+        "by": "fzliu",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍如何利用大语言模型（LLM）实现大幅提升的无损压缩技术。"
+      },
+      {
+        "id": 50913048,
+        "title": "We call upon Congress to protect open source and open-weight A.I.",
+        "url": "https://openintelligence.foundation/protect-open-models/",
+        "domain": "openintelligence.foundation",
+        "score": 570,
+        "descendants": 228,
+        "by": "blueSky1989",
+        "tags": [
+          "Open Source"
+        ],
+        "summary": "呼吁美国国会保护开源及开放权重AI模型，反对针对性的监管限制。"
+      },
+      {
+        "id": 50900295,
+        "title": "The 'magical' Shell history: Atuin",
+        "url": "https://swissmakers.ch/en/shell-history-atuin/",
+        "domain": "swissmakers.ch",
+        "score": 12,
+        "descendants": 0,
+        "by": "ankitg12",
+        "tags": [],
+        "summary": "介绍Atuin：一款功能强大的工具，旨在彻底改变传统的Shell历史记录管理方式。"
+      },
+      {
+        "id": 50912733,
+        "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+        "domain": "aeaweb.org",
+        "score": 80,
+        "descendants": 63,
+        "by": "brandonb",
+        "tags": [],
+        "summary": "一项经济学研究显示，医院关闭反而因病患向更优质医疗机构分流而降低了死亡率。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "youtube.com",
+          "count": 1
+        },
+        {
+          "domain": "github.com",
+          "count": 1
+        },
+        {
+          "domain": "blog.comma.ai",
+          "count": 1
+        }
+      ],
+      "avg_score": 457,
+      "max_score": {
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "score": 1960
+      },
+      "most_discussed": {
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "comments": 1013
+      },
+      "hot_tags": [
+        "AI",
+        "Security",
+        "Systems",
+        "Science",
+        "Open Source"
+      ]
+    },
+    "summary": "今日Hacker News讨论焦点主要集中在AI技术的发展与安全监管、iOS安全漏洞披露以及科技行业中的测试伦理问题。开源AI的未来方向、AI辅助工具在安全领域的应用以及技术基础设施的性能优化，反映了社区在推动技术进步的同时，对行业透明度和安全性的高度关注。"
   }
 }
