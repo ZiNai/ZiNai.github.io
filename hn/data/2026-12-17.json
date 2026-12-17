@@ -164,5 +164,170 @@
       ]
     },
     "summary": "本期Hacker News焦点集中在科技巨头动态与安全隐私议题，包括Gemini系列模型的发布与争议，以及Redis数据泄露和iOS权限管理的潜在漏洞。此外，开源倡议与学术界的深度讨论也引发了社区对技术自主权及AI研究影响的广泛关注。"
+  },
+  "noon": {
+    "time": "2026-12-17 11:45",
+    "stories": [
+      {
+        "id": 50927980,
+        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+        "url": "https://news.ycombinator.com/item?id=50927980",
+        "domain": "news.ycombinator.com",
+        "score": 601,
+        "descendants": 250,
+        "by": "slopinthebag",
+        "tags": [
+          "Security"
+        ],
+        "summary": "加拿大通过 C-22 法案引发隐私担忧，导致部分科技公司撤离该国市场。"
+      },
+      {
+        "id": 50924202,
+        "title": "The end of Anna's Archive",
+        "url": "https://annas-archive.gl/",
+        "domain": "annas-archive.gl",
+        "score": 2544,
+        "descendants": 623,
+        "by": "jarboot",
+        "tags": [],
+        "summary": "知名文献资源平台 Anna's Archive 宣布停止服务，引发学术获取渠道的讨论。"
+      },
+      {
+        "id": 50925154,
+        "title": "Own Your Phone",
+        "url": "https://www.ownyourphone.org/",
+        "domain": "ownyourphone.org",
+        "score": 799,
+        "descendants": 243,
+        "by": "todsacerdoti",
+        "tags": [],
+        "summary": "倡导通过去中心化技术和自主控制权实现用户对手机设备真正所有权的理念。"
+      },
+      {
+        "id": 50928210,
+        "title": "Linux privilege escalation on every kernel from v4.20",
+        "url": "https://seclists.org/oss-sec/2026/q4/1214",
+        "domain": "seclists.org",
+        "score": 177,
+        "descendants": 57,
+        "by": "MarcScott",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "Linux 内核发现影响所有 v4.20 版本以来的严重特权提升漏洞。"
+      },
+      {
+        "id": 50928992,
+        "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+        "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+        "domain": "pgbouncer.org",
+        "score": 66,
+        "descendants": 7,
+        "by": "wondersky",
+        "tags": [
+          "Security"
+        ],
+        "summary": "PgBouncer 发布 1.26.2 版本修复了包括 MD5 密码认证在内的 10 个 CVE 漏洞。"
+      },
+      {
+        "id": 50924548,
+        "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+        "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+        "domain": "dbg.re",
+        "score": 368,
+        "descendants": 102,
+        "by": "MrFinch",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "研究发现即使拒绝相机权限，某些 iOS 应用仍能通过特定方式绕过限制调用摄像头。"
+      },
+      {
+        "id": 50925121,
+        "title": "Upcoming Critical PHP Security Release",
+        "url": "https://www.php.net/archive/2026.php",
+        "domain": "php.net",
+        "score": 165,
+        "descendants": 97,
+        "by": "xd",
+        "tags": [
+          "Security"
+        ],
+        "summary": "PHP 官方预告即将发布针对关键安全漏洞的补丁更新。"
+      },
+      {
+        "id": 50925298,
+        "title": "Gemini Live 1 and Gemini Live Duplex 1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "domain": "blog.google",
+        "score": 249,
+        "descendants": 102,
+        "by": "acossta",
+        "tags": [
+          "AI"
+        ],
+        "summary": "谷歌发布关于 Gemini Live 1 及 Duplex 1 的技术与功能更新说明。"
+      },
+      {
+        "id": 50927560,
+        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+        "url": "https://wisdomtable.ai/",
+        "domain": "wisdomtable.ai",
+        "score": 161,
+        "descendants": 35,
+        "by": "pmandelstein",
+        "tags": [
+          "AI",
+          "Show HN"
+        ],
+        "summary": "一位 80 岁开发者利用 AI 构建了一个旨在分享人生智慧的互动平台。"
+      },
+      {
+        "id": 50923985,
+        "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+        "domain": "redis.io",
+        "score": 294,
+        "descendants": 79,
+        "by": "wondersky",
+        "tags": [
+          "Database"
+        ],
+        "summary": "Redis 官方确认遭遇数据泄露，涉及部分客户备份数据库的安全风险。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 1
+        },
+        {
+          "domain": "annas-archive.gl",
+          "count": 1
+        },
+        {
+          "domain": "ownyourphone.org",
+          "count": 1
+        }
+      ],
+      "avg_score": 542,
+      "max_score": {
+        "title": "The end of Anna's Archive",
+        "score": 2544
+      },
+      "most_discussed": {
+        "title": "The end of Anna's Archive",
+        "comments": 623
+      },
+      "hot_tags": [
+        "Security",
+        "Systems",
+        "AI",
+        "Show HN",
+        "Database"
+      ]
+    },
+    "summary": "今日 Hacker News 的焦点高度集中在科技安全与隐私领域，涵盖了重大系统漏洞、数据泄露事件及反制措施。此外，关于隐私法律变动、开源平台关停以及 AI 技术的最新应用也引发了社区的广泛讨论。"
   }
 }
