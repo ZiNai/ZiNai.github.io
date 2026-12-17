@@ -329,5 +329,159 @@
       ]
     },
     "summary": "今日 Hacker News 的焦点高度集中在科技安全与隐私领域，涵盖了重大系统漏洞、数据泄露事件及反制措施。此外，关于隐私法律变动、开源平台关停以及 AI 技术的最新应用也引发了社区的广泛讨论。"
+  },
+  "evening": {
+    "time": "2026-12-17 18:40",
+    "stories": [
+      {
+        "id": 50927980,
+        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+        "url": "https://news.ycombinator.com/item?id=50927980",
+        "domain": "news.ycombinator.com",
+        "score": 1620,
+        "descendants": 625,
+        "by": "slopinthebag",
+        "tags": [
+          "Security"
+        ],
+        "summary": "加拿大通过极具争议的隐私法案 C-22，引发科技公司撤离并引发广泛批评。"
+      },
+      {
+        "id": 50924202,
+        "title": "The end of Anna's Archive",
+        "url": "https://annas-archive.gl/",
+        "domain": "annas-archive.gl",
+        "score": 3267,
+        "descendants": 777,
+        "by": "jarboot",
+        "tags": [],
+        "summary": "知名文献资源平台 Anna's Archive 面临重大运行危机，引发关于数字图书馆未来的担忧。"
+      },
+      {
+        "id": 50932572,
+        "title": "Our buildings have grown uglier",
+        "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+        "domain": "worksinprogress.news",
+        "score": 66,
+        "descendants": 48,
+        "by": "ersinesen",
+        "tags": [],
+        "summary": "探讨当代城市建筑美学为何逐渐平庸化以及审美趋势背后的社会变迁。"
+      },
+      {
+        "id": 50925154,
+        "title": "Own Your Phone",
+        "url": "https://www.ownyourphone.org/",
+        "domain": "ownyourphone.org",
+        "score": 1273,
+        "descendants": 337,
+        "by": "todsacerdoti",
+        "tags": [],
+        "summary": "倡导从硬件到软件的全面移动设备所有权，呼吁用户夺回手机的控制权。"
+      },
+      {
+        "id": 50877720,
+        "title": "2027 is prime year",
+        "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+        "domain": "community.wolfram.com",
+        "score": 104,
+        "descendants": 21,
+        "by": "antononcube",
+        "tags": [],
+        "summary": "数学探讨：分析 2027 年作为质数年份的特殊意义及其在数学界的话题性。"
+      },
+      {
+        "id": 50933107,
+        "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+        "url": "https://news.ycombinator.com/item?id=50933107",
+        "domain": "news.ycombinator.com",
+        "score": 41,
+        "descendants": 11,
+        "by": "busssard",
+        "tags": [
+          "AI",
+          "Hardware"
+        ],
+        "summary": "反馈显示 Opus 5.5 模型在涉及华为 GPU 及本地模型相关问题时会触发过度安全限制。"
+      },
+      {
+        "id": 50928210,
+        "title": "Linux privilege escalation on every kernel from v4.20",
+        "url": "https://seclists.org/oss-sec/2026/q4/1214",
+        "domain": "seclists.org",
+        "score": 441,
+        "descendants": 162,
+        "by": "MarcScott",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "Linux 内核爆出影响自 4.20 版本以来的提权漏洞，安全社区正紧急评估影响。"
+      },
+      {
+        "id": 50926931,
+        "title": "Windscribe Is Leaving Canada",
+        "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+        "domain": "windscribe.com",
+        "score": 464,
+        "descendants": 74,
+        "by": "sdko",
+        "tags": [],
+        "summary": "受加拿大新隐私法规影响，VPN 服务商 Windscribe 宣布停止在当地的运营。"
+      },
+      {
+        "id": 50866380,
+        "title": "Typography of Neon Genesis Evangelion (2019)",
+        "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+        "domain": "fontsinuse.com",
+        "score": 83,
+        "descendants": 8,
+        "by": "Ariarule",
+        "tags": [],
+        "summary": "深入剖析经典动画《新世纪福音战士》中排版设计艺术及其对视觉表达的影响。"
+      },
+      {
+        "id": 50900902,
+        "title": "FreeBSD 15.2",
+        "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+        "domain": "freebsd.org",
+        "score": 113,
+        "descendants": 33,
+        "by": "kev009",
+        "tags": [],
+        "summary": "FreeBSD 15.2 版本正式发布，带来了系统稳定性和功能特性的重要更新。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 2
+        },
+        {
+          "domain": "annas-archive.gl",
+          "count": 1
+        },
+        {
+          "domain": "worksinprogress.news",
+          "count": 1
+        }
+      ],
+      "avg_score": 747,
+      "max_score": {
+        "title": "The end of Anna's Archive",
+        "score": 3267
+      },
+      "most_discussed": {
+        "title": "The end of Anna's Archive",
+        "comments": 777
+      },
+      "hot_tags": [
+        "Security",
+        "AI",
+        "Hardware",
+        "Systems"
+      ]
+    },
+    "summary": "今日 Hacker News 焦点集中在科技政策与隐私安全，特别是针对加拿大隐私法案的抵制以及像 Anna's Archive 这类平台的存续危机。此外，Linux 内核漏洞与操作系统版本更新等底层安全技术议题也引发了社区的广泛讨论。"
   }
 }
