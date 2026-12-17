@@ -1,0 +1,150 @@
+{
+  "morning": {
+    "time": "2026-12-18 01:34",
+    "stories": [
+      {
+        "id": 50936183,
+        "title": "Bill C-22's passage is a generational mistake",
+        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+        "domain": "openmedia.org",
+        "score": 656,
+        "descendants": 148,
+        "by": "laurex",
+        "tags": [],
+        "summary": "批评加拿大 Bill C-22 法案的通过是一项造成深远负面影响的代际错误决策。"
+      },
+      {
+        "id": 50936753,
+        "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+        "url": "https://opencode.ai/changelog/v2.6.0",
+        "domain": "opencode.ai",
+        "score": 383,
+        "descendants": 195,
+        "by": "wondersky",
+        "tags": [
+          "Rust"
+        ],
+        "summary": "OpenCode 宣布放弃 Electron 转用 Rust 开发，实现性能大幅提升且大幅降低内存占用。"
+      },
+      {
+        "id": 50937919,
+        "title": "Mistral 5 Flash and Nano",
+        "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+        "domain": "huggingnews.com",
+        "score": 191,
+        "descendants": 50,
+        "by": "m0do1",
+        "tags": [],
+        "summary": "介绍了 Mistral 推出的轻量化模型 Flash 与 Nano 版本。"
+      },
+      {
+        "id": 50937717,
+        "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+        "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+        "domain": "bloatberg.com",
+        "score": 150,
+        "descendants": 43,
+        "by": "chalmovsky",
+        "tags": [],
+        "summary": "讽刺性评论 Spotify 对音乐分发机制及其版权利益分配问题的争议性立场。"
+      },
+      {
+        "id": 50936177,
+        "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+        "url": "https://news.ycombinator.com/item?id=50936177",
+        "domain": "news.ycombinator.com",
+        "score": 359,
+        "descendants": 135,
+        "by": "natezwe",
+        "tags": [
+          "AI",
+          "Ask HN"
+        ],
+        "summary": "求助帖：Google 在没有任何通知的情况下封禁了一家公司的账单业务邮箱，引发对云服务供应商可靠性的担忧。"
+      },
+      {
+        "id": 50927980,
+        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+        "url": "https://news.ycombinator.com/item?id=50927980",
+        "domain": "news.ycombinator.com",
+        "score": 2331,
+        "descendants": 937,
+        "by": "slopinthebag",
+        "tags": [
+          "Security"
+        ],
+        "summary": "深入探讨加拿大 Bill C-22 法案带来的隐私风险及其导致企业撤离的后果。"
+      },
+      {
+        "id": 50936130,
+        "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+        "domain": "github.com",
+        "score": 143,
+        "descendants": 50,
+        "by": "petecooper",
+        "tags": [
+          "Security"
+        ],
+        "summary": "披露 PHP 中存在的一项关于遗留字符集导致 Shell 转义绕过的命令注入漏洞。"
+      },
+      {
+        "id": 50938432,
+        "title": "I Miss My Humans",
+        "url": "https://www.parand.com/i-miss-my-humans.html",
+        "domain": "parand.com",
+        "score": 45,
+        "descendants": 32,
+        "by": "tworats",
+        "tags": [],
+        "summary": "探讨人机互动中对于人类陪伴与情感联结的怀旧与缺失感。"
+      },
+      {
+        "id": 50938459,
+        "title": "WebKit Features for Safari 27.3",
+        "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+        "domain": "webkit.org",
+        "score": 33,
+        "descendants": 13,
+        "by": "ksec",
+        "tags": [
+          "Web"
+        ],
+        "summary": "汇总了 Safari 27.3 版本中即将推出的 WebKit 核心功能特性。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 2
+        },
+        {
+          "domain": "openmedia.org",
+          "count": 1
+        },
+        {
+          "domain": "opencode.ai",
+          "count": 1
+        }
+      ],
+      "avg_score": 477,
+      "max_score": {
+        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+        "score": 2331
+      },
+      "most_discussed": {
+        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+        "comments": 937
+      },
+      "hot_tags": [
+        "Security",
+        "Rust",
+        "AI",
+        "Ask HN",
+        "Web"
+      ]
+    },
+    "summary": "本期 Hacker News 焦点集中在重大的立法争议与技术更新上，关于加拿大 Bill C-22 法案的隐私与监管担忧引发了社区的热烈讨论。同时，技术领域在性能优化（Rust 替代 Electron）、云服务稳定性（Google 封号事件）以及 AI 与安全漏洞方面也展现出极高的关注度。"
+  }
+}
