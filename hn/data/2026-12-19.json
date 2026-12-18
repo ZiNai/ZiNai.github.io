@@ -1,0 +1,162 @@
+{
+  "morning": {
+    "time": "2026-12-19 01:18",
+    "stories": [
+      {
+        "id": 50951237,
+        "title": "Long Live Anna's Archive",
+        "url": "https://murugappan.com/long-live-annas-archive/",
+        "domain": "murugappan.com",
+        "score": 649,
+        "descendants": 187,
+        "by": "illo",
+        "tags": [],
+        "summary": "探讨Anna's Archive在资源归档与知识传播领域的重要价值及其面临的挑战。"
+      },
+      {
+        "id": 50953208,
+        "title": "GPT‑Live‑1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "domain": "openai.com",
+        "score": 152,
+        "descendants": 42,
+        "by": "ilkkao",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍GPT-Live-1.2版本，展示其实现全双工视频交互的技术细节。"
+      },
+      {
+        "id": 50953587,
+        "title": "Gemini Helium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "domain": "blog.google",
+        "score": 161,
+        "descendants": 120,
+        "by": "_hmj",
+        "tags": [
+          "AI"
+        ],
+        "summary": "谷歌发布Gemini Helium模型，引发社区对其性能与应用场景的讨论。"
+      },
+      {
+        "id": 50951711,
+        "title": "Contabo got pwned. How bad is it? They'd like to know too",
+        "url": "https://chalmovsky.com/posts/contabo",
+        "domain": "chalmovsky.com",
+        "score": 193,
+        "descendants": 43,
+        "by": "chalmovsky",
+        "tags": [],
+        "summary": "云服务提供商Contabo遭遇安全入侵，文章分析了事件的严重性及后续影响。"
+      },
+      {
+        "id": 50953345,
+        "title": "Anthropic's Rattle Language",
+        "url": "https://github.com/anthropics/rattle",
+        "domain": "github.com",
+        "score": 154,
+        "descendants": 92,
+        "by": "guybedo",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍Anthropic开源的Rattle语言，关注其在AI开发与系统编程中的潜在用途。"
+      },
+      {
+        "id": 50951802,
+        "title": "The Future of Libjpeg-Turbo",
+        "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+        "domain": "github.com",
+        "score": 76,
+        "descendants": 37,
+        "by": "Y-bar",
+        "tags": [],
+        "summary": "讨论知名图像库Libjpeg-Turbo的未来发展方向与技术演进。"
+      },
+      {
+        "id": 50948647,
+        "title": "Lies, Damned Lies, and AI Benchmarks",
+        "url": "https://hamel.dev/blog/posts/benchmarks/",
+        "domain": "hamel.dev",
+        "score": 330,
+        "descendants": 139,
+        "by": "matt_d",
+        "tags": [
+          "AI"
+        ],
+        "summary": "批判当前人工智能基准测试的局限性，揭示数据评估中存在的误导性问题。"
+      },
+      {
+        "id": 50947153,
+        "title": "The Hacker News community in your city",
+        "url": "https://meet.hn",
+        "domain": "meet.hn",
+        "score": 690,
+        "descendants": 243,
+        "by": "so-cal-schemer",
+        "tags": [
+          "Security"
+        ],
+        "summary": "介绍旨在促进Hacker News用户线下连接与社交的城市见面会平台。"
+      },
+      {
+        "id": 50947421,
+        "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "domain": "github.com",
+        "score": 513,
+        "descendants": 142,
+        "by": "goodburb",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "演示如何利用ESP32-S3开发板实现无需调制解调器和SIM卡的LTE通信方案。"
+      },
+      {
+        "id": 50951473,
+        "title": "Using Apple's foundation models in Wolfram Language sessions",
+        "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+        "domain": "community.wolfram.com",
+        "score": 53,
+        "descendants": 15,
+        "by": "antononcube",
+        "tags": [
+          "AI"
+        ],
+        "summary": "教程演示如何在Wolfram语言环境中调用Apple的深度学习基础模型。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 3
+        },
+        {
+          "domain": "murugappan.com",
+          "count": 1
+        },
+        {
+          "domain": "openai.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 297,
+      "max_score": {
+        "title": "The Hacker News community in your city",
+        "score": 690
+      },
+      "most_discussed": {
+        "title": "The Hacker News community in your city",
+        "comments": 243
+      },
+      "hot_tags": [
+        "AI",
+        "Security",
+        "Hardware"
+      ]
+    },
+    "summary": "今日Hacker News重点关注AI技术迭代与安全风险，包括Anthropic新编程语言发布及GPT/Gemini模型进展。此外，社区对数字资源保存（Anna's Archive）与低成本开源硬件黑客技术的讨论也十分活跃。"
+  }
+}
