@@ -163,5 +163,169 @@
       ]
     },
     "summary": "本期Hacker News焦点集中在AI模型与工具的最新进展，包括Meta的Muse发布及Anthropic的安全研究与隐私风波。同时，开发者关注点涵盖了开源授权变更、网络安全事件以及高性能计算的边缘突破。"
+  },
+  "evening": {
+    "time": "2026-12-19 17:43",
+    "stories": [
+      {
+        "id": 50955002,
+        "title": "Anna's Archive Torrent Swarm Triage",
+        "url": "https://project-elyx.github.io/ATor/",
+        "domain": "project-elyx.github.io",
+        "score": 1131,
+        "descendants": 311,
+        "by": "rendx",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "Anna's Archive发布关于种子群维护的详细进展报告。"
+      },
+      {
+        "id": 50957517,
+        "title": "Muse Glimmer 1.5",
+        "url": "https://dev.meta.ai/models/muse-glimmer",
+        "domain": "dev.meta.ai",
+        "score": 528,
+        "descendants": 167,
+        "by": "giancarlostoro",
+        "tags": [],
+        "summary": "Meta发布了全新的Muse Glimmer 1.5多模态模型。"
+      },
+      {
+        "id": 50960211,
+        "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+        "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+        "domain": "weirdware.io",
+        "score": 225,
+        "descendants": 128,
+        "by": "cwaffles",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "开发者成功在M5 Max MacBook的Linux环境下实现《赛博朋克2077》70帧流畅运行。"
+      },
+      {
+        "id": 50953587,
+        "title": "Gemini Helium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "domain": "blog.google",
+        "score": 691,
+        "descendants": 569,
+        "by": "_hmj",
+        "tags": [
+          "AI"
+        ],
+        "summary": "谷歌官宣Gemini Helium大模型系列。"
+      },
+      {
+        "id": 50960937,
+        "title": "Ask HN: How can one help improve open models?",
+        "url": "https://news.ycombinator.com/item?id=50960937",
+        "domain": "news.ycombinator.com",
+        "score": 230,
+        "descendants": 73,
+        "by": "qwertyforce",
+        "tags": [
+          "AI",
+          "Ask HN"
+        ],
+        "summary": "社区讨论如何通过技术手段或贡献有效改善现有的开源AI模型。"
+      },
+      {
+        "id": 50957790,
+        "title": "GTA VI Now Playable at 30 FPS on Linux",
+        "url": "https://portwatch-vi.xyz/",
+        "domain": "portwatch-vi.xyz",
+        "score": 409,
+        "descendants": 372,
+        "by": "notfried",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "《GTA VI》在Linux平台下的模拟性能提升至30帧，实现可玩状态。"
+      },
+      {
+        "id": 50957204,
+        "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+        "domain": "knoxcall.com",
+        "score": 269,
+        "descendants": 102,
+        "by": "MadrasThorn",
+        "tags": [
+          "Database",
+          "Open Source"
+        ],
+        "summary": "Redis证实遭遇GitHub账号劫持，导致部分签名密钥泄露。"
+      },
+      {
+        "id": 50924597,
+        "title": "Making Firecracker Deterministic",
+        "url": "https://trigger.dev/blog/deterministic-firecracker-vms",
+        "domain": "trigger.dev",
+        "score": 31,
+        "descendants": 1,
+        "by": "infiniteregrets",
+        "tags": [],
+        "summary": "探索如何使Firecracker虚拟化微虚拟机实现确定性执行。"
+      },
+      {
+        "id": 50957123,
+        "title": "New versions of CockroachDB are going to be closed source",
+        "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+        "domain": "cockroachlabs.com",
+        "score": 351,
+        "descendants": 211,
+        "by": "aghuang",
+        "tags": [],
+        "summary": "CockroachDB官方宣布未来新版本将转向闭源许可模式。"
+      },
+      {
+        "id": 50956530,
+        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+        "url": "https://github.com/V3sr/chonk.cpp",
+        "domain": "github.com",
+        "score": 301,
+        "descendants": 93,
+        "by": "V3sr",
+        "tags": [
+          "Show HN"
+        ],
+        "summary": "Show HN：通过优化技术在单张RTX 3090上实现Mistral 5 Nano模型107.9 tok/s的运行速度。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "project-elyx.github.io",
+          "count": 1
+        },
+        {
+          "domain": "dev.meta.ai",
+          "count": 1
+        },
+        {
+          "domain": "weirdware.io",
+          "count": 1
+        }
+      ],
+      "avg_score": 417,
+      "max_score": {
+        "title": "Anna's Archive Torrent Swarm Triage",
+        "score": 1131
+      },
+      "most_discussed": {
+        "title": "Gemini Helium",
+        "comments": 569
+      },
+      "hot_tags": [
+        "Systems",
+        "AI",
+        "Hardware",
+        "Ask HN",
+        "Database"
+      ]
+    },
+    "summary": "本期Hacker News聚焦于高性能计算与开源生态的演变，从Linux下的游戏性能突破到大模型技术的优化与闭源争议，显示了社区对底层技术突破及开源可持续性的深度关注。同时，信息安全事件和档案项目引发了关于数据安全与访问权利的讨论。"
   }
 }
