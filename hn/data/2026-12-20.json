@@ -1,158 +1,152 @@
 {
   "morning": {
-    "time": "2026-12-20 00:27",
+    "time": "2026-12-20 10:39",
     "stories": [
       {
-        "id": 50928555,
-        "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
-        "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
-        "domain": "westsiderag.com",
-        "score": 121,
-        "descendants": 57,
-        "by": "gnabgib",
-        "tags": [],
-        "summary": "讲述一位纽约女子自1975年起与救下的两只海龟共生的感人故事。"
-      },
-      {
-        "id": 50965083,
-        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-        "url": "https://twitter.com/mark_k/status/2134189805395120497",
-        "domain": "twitter.com",
-        "score": 430,
-        "descendants": 152,
-        "by": "fauigerzigerk",
+        "id": 50971112,
+        "title": "Don't pay Claude API rates",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "domain": "lukasschwab.me",
+        "score": 457,
+        "descendants": 219,
+        "by": "lukasschwab",
         "tags": [
           "AI"
         ],
-        "summary": "批评 Anthropic 的安全策略正演变为对科学研究自由的威胁。"
+        "summary": "讨论如何通过开源或自托管方案替代昂贵的 Claude API 调用。"
       },
       {
-        "id": 50964784,
-        "title": "The Wastefulness of Tech",
-        "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-        "domain": "tadaima.bearblog.dev",
-        "score": 245,
-        "descendants": 166,
-        "by": "ExMachina73",
-        "tags": [],
-        "summary": "探讨现代技术产业中存在的资源与效率浪费现象。"
-      },
-      {
-        "id": 50962809,
-        "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-        "url": "https://news.ycombinator.com/item?id=50962809",
-        "domain": "news.ycombinator.com",
-        "score": 692,
-        "descendants": 209,
-        "by": "0-day",
-        "tags": [
-          "AI"
-        ],
-        "summary": "控诉 Wix 在退款域名转移费后无端锁定账户并声称域名所有权。"
-      },
-      {
-        "id": 50966622,
-        "title": "Low Tech Webring Directory",
-        "url": "https://emreed.net/LowTech_Directory",
-        "domain": "emreed.net",
-        "score": 5,
-        "descendants": 0,
-        "by": "ohjeez",
-        "tags": [
-          "Web"
-        ],
-        "summary": "展示一个汇集低技术风格网站的 Webring 目录。"
-      },
-      {
-        "id": 50952429,
-        "title": "Lisperati 1000 DIY handheld computer",
-        "url": "https://github.com/drcode/lisperati-1000-diy",
-        "domain": "github.com",
+        "id": 50972693,
+        "title": "Claudnt: A chatbot that refuses every request",
+        "url": "https://www.daniellitt.com/research-preview/",
+        "domain": "daniellitt.com",
         "score": 37,
-        "descendants": 6,
-        "by": "clircle",
+        "descendants": 9,
+        "by": "brian-bfz",
         "tags": [],
-        "summary": "介绍一款支持 Lisp 编程语言的 DIY 手持计算机项目。"
+        "summary": "介绍一个故意拒绝任何用户请求的讽刺性聊天机器人项目。"
       },
       {
-        "id": 50964854,
-        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-        "domain": "npr.org",
-        "score": 141,
-        "descendants": 106,
-        "by": "pseudolus",
+        "id": 50968353,
+        "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+        "url": "https://news.ycombinator.com/item?id=50968353",
+        "domain": "news.ycombinator.com",
+        "score": 1134,
+        "descendants": 376,
+        "by": "f6v",
+        "tags": [
+          "Science"
+        ],
+        "summary": "讨论 AI 模型 Opus 5.5 在处理生物相关代码时过度审查导致拒绝工作的现象。"
+      },
+      {
+        "id": 50972208,
+        "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+        "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+        "domain": "alphaxiv.org",
+        "score": 62,
+        "descendants": 24,
+        "by": "aghuang",
+        "tags": [],
+        "summary": "深入解析椭圆曲线上的 Birch and Swinnerton-Dyer 秩猜想及其最新进展。"
+      },
+      {
+        "id": 50958100,
+        "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+        "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+        "domain": "discovermagazine.com",
+        "score": 17,
+        "descendants": 5,
+        "by": "bookofjoe",
+        "tags": [],
+        "summary": "考古发现显示，千年前的维京剑上存在拼写错误，暗示当时已出现“假冒名牌”商品。"
+      },
+      {
+        "id": 50965110,
+        "title": "What code looks like when you're blind",
+        "url": "https://quin.fyi/posts/what-code-looks-like.html",
+        "domain": "quin.fyi",
+        "score": 227,
+        "descendants": 38,
+        "by": "mwcampbell",
+        "tags": [],
+        "summary": "探讨通过城市维基重建本地社区信息交流的潜力，倡导回归互联网的趣味性。"
+      },
+      {
+        "id": 50955613,
+        "title": "City Wikis could make the internet kinda fun again",
+        "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+        "domain": "weirdgloop.org",
+        "score": 182,
+        "descendants": 59,
+        "by": "cookmeplox",
         "tags": [
           "AI"
-        ],
-        "summary": "前员工爆料称 OpenAI 与 Anthropic 在 AI 开发中牺牲安全以换取领先地位。"
+        ]
       },
       {
-        "id": 50955002,
-        "title": "Anna's Archive Torrent Swarm Triage",
-        "url": "https://project-elyx.github.io/ATor/",
-        "domain": "project-elyx.github.io",
-        "score": 1361,
-        "descendants": 353,
-        "by": "rendx",
-        "tags": [
-          "Hardware"
-        ],
-        "summary": "深度解析 Anna's Archive 如何处理大规模 Torrent 资源分配问题。"
-      },
-      {
-        "id": 50920154,
-        "title": "What Happened to 3dfx",
-        "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
-        "domain": "dfarq.homeip.net",
-        "score": 125,
-        "descendants": 71,
-        "by": "ibobev",
+        "id": 50961166,
+        "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+        "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+        "domain": "theguardian.com",
+        "score": 206,
+        "descendants": 110,
+        "by": "thunderbong",
         "tags": [],
-        "summary": "回顾传奇显卡公司 3dfx 的兴衰历程及其对图形技术的影响。"
+        "summary": "报道一名女性在长达三十年的冬季里进入类似“冬眠”的极端生理状态的罕见案例。"
       },
       {
-        "id": 50966255,
-        "title": "Semantic Versioning Is Dead",
-        "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-        "domain": "mike.daless.io",
-        "score": 5,
-        "descendants": 2,
-        "by": "andreynering",
+        "id": 50951469,
+        "title": "Notes from atop the A.I. summit",
+        "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+        "domain": "idlewords.com",
+        "score": 157,
+        "descendants": 89,
+        "by": "jashkenas",
         "tags": [],
-        "summary": "分析为何传统的语义化版本控制模式在现代开发流程中已失效。"
+        "summary": "分享对当前人工智能峰会及其背后产业逻辑的深度反思与观察。"
+      },
+      {
+        "id": 50945868,
+        "title": "FLAME: Modified LAME MP3 encoder",
+        "url": "https://github.com/marcoarment/flame",
+        "domain": "github.com",
+        "score": 131,
+        "descendants": 50,
+        "by": "josephduffy",
+        "tags": [],
+        "summary": "介绍一个名为 FLAME 的优化版 LAME MP3 编码器，用于改进音频压缩效果。"
       }
     ],
     "insights": {
       "top_domains": [
         {
-          "domain": "westsiderag.com",
+          "domain": "lukasschwab.me",
           "count": 1
         },
         {
-          "domain": "twitter.com",
+          "domain": "daniellitt.com",
           "count": 1
         },
         {
-          "domain": "tadaima.bearblog.dev",
+          "domain": "news.ycombinator.com",
           "count": 1
         }
       ],
-      "avg_score": 316,
+      "avg_score": 261,
       "max_score": {
-        "title": "Anna's Archive Torrent Swarm Triage",
-        "score": 1361
+        "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+        "score": 1134
       },
       "most_discussed": {
-        "title": "Anna's Archive Torrent Swarm Triage",
-        "comments": 353
+        "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+        "comments": 376
       },
       "hot_tags": [
         "AI",
-        "Web",
-        "Hardware"
+        "Science"
       ]
     },
-    "summary": "本期 Hacker News 焦点集中在科技伦理与行业争议，涉及 OpenAI 和 Anthropic 的安全透明度讨论，以及 Wix 封锁用户域名的平台纠纷。此外，关于技术生态的沉思（如技术浪费、语义化版本争议）与极客 DIY 文化（如复古电脑与资源归档）也引发了社区广泛关注。"
+    "summary": "本期 Hacker News 焦点集中在 AI 生态的争议与实践上，涵盖了 API 成本担忧、模型行为审查及技术反思。此外，社区对历史考据、编程无障碍体验及城市维基等多样化人文与科技话题展现了持续关注。"
   }
 }
