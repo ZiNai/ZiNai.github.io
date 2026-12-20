@@ -148,5 +148,167 @@
       ]
     },
     "summary": "本期 Hacker News 焦点集中在 AI 生态的争议与实践上，涵盖了 API 成本担忧、模型行为审查及技术反思。此外，社区对历史考据、编程无障碍体验及城市维基等多样化人文与科技话题展现了持续关注。"
+  },
+  "evening": {
+    "time": "2026-12-20 17:48",
+    "stories": [
+      {
+        "id": 50974454,
+        "title": "TypeScript's new Content Mapper API is a big deal",
+        "url": "https://colinhacks.com/essays/typescript-content-mappers",
+        "domain": "colinhacks.com",
+        "score": 89,
+        "descendants": 11,
+        "by": "colinmcd",
+        "tags": [
+          "JavaScript"
+        ],
+        "summary": "介绍 TypeScript 新推出的 Content Mapper API 及其在开发工作流中的重要意义。"
+      },
+      {
+        "id": 50972876,
+        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+        "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+        "domain": "compute.cheap",
+        "score": 388,
+        "descendants": 160,
+        "by": "ethicsNotFound",
+        "tags": [
+          "AI"
+        ],
+        "summary": "探讨如何以极低成本获取超高吞吐量的 DeepSeek v4.1 模型推理服务。"
+      },
+      {
+        "id": 50929628,
+        "title": "The reconstructed Simula 1986 standard is now available",
+        "url": "https://news.ycombinator.com/item?id=50929628",
+        "domain": "news.ycombinator.com",
+        "score": 61,
+        "descendants": 0,
+        "by": "Rochus",
+        "tags": [
+          "AI"
+        ],
+        "summary": "1986 年版 Simula 编程语言标准文档的重构版已正式公开。"
+      },
+      {
+        "id": 50968353,
+        "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+        "url": "https://news.ycombinator.com/item?id=50968353",
+        "domain": "news.ycombinator.com",
+        "score": 1463,
+        "descendants": 462,
+        "by": "f6v",
+        "tags": [
+          "Science"
+        ],
+        "summary": "讨论 Opus 5.5 模型拒绝处理生物相关代码所引发的技术审查与偏见争议。"
+      },
+      {
+        "id": 50972208,
+        "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+        "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+        "domain": "alphaxiv.org",
+        "score": 258,
+        "descendants": 215,
+        "by": "aghuang",
+        "tags": [],
+        "summary": "深入解析关于有理数域上椭圆曲线 Birch-Swinnerton-Dyer 秩猜想的数学探讨。"
+      },
+      {
+        "id": 50950997,
+        "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+        "url": "https://github.com/jordanful/supergif",
+        "domain": "github.com",
+        "score": 12,
+        "descendants": 2,
+        "by": "jordanf",
+        "tags": [
+          "Show HN"
+        ],
+        "summary": "展示一个名为 Supergif 的开源项目，旨在 38 年后重新思考并改进 GIF 压缩算法。"
+      },
+      {
+        "id": 50971112,
+        "title": "Don't pay Claude API rates",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "domain": "lukasschwab.me",
+        "score": 758,
+        "descendants": 356,
+        "by": "lukasschwab",
+        "tags": [
+          "AI"
+        ],
+        "summary": "分析如何通过技术手段绕过高昂的 Claude API 费用，寻找更经济的替代方案。"
+      },
+      {
+        "id": 50965110,
+        "title": "What code looks like when you're blind",
+        "url": "https://quin.fyi/posts/what-code-looks-like.html",
+        "domain": "quin.fyi",
+        "score": 365,
+        "descendants": 42,
+        "by": "mwcampbell",
+        "tags": [],
+        "summary": "盲人开发者分享自己在编程时的辅助工具使用体验与代码感官体验。"
+      },
+      {
+        "id": 50961166,
+        "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+        "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+        "domain": "theguardian.com",
+        "score": 330,
+        "descendants": 166,
+        "by": "thunderbong",
+        "tags": [],
+        "summary": "报道一名女性在长达 30 年的冬季中进入类似“冬眠”的生理代谢状态的奇特案例。"
+      },
+      {
+        "id": 50973175,
+        "title": "AMD's Venice SoC: Navigating the Data Canals",
+        "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+        "domain": "chipsandcheese.com",
+        "score": 59,
+        "descendants": 11,
+        "by": "zdw",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "深度解析 AMD Venice SoC 架构及其在数据处理管道中的性能表现。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 2
+        },
+        {
+          "domain": "colinhacks.com",
+          "count": 1
+        },
+        {
+          "domain": "compute.cheap",
+          "count": 1
+        }
+      ],
+      "avg_score": 378,
+      "max_score": {
+        "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+        "score": 1463
+      },
+      "most_discussed": {
+        "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+        "comments": 462
+      },
+      "hot_tags": [
+        "AI",
+        "JavaScript",
+        "Science",
+        "Show HN",
+        "Hardware"
+      ]
+    },
+    "summary": "本期 Hacker News 焦点集中在 AI 生态的快速演进与反思，包括对大模型推理成本、内容审查策略及性能优化的深度讨论。此外，社区对计算机科学史、数学难题及罕见生物医学案例表现出了极高的探索热情。"
   }
 }
