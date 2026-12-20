@@ -1,0 +1,164 @@
+{
+  "morning": {
+    "time": "2026-12-21 00:43",
+    "stories": [
+      {
+        "id": 50976255,
+        "title": "Block Anthropic traffic from your websites",
+        "url": "https://github.com/LEXUGE/robotic",
+        "domain": "github.com",
+        "score": 873,
+        "descendants": 385,
+        "by": "ashbreaker",
+        "tags": [
+          "AI",
+          "Web"
+        ],
+        "summary": "一份旨在帮助网站管理员屏蔽Anthropic爬虫流量的技术指南与讨论。"
+      },
+      {
+        "id": 50975131,
+        "title": "Show HN: A web browser for going down rabbit holes",
+        "url": "https://news.ycombinator.com/item?id=50975131",
+        "domain": "news.ycombinator.com",
+        "score": 238,
+        "descendants": 123,
+        "by": "johndamaia",
+        "tags": [
+          "Web",
+          "Show HN"
+        ],
+        "summary": "一款专为网页深度阅读和调研设计的浏览器，旨在提升知识探索效率。"
+      },
+      {
+        "id": 50974454,
+        "title": "TypeScript's new Content Mapper API is a big deal",
+        "url": "https://colinhacks.com/essays/typescript-content-mappers",
+        "domain": "colinhacks.com",
+        "score": 383,
+        "descendants": 98,
+        "by": "colinmcd",
+        "tags": [
+          "JavaScript"
+        ],
+        "summary": "深入探讨TypeScript全新Content Mapper API如何改变数据处理逻辑及其重要意义。"
+      },
+      {
+        "id": 50937697,
+        "title": "Rome: Rise and Fall – A new C64 strategy game",
+        "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+        "domain": "windigoproductions.itch.io",
+        "score": 90,
+        "descendants": 9,
+        "by": "ibobev",
+        "tags": [],
+        "summary": "一款为经典Commodore 64平台打造的全新策略游戏，展现了复古开发的魅力。"
+      },
+      {
+        "id": 50965179,
+        "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+        "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+        "domain": "youtube.com",
+        "score": 56,
+        "descendants": 6,
+        "by": "moyer",
+        "tags": [],
+        "summary": "利用电磁阀与精密时序控制实现物理像素翻转的硬核机械工程演示。"
+      },
+      {
+        "id": 50945257,
+        "title": "We Still Need to Memorise",
+        "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+        "domain": "dcaulfield.com",
+        "score": 177,
+        "descendants": 71,
+        "by": "cauliflower99",
+        "tags": [],
+        "summary": "关于在数字化时代为何依然需要保留记忆能力的深度思考与探讨。"
+      },
+      {
+        "id": 50975293,
+        "title": "40C3 – Schedule Calendar",
+        "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+        "domain": "fahrplan.events.ccc.de",
+        "score": 119,
+        "descendants": 8,
+        "by": "qwertox",
+        "tags": [],
+        "summary": "第40届混沌通信大会（40C3）的日程表及活动安排页面。"
+      },
+      {
+        "id": 50939404,
+        "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+        "url": "https://mightycamera.com/pro",
+        "domain": "mightycamera.com",
+        "score": 119,
+        "descendants": 26,
+        "by": "asadm",
+        "tags": [
+          "Show HN"
+        ],
+        "summary": "一款集成激光雷达与SLAM技术的微型摄像头，专为小型机器人和无人机开发。"
+      },
+      {
+        "id": 50977830,
+        "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+        "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+        "domain": "uab.edu",
+        "score": 9,
+        "descendants": 0,
+        "by": "wallflower",
+        "tags": [
+          "AI"
+        ],
+        "summary": "一篇经典的2010年论文，探讨自由能原理是否能成为大脑功能的统一理论。"
+      },
+      {
+        "id": 50950128,
+        "title": "Great Stalacpipe Organ",
+        "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+        "domain": "en.wikipedia.org",
+        "score": 65,
+        "descendants": 16,
+        "by": "maxweylandt",
+        "tags": [
+          "Python"
+        ],
+        "summary": "介绍位于弗吉尼亚州的一座利用天然钟乳石制造声音的巨大乐器及其历史。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 1
+        },
+        {
+          "domain": "news.ycombinator.com",
+          "count": 1
+        },
+        {
+          "domain": "colinhacks.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 213,
+      "max_score": {
+        "title": "Block Anthropic traffic from your websites",
+        "score": 873
+      },
+      "most_discussed": {
+        "title": "Block Anthropic traffic from your websites",
+        "comments": 385
+      },
+      "hot_tags": [
+        "AI",
+        "Web",
+        "Show HN",
+        "JavaScript",
+        "Python"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中在AI领域的争议性议题与工程实战，围绕数据抓取防护、新型技术工具及怀旧硬核项目展开讨论。整体呈现出对技术边界控制的关注，以及对深度学习理论和经典计算架构的持续探索。"
+  }
+}
