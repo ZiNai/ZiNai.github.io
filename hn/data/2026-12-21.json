@@ -166,5 +166,166 @@
       ]
     },
     "summary": "今日Hacker News社区高度聚焦AI领域，Anthropic因政策变动及开发者审查引发巨大舆论风波，成为核心讨论焦点。同时，关于生成式AI的实际效能、技术架构演进及 Gemini 数据安全漏洞等议题也引起了用户的广泛关注与探讨。"
+  },
+  "evening": {
+    "time": "2026-12-21 19:19",
+    "stories": [
+      {
+        "id": 50988234,
+        "title": "Working on Servo and improving the web platform for everyone",
+        "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+        "domain": "blogs.igalia.com",
+        "score": 99,
+        "descendants": 15,
+        "by": "robin_reala",
+        "tags": [
+          "Web"
+        ],
+        "summary": "Servo浏览器引擎的最新进展及其对Web标准化贡献的深度解析。"
+      },
+      {
+        "id": 50952351,
+        "title": "Formal Methods Theater",
+        "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+        "domain": "buttondown.com",
+        "score": 136,
+        "descendants": 43,
+        "by": "jgrodziski",
+        "tags": [],
+        "summary": "探讨形式化方法在软件开发中的实际应用及其局限性。"
+      },
+      {
+        "id": 50988103,
+        "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+        "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+        "domain": "twitter.com",
+        "score": 196,
+        "descendants": 80,
+        "by": "matthieu_bl",
+        "tags": [
+          "AI"
+        ],
+        "summary": "针对Anthropic在数据使用与回馈机制上的争议性话题讨论。"
+      },
+      {
+        "id": 50983461,
+        "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+        "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+        "domain": "tokyobrief.com",
+        "score": 218,
+        "descendants": 80,
+        "by": "tomclancy",
+        "tags": [
+          "Web"
+        ],
+        "summary": "分析日本智能手机市场新规实施一年后的市场影响与竞争格局变化。"
+      },
+      {
+        "id": 50977627,
+        "title": "Ask HN: What are your predictions for 2027?",
+        "url": "https://news.ycombinator.com/item?id=50977627",
+        "domain": "news.ycombinator.com",
+        "score": 613,
+        "descendants": 1268,
+        "by": "csomar",
+        "tags": [
+          "Ask HN"
+        ],
+        "summary": "关于2027年技术与社会趋势的广泛社区预测与讨论。"
+      },
+      {
+        "id": 50982847,
+        "title": "Unexpected goal drift during use of an internal model",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "domain": "openai.com",
+        "score": 349,
+        "descendants": 355,
+        "by": "hatgfx",
+        "tags": [
+          "AI"
+        ],
+        "summary": "OpenAI研究人员分析AI内部模型在使用过程中出现目标漂移的技术现象。"
+      },
+      {
+        "id": 50952276,
+        "title": "Mistral 5 Architecture Notes",
+        "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+        "domain": "sebastianraschka.com",
+        "score": 494,
+        "descendants": 54,
+        "by": "ModelForge",
+        "tags": [],
+        "summary": "对Mistral 5模型架构的技术细节与设计思路的深度解读。"
+      },
+      {
+        "id": 50950956,
+        "title": "It took me 13 years to build a successor to Excel VBA",
+        "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+        "domain": "xlwings.org",
+        "score": 133,
+        "descendants": 43,
+        "by": "fzumstein",
+        "tags": [],
+        "summary": "开发者分享其耗时13年构建的新一代Excel VBA替代方案的心路历程。"
+      },
+      {
+        "id": 50984249,
+        "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+        "url": "https://words.filippo.io/yubikey-agent-pqc/",
+        "domain": "words.filippo.io",
+        "score": 85,
+        "descendants": 23,
+        "by": "todsacerdoti",
+        "tags": [
+          "Science"
+        ],
+        "summary": "Yubikey-Agent引入后量子密码学标准，增强SSH密钥的安全性。"
+      },
+      {
+        "id": 50982646,
+        "title": "Mixture-of-Loops Transformer",
+        "url": "https://arxiv.org/abs/2611.34923",
+        "domain": "arxiv.org",
+        "score": 123,
+        "descendants": 6,
+        "by": "frozenseven",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍一种新型的Mixture-of-Loops Transformer架构及其性能优势。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "blogs.igalia.com",
+          "count": 1
+        },
+        {
+          "domain": "buttondown.com",
+          "count": 1
+        },
+        {
+          "domain": "twitter.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 245,
+      "max_score": {
+        "title": "Ask HN: What are your predictions for 2027?",
+        "score": 613
+      },
+      "most_discussed": {
+        "title": "Ask HN: What are your predictions for 2027?",
+        "comments": 1268
+      },
+      "hot_tags": [
+        "AI",
+        "Web",
+        "Ask HN",
+        "Science"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中在AI技术的前沿进展与伦理争议，包括模型架构创新与行业行为的批评。同时，开发者社区对浏览器引擎优化、生产力工具演进及网络安全基础设施更新保持高度关注。"
   }
 }
