@@ -1,164 +1,170 @@
 {
   "morning": {
-    "time": "2026-12-21 00:43",
+    "time": "2026-12-21 10:55",
     "stories": [
       {
-        "id": 50976255,
-        "title": "Block Anthropic traffic from your websites",
-        "url": "https://github.com/LEXUGE/robotic",
-        "domain": "github.com",
-        "score": 873,
-        "descendants": 385,
-        "by": "ashbreaker",
-        "tags": [
-          "AI",
-          "Web"
-        ],
-        "summary": "一份旨在帮助网站管理员屏蔽Anthropic爬虫流量的技术指南与讨论。"
-      },
-      {
-        "id": 50975131,
-        "title": "Show HN: A web browser for going down rabbit holes",
-        "url": "https://news.ycombinator.com/item?id=50975131",
-        "domain": "news.ycombinator.com",
-        "score": 238,
-        "descendants": 123,
-        "by": "johndamaia",
-        "tags": [
-          "Web",
-          "Show HN"
-        ],
-        "summary": "一款专为网页深度阅读和调研设计的浏览器，旨在提升知识探索效率。"
-      },
-      {
-        "id": 50974454,
-        "title": "TypeScript's new Content Mapper API is a big deal",
-        "url": "https://colinhacks.com/essays/typescript-content-mappers",
-        "domain": "colinhacks.com",
-        "score": 383,
-        "descendants": 98,
-        "by": "colinmcd",
-        "tags": [
-          "JavaScript"
-        ],
-        "summary": "深入探讨TypeScript全新Content Mapper API如何改变数据处理逻辑及其重要意义。"
-      },
-      {
-        "id": 50937697,
-        "title": "Rome: Rise and Fall – A new C64 strategy game",
-        "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-        "domain": "windigoproductions.itch.io",
-        "score": 90,
-        "descendants": 9,
-        "by": "ibobev",
-        "tags": [],
-        "summary": "一款为经典Commodore 64平台打造的全新策略游戏，展现了复古开发的魅力。"
-      },
-      {
-        "id": 50965179,
-        "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-        "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-        "domain": "youtube.com",
-        "score": 56,
-        "descendants": 6,
-        "by": "moyer",
-        "tags": [],
-        "summary": "利用电磁阀与精密时序控制实现物理像素翻转的硬核机械工程演示。"
-      },
-      {
-        "id": 50945257,
-        "title": "We Still Need to Memorise",
-        "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-        "domain": "dcaulfield.com",
-        "score": 177,
-        "descendants": 71,
-        "by": "cauliflower99",
-        "tags": [],
-        "summary": "关于在数字化时代为何依然需要保留记忆能力的深度思考与探讨。"
-      },
-      {
-        "id": 50975293,
-        "title": "40C3 – Schedule Calendar",
-        "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-        "domain": "fahrplan.events.ccc.de",
-        "score": 119,
-        "descendants": 8,
-        "by": "qwertox",
-        "tags": [],
-        "summary": "第40届混沌通信大会（40C3）的日程表及活动安排页面。"
-      },
-      {
-        "id": 50939404,
-        "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-        "url": "https://mightycamera.com/pro",
-        "domain": "mightycamera.com",
-        "score": 119,
-        "descendants": 26,
-        "by": "asadm",
-        "tags": [
-          "Show HN"
-        ],
-        "summary": "一款集成激光雷达与SLAM技术的微型摄像头，专为小型机器人和无人机开发。"
-      },
-      {
-        "id": 50977830,
-        "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-        "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-        "domain": "uab.edu",
-        "score": 9,
-        "descendants": 0,
-        "by": "wallflower",
+        "id": 50983207,
+        "title": "Goodbye, Anthropic",
+        "url": "https://verne.sh/goodbye-anthropic/",
+        "domain": "verne.sh",
+        "score": 211,
+        "descendants": 101,
+        "by": "v_e_r_n_e",
         "tags": [
           "AI"
         ],
-        "summary": "一篇经典的2010年论文，探讨自由能原理是否能成为大脑功能的统一理论。"
+        "summary": "一位开发者宣布停止使用Anthropic服务，以抗议其对开发者生态的严格限制。"
       },
       {
-        "id": 50950128,
-        "title": "Great Stalacpipe Organ",
-        "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
-        "domain": "en.wikipedia.org",
-        "score": 65,
-        "descendants": 16,
-        "by": "maxweylandt",
+        "id": 50983657,
+        "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+        "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+        "domain": "danclark.org",
+        "score": 100,
+        "descendants": 27,
+        "by": "zanek",
         "tags": [
-          "Python"
+          "AI"
         ],
-        "summary": "介绍位于弗吉尼亚州的一座利用天然钟乳石制造声音的巨大乐器及其历史。"
+        "summary": "分析指出Anthropic正试图通过法律和加密技术，将AI合规性要求推向行业强制标准。"
+      },
+      {
+        "id": 50980867,
+        "title": "I got a live feed of everyone's Gemini chat titles",
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "domain": "paul.koeck.dev",
+        "score": 528,
+        "descendants": 162,
+        "by": "sdko",
+        "tags": [
+          "AI"
+        ],
+        "summary": "一名研究人员发现可公开访问Gemini聊天记录的实时数据流，引发了严重的隐私担忧。"
+      },
+      {
+        "id": 50983461,
+        "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+        "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+        "domain": "tokyobrief.com",
+        "score": 66,
+        "descendants": 20,
+        "by": "tomclancy",
+        "tags": [
+          "Web"
+        ],
+        "summary": "回顾日本《智能手机应用市场公平竞争法》实施一年后的市场变化与监管成效。"
+      },
+      {
+        "id": 50952276,
+        "title": "Mistral 5 Architecture Notes",
+        "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+        "domain": "sebastianraschka.com",
+        "score": 364,
+        "descendants": 48,
+        "by": "ModelForge",
+        "tags": [],
+        "summary": "对Mistral 5模型架构的技术细节与创新点进行的深度解析。"
+      },
+      {
+        "id": 50977627,
+        "title": "Ask HN: What are your predictions for 2027?",
+        "url": "https://news.ycombinator.com/item?id=50977627",
+        "domain": "news.ycombinator.com",
+        "score": 408,
+        "descendants": 959,
+        "by": "csomar",
+        "tags": [
+          "Ask HN"
+        ],
+        "summary": "Hacker News年度预测帖，社区成员就未来三年技术与社会发展趋势进行头脑风暴。"
+      },
+      {
+        "id": 50983734,
+        "title": "Anthropic's developer backlash has officially broken a GitHub record",
+        "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+        "domain": "twitter.com",
+        "score": 175,
+        "descendants": 110,
+        "by": "g42gregory",
+        "tags": [
+          "AI",
+          "Open Source"
+        ],
+        "summary": "Anthropic因政策激进导致开发者反弹，相关争议在GitHub创下了关注记录。"
+      },
+      {
+        "id": 50984048,
+        "title": "Anthropic to block Claude from being used to pretrain new AI models",
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "domain": "cnbc.com",
+        "score": 85,
+        "descendants": 15,
+        "by": "pcvarmint",
+        "tags": [
+          "AI"
+        ],
+        "summary": "媒体报道Anthropic采取新规，禁止用户利用Claude输出内容进行模型训练。"
+      },
+      {
+        "id": 50984235,
+        "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+        "domain": "ey.com",
+        "score": 8,
+        "descendants": 0,
+        "by": "nreece",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "安永咨询研究显示，超过半数员工认为校对AI生成的输出内容比亲自工作更耗费精力。"
+      },
+      {
+        "id": 50982646,
+        "title": "Mixture-of-Loops Transformer",
+        "url": "https://arxiv.org/abs/2611.34923",
+        "domain": "arxiv.org",
+        "score": 45,
+        "descendants": 2,
+        "by": "frozenseven",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍一种新型的Mixture-of-Loops Transformer架构，探讨其在处理长序列任务中的潜力。"
       }
     ],
     "insights": {
       "top_domains": [
         {
-          "domain": "github.com",
+          "domain": "verne.sh",
           "count": 1
         },
         {
-          "domain": "news.ycombinator.com",
+          "domain": "danclark.org",
           "count": 1
         },
         {
-          "domain": "colinhacks.com",
+          "domain": "paul.koeck.dev",
           "count": 1
         }
       ],
-      "avg_score": 213,
+      "avg_score": 199,
       "max_score": {
-        "title": "Block Anthropic traffic from your websites",
-        "score": 873
+        "title": "I got a live feed of everyone's Gemini chat titles",
+        "score": 528
       },
       "most_discussed": {
-        "title": "Block Anthropic traffic from your websites",
-        "comments": 385
+        "title": "Ask HN: What are your predictions for 2027?",
+        "comments": 959
       },
       "hot_tags": [
         "AI",
         "Web",
-        "Show HN",
-        "JavaScript",
-        "Python"
+        "Ask HN",
+        "Open Source",
+        "Science"
       ]
     },
-    "summary": "本期Hacker News焦点集中在AI领域的争议性议题与工程实战，围绕数据抓取防护、新型技术工具及怀旧硬核项目展开讨论。整体呈现出对技术边界控制的关注，以及对深度学习理论和经典计算架构的持续探索。"
+    "summary": "今日Hacker News社区高度聚焦AI领域，Anthropic因政策变动及开发者审查引发巨大舆论风波，成为核心讨论焦点。同时，关于生成式AI的实际效能、技术架构演进及 Gemini 数据安全漏洞等议题也引起了用户的广泛关注与探讨。"
   }
 }
