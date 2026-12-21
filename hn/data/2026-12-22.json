@@ -1,0 +1,159 @@
+{
+  "morning": {
+    "time": "2026-12-22 04:43",
+    "stories": [
+      {
+        "id": 50995718,
+        "title": "Opus 5.6 and Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "domain": "anthropic.com",
+        "score": 410,
+        "descendants": 350,
+        "by": "_hmj",
+        "tags": [],
+        "summary": "Anthropic发布Claude 3.5 Opus和Sonnet模型，性能表现引发社区广泛关注与测试讨论。"
+      },
+      {
+        "id": 50993391,
+        "title": "Pi Roam",
+        "url": "https://pi.dev/roam",
+        "domain": "pi.dev",
+        "score": 475,
+        "descendants": 139,
+        "by": "warthog",
+        "tags": [],
+        "summary": "Pi Roam平台展示了其在探索与移动体验方面的最新技术进展。"
+      },
+      {
+        "id": 50994007,
+        "title": "Google Antigravity on Android and iOS",
+        "url": "https://antigravity.google/blog/antigravity-mobile/",
+        "domain": "antigravity.google",
+        "score": 183,
+        "descendants": 78,
+        "by": "xnx",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "关于Android和iOS平台上Google Antigravity功能的探索与技术分析。"
+      },
+      {
+        "id": 50995436,
+        "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+        "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+        "domain": "assets.claude.com",
+        "score": 147,
+        "descendants": 74,
+        "by": "mudkipdev",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Anthropic发布Claude 5.6系列模型的官方系统卡，详细介绍了模型架构、训练数据及安全评估。"
+      },
+      {
+        "id": 50995231,
+        "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+        "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+        "domain": "frontiermodelforum.org",
+        "score": 43,
+        "descendants": 21,
+        "by": "antimora",
+        "tags": [
+          "AI",
+          "Hardware",
+          "Science"
+        ],
+        "summary": "Nvidia和SpaceX加入前沿模型论坛（Frontier Model Forum），进一步强化AI监管与安全协作。"
+      },
+      {
+        "id": 50994244,
+        "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+        "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+        "domain": "micjm.com",
+        "score": 448,
+        "descendants": 254,
+        "by": "seizethecheese",
+        "tags": [],
+        "summary": "作者分析认为当前阶段无需升级至Fable 5.2或Opus 5.5，并对模型版本迭代的实际价值提出质疑。"
+      },
+      {
+        "id": 50992330,
+        "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "domain": "research.jfrog.com",
+        "score": 199,
+        "descendants": 68,
+        "by": "acossta",
+        "tags": [],
+        "summary": "JFrog报告指出，skills.sh平台上的恶意代理技能正被用于传播Windows平台的信息窃取木马。"
+      },
+      {
+        "id": 50960488,
+        "title": "Vending-Bench 3",
+        "url": "https://andonlabs.com/evals/vending-bench-3",
+        "domain": "andonlabs.com",
+        "score": 25,
+        "descendants": 3,
+        "by": "lukaspetersson",
+        "tags": [],
+        "summary": "Vending-Bench 3基准测试工具的发布及其在自动化评估中的应用研究。"
+      },
+      {
+        "id": 50991037,
+        "title": "Darktable 5.8.0",
+        "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+        "domain": "darktable.org",
+        "score": 211,
+        "descendants": 58,
+        "by": "xiaoyu2006",
+        "tags": [],
+        "summary": "开源照片后期处理软件Darktable发布5.8.0版本，包含多项性能优化与功能更新。"
+      },
+      {
+        "id": 50990663,
+        "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+        "url": "https://openai.com/index/gpt-ada-physics/",
+        "domain": "openai.com",
+        "score": 280,
+        "descendants": 115,
+        "by": "chaos_emergent",
+        "tags": [
+          "AI"
+        ],
+        "summary": "OpenAI展示GPT-Ada如何辅助物理学家攻克困扰科研界数十年的复杂难题。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "anthropic.com",
+          "count": 1
+        },
+        {
+          "domain": "pi.dev",
+          "count": 1
+        },
+        {
+          "domain": "antigravity.google",
+          "count": 1
+        }
+      ],
+      "avg_score": 242,
+      "max_score": {
+        "title": "Pi Roam",
+        "score": 475
+      },
+      "most_discussed": {
+        "title": "Opus 5.6 and Sonnet 5.6",
+        "comments": 350
+      },
+      "hot_tags": [
+        "AI",
+        "Systems",
+        "Hardware",
+        "Science"
+      ]
+    },
+    "summary": "本期Hacker News焦点主要集中在AI模型的快速迭代与评估上，Anthropic发布了Claude 5.6系列，引发了社区对其性能与实用性的激烈讨论。同时，AI安全性与安全漏洞研究、特定领域（如物理学）的AI应用以及各类工具更新也占据了热门榜单，反映出技术圈对前沿AI发展的实时关注。"
+  }
+}
