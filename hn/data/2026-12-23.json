@@ -1,0 +1,165 @@
+{
+  "morning": {
+    "time": "2026-12-23 02:40",
+    "stories": [
+      {
+        "id": 51008586,
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "domain": "mistral.ai",
+        "score": 630,
+        "descendants": 123,
+        "by": "notfried",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Mistral发布新研究，展示其前沿AI模型如何助力科学探索。"
+      },
+      {
+        "id": 51010508,
+        "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+        "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+        "domain": "garygitton.com",
+        "score": 97,
+        "descendants": 35,
+        "by": "garygitton",
+        "tags": [
+          "AI",
+          "Open Source"
+        ],
+        "summary": "关于Anthropic新语言Rattle的代码构成溯源引发了对其开源贡献比例的质疑。"
+      },
+      {
+        "id": 51006911,
+        "title": "Endometriosis: A cancer-like phenomenon",
+        "url": "https://www.intechopen.com/chapters/1241764",
+        "domain": "intechopen.com",
+        "score": 360,
+        "descendants": 101,
+        "by": "Topfi",
+        "tags": [],
+        "summary": "探讨子宫内膜异位症作为一种类癌现象的病理机制及其严重性。"
+      },
+      {
+        "id": 51002442,
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+        "domain": "comentr.com",
+        "score": 1511,
+        "descendants": 457,
+        "by": "hoodied",
+        "tags": [
+          "AI",
+          "Web"
+        ],
+        "summary": "用户反映Claude以安全合规为由，拒绝完成其个人网站的XSS安全审计。"
+      },
+      {
+        "id": 51006486,
+        "title": "Linux on Apple Silicon M1-M6",
+        "url": "https://aurorasilicon.org/",
+        "domain": "aurorasilicon.org",
+        "score": 526,
+        "descendants": 402,
+        "by": "jgoyvaerts",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "全面总结了Linux系统在Apple Silicon M1至M6芯片上的移植与运行现状。"
+      },
+      {
+        "id": 51005157,
+        "title": "Bosch launches official heat pump APIs for local and remote access",
+        "url": "https://developer.bosch-homecomfortgroup.com/",
+        "domain": "developer.bosch-homecomfortgroup.com",
+        "score": 353,
+        "descendants": 185,
+        "by": "n03dic0de3",
+        "tags": [],
+        "summary": "Bosch正式开放热泵设备的本地与远程控制API接口，方便开发者集成。"
+      },
+      {
+        "id": 51010736,
+        "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
+        "url": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+        "domain": "japannews.yomiuri.co.jp",
+        "score": 18,
+        "descendants": 0,
+        "by": "mushstory",
+        "tags": [],
+        "summary": "日本三得利公司因遭受网络攻击被迫暂停部分食品及酒精饮品的出货。"
+      },
+      {
+        "id": 51009951,
+        "title": "Claude Opus 5.6 requires data retention by default",
+        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+        "domain": "claude.com",
+        "score": 327,
+        "descendants": 179,
+        "by": "borisjabes",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Claude Opus 5.6版本引入默认数据留存政策，引发用户对隐私保护的讨论。"
+      },
+      {
+        "id": 50975459,
+        "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+        "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+        "domain": "railsatscale.com",
+        "score": 132,
+        "descendants": 63,
+        "by": "ksec",
+        "tags": [
+          "Systems"
+        ]
+      },
+      {
+        "id": 51009012,
+        "title": "W3C Security incident of 19–20 December 2026",
+        "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+        "domain": "w3.org",
+        "score": 45,
+        "descendants": 8,
+        "by": "mooreds",
+        "tags": [
+          "Security"
+        ],
+        "summary": "W3C官方披露了2026年12月发生的网络安全入侵事件详情。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "mistral.ai",
+          "count": 1
+        },
+        {
+          "domain": "garygitton.com",
+          "count": 1
+        },
+        {
+          "domain": "intechopen.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 400,
+      "max_score": {
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+        "score": 1511
+      },
+      "most_discussed": {
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+        "comments": 457
+      },
+      "hot_tags": [
+        "AI",
+        "Systems",
+        "Open Source",
+        "Web",
+        "Security"
+      ]
+    },
+    "summary": "今日Hacker News焦点聚焦于前沿AI技术的应用与争议，包括Mistral的最新科学研究及Anthropic Claude在合规性、代码审计限制方面的讨论。同时，硬件开源社区对Apple Silicon Linux支持的进展以及工业物联网标准的更新也受到广泛关注。"
+  }
+}
