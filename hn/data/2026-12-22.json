@@ -317,5 +317,164 @@
       ]
     },
     "summary": "本期Hacker News焦点高度集中在AI领域，Anthropic公司发布的Claude 5.6系列及其背后的安全策略、算力定价与监管争议占据了舆论中心。此外，开发者社区正围绕开源模型研究数据共享、AI Agent日志以及大模型性能表现展开热烈讨论。"
+  },
+  "evening": {
+    "time": "2026-12-22 18:53",
+    "stories": [
+      {
+        "id": 51002442,
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+        "domain": "comentr.com",
+        "score": 672,
+        "descendants": 172,
+        "by": "hoodied",
+        "tags": [
+          "AI",
+          "Web"
+        ]
+      },
+      {
+        "id": 50999227,
+        "title": "\"I can't give you that tokenizer\"",
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+        "domain": "claude.ai",
+        "score": 2151,
+        "descendants": 614,
+        "by": "ubutler",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 51004044,
+        "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+        "url": "https://news.ycombinator.com/item?id=51004044",
+        "domain": "news.ycombinator.com",
+        "score": 157,
+        "descendants": 52,
+        "by": "pif",
+        "tags": [
+          "AI",
+          "Ask HN"
+        ]
+      },
+      {
+        "id": 51000839,
+        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+        "domain": "mutable.cc",
+        "score": 724,
+        "descendants": 311,
+        "by": "0xbadcafebee",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 51002896,
+        "title": "Ask HN: Where did you move to from Claude Code",
+        "url": "https://news.ycombinator.com/item?id=51002896",
+        "domain": "news.ycombinator.com",
+        "score": 382,
+        "descendants": 186,
+        "by": "fnoef",
+        "tags": [
+          "AI",
+          "Ask HN"
+        ]
+      },
+      {
+        "id": 51000756,
+        "title": "Kimi K3.2 Flash",
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "domain": "kimi.ai",
+        "score": 632,
+        "descendants": 124,
+        "by": "tocariimaa",
+        "tags": []
+      },
+      {
+        "id": 51002983,
+        "title": "I'm canceling my Anthropic Max subscription",
+        "url": "https://news.ycombinator.com/item?id=51002983",
+        "domain": "news.ycombinator.com",
+        "score": 387,
+        "descendants": 83,
+        "by": "Can_K",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 50995718,
+        "title": "Opus 5.6 and Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "domain": "anthropic.com",
+        "score": 1186,
+        "descendants": 1285,
+        "by": "_hmj",
+        "tags": []
+      },
+      {
+        "id": 50999634,
+        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "domain": "simonwillison.net",
+        "score": 475,
+        "descendants": 74,
+        "by": "acossta",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 50996047,
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "url": "https://commontraces.org/",
+        "domain": "commontraces.org",
+        "score": 764,
+        "descendants": 249,
+        "by": "MonLiH",
+        "tags": [
+          "AI",
+          "Science",
+          "Open Source"
+        ]
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 3
+        },
+        {
+          "domain": "comentr.com",
+          "count": 1
+        },
+        {
+          "domain": "claude.ai",
+          "count": 1
+        }
+      ],
+      "avg_score": 753,
+      "max_score": {
+        "title": "\"I can't give you that tokenizer\"",
+        "score": 2151
+      },
+      "most_discussed": {
+        "title": "Opus 5.6 and Sonnet 5.6",
+        "comments": 1285
+      },
+      "hot_tags": [
+        "AI",
+        "Ask HN",
+        "Web",
+        "Science",
+        "Open Source"
+      ]
+    },
+    "summary": ""
   }
 }
