@@ -305,5 +305,158 @@
       ]
     },
     "summary": ""
+  },
+  "evening": {
+    "time": "2026-12-23 19:01",
+    "stories": [
+      {
+        "id": 51019176,
+        "title": "Moonshot Kimi 3.2 Flash",
+        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "domain": "platform.kimi.ai",
+        "score": 181,
+        "descendants": 38,
+        "by": "ma2kx",
+        "tags": [],
+        "summary": "Moonshot AI发布了Kimi 3.2 Flash模型，进一步提升其AI产品的响应速度与性能。"
+      },
+      {
+        "id": 51019938,
+        "title": "Tell HN: Claude Is Stopping My Everything",
+        "url": "https://news.ycombinator.com/item?id=51019938",
+        "domain": "news.ycombinator.com",
+        "score": 204,
+        "descendants": 62,
+        "by": "cik",
+        "tags": [
+          "AI"
+        ],
+        "summary": "用户反馈Claude的使用限制导致工作流严重受阻，引发了关于AI生产力工具稳定性的讨论。"
+      },
+      {
+        "id": 51012156,
+        "title": "Starship Caught",
+        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+        "domain": "space.com",
+        "score": 1530,
+        "descendants": 798,
+        "by": "iamronaldo",
+        "tags": [],
+        "summary": "SpaceX通过机械臂成功回收Starship助推器，标志着航天回收技术的重大突破。"
+      },
+      {
+        "id": 51008888,
+        "title": "Tell HN: Upvote interesting stories on /newest",
+        "url": "https://news.ycombinator.com/item?id=51008888",
+        "domain": "news.ycombinator.com",
+        "score": 869,
+        "descendants": 99,
+        "by": "surprisetalk",
+        "tags": [],
+        "summary": "倡议鼓励社区用户更多关注并投票支持/newest页面中的优质原创内容。"
+      },
+      {
+        "id": 51018472,
+        "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+        "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+        "domain": "github.com",
+        "score": 202,
+        "descendants": 17,
+        "by": "BOOSTERHIDROGEN",
+        "tags": [],
+        "summary": "UTM 5版本更新，为Apple虚拟化环境引入了快照功能和一次性虚拟机支持。"
+      },
+      {
+        "id": 51020661,
+        "title": "The PhD System in Mathematics",
+        "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+        "domain": "xenaproject.wordpress.com",
+        "score": 33,
+        "descendants": 4,
+        "by": "mathgenius",
+        "tags": [],
+        "summary": "一篇关于数学博士学位培养体系的分析文章，探讨学术界的教育架构与现状。"
+      },
+      {
+        "id": 51019777,
+        "title": "Microsoft's 1.4B Buildings",
+        "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+        "domain": "tech.marksblogg.com",
+        "score": 69,
+        "descendants": 12,
+        "by": "marklit",
+        "tags": [],
+        "summary": "深入解析微软如何利用地理空间数据构建包含14亿座建筑物的庞大数据库。"
+      },
+      {
+        "id": 51020354,
+        "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+        "url": "https://news.ycombinator.com/item?id=51020354",
+        "domain": "news.ycombinator.com",
+        "score": 83,
+        "descendants": 57,
+        "by": "fouc",
+        "tags": [
+          "AI",
+          "Ask HN"
+        ],
+        "summary": "探讨过度依赖AI安全限制与防护机制是否可能在未来导致技术层面的极权社会。"
+      },
+      {
+        "id": 51019482,
+        "title": "Baldur's Gate II",
+        "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+        "domain": "filfre.net",
+        "score": 97,
+        "descendants": 47,
+        "by": "doppp",
+        "tags": [],
+        "summary": "对经典角色扮演游戏《博德之门2》的深度回顾与历史价值评价。"
+      },
+      {
+        "id": 51019417,
+        "title": "Using GitHub from IPv6-only hosts",
+        "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+        "domain": "bitblueten.de",
+        "score": 69,
+        "descendants": 27,
+        "by": "mohaera",
+        "tags": [
+          "Open Source"
+        ],
+        "summary": "技术指南，介绍在仅支持IPv6的网络环境下如何配置并使用GitHub服务。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 3
+        },
+        {
+          "domain": "platform.kimi.ai",
+          "count": 1
+        },
+        {
+          "domain": "space.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 334,
+      "max_score": {
+        "title": "Starship Caught",
+        "score": 1530
+      },
+      "most_discussed": {
+        "title": "Starship Caught",
+        "comments": 798
+      },
+      "hot_tags": [
+        "AI",
+        "Ask HN",
+        "Open Source"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中在AI技术的发展与争议，包括Kimi的新模型发布、Claude使用限制引发的讨论，以及关于AI安全性的哲学思考。此外，航天科技、虚拟化工具的更新以及经典游戏的深度回顾也引起了开发者的广泛关注。"
   }
 }
