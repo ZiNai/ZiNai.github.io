@@ -161,5 +161,149 @@
       ]
     },
     "summary": "今日Hacker News焦点聚焦于前沿AI技术的应用与争议，包括Mistral的最新科学研究及Anthropic Claude在合规性、代码审计限制方面的讨论。同时，硬件开源社区对Apple Silicon Linux支持的进展以及工业物联网标准的更新也受到广泛关注。"
+  },
+  "noon": {
+    "time": "2026-12-23 11:52",
+    "stories": [
+      {
+        "id": 51012156,
+        "title": "Starship Caught",
+        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+        "domain": "space.com",
+        "score": 1165,
+        "descendants": 625,
+        "by": "iamronaldo",
+        "tags": []
+      },
+      {
+        "id": 51008888,
+        "title": "Tell HN: Upvote interesting stories on /newest",
+        "url": "https://news.ycombinator.com/item?id=51008888",
+        "domain": "news.ycombinator.com",
+        "score": 586,
+        "descendants": 65,
+        "by": "surprisetalk",
+        "tags": []
+      },
+      {
+        "id": 51008586,
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "domain": "mistral.ai",
+        "score": 1363,
+        "descendants": 273,
+        "by": "notfried",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 51012951,
+        "title": "OpenRouter Introduces \"Verified ZDR\"",
+        "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+        "domain": "openrouter.ai",
+        "score": 388,
+        "descendants": 172,
+        "by": "Seattle3503",
+        "tags": []
+      },
+      {
+        "id": 51016411,
+        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+        "url": "https://news.ycombinator.com/item?id=51016411",
+        "domain": "news.ycombinator.com",
+        "score": 234,
+        "descendants": 25,
+        "by": "brushfoot",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 51014479,
+        "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+        "url": "https://mistral.ai/pricing/",
+        "domain": "mistral.ai",
+        "score": 191,
+        "descendants": 43,
+        "by": "perks_12",
+        "tags": []
+      },
+      {
+        "id": 51017091,
+        "title": "Clint Eastwood Dead at 96",
+        "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+        "domain": "nytimes.com",
+        "score": 292,
+        "descendants": 69,
+        "by": "iamronaldo",
+        "tags": []
+      },
+      {
+        "id": 50998293,
+        "title": "New York governor vetoes threat to the open web",
+        "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+        "domain": "eff.org",
+        "score": 348,
+        "descendants": 91,
+        "by": "hn_acker",
+        "tags": [
+          "Web"
+        ]
+      },
+      {
+        "id": 51016173,
+        "title": "A woman who mapped the moon",
+        "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+        "domain": "themarginalian.org",
+        "score": 67,
+        "descendants": 4,
+        "by": "unpredict",
+        "tags": []
+      },
+      {
+        "id": 51016887,
+        "title": "Tiny Hat Linux – the new distro for old computers",
+        "url": "https://github.com/xyproto/tinyhat",
+        "domain": "github.com",
+        "score": 29,
+        "descendants": 10,
+        "by": "Gronnfalk",
+        "tags": [
+          "Systems"
+        ]
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 2
+        },
+        {
+          "domain": "mistral.ai",
+          "count": 2
+        },
+        {
+          "domain": "space.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 466,
+      "max_score": {
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "score": 1363
+      },
+      "most_discussed": {
+        "title": "Starship Caught",
+        "comments": 625
+      },
+      "hot_tags": [
+        "AI",
+        "Web",
+        "Systems"
+      ]
+    },
+    "summary": ""
   }
 }
