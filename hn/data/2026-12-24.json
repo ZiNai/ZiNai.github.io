@@ -1,0 +1,171 @@
+{
+  "morning": {
+    "time": "2026-12-24 02:35",
+    "stories": [
+      {
+        "id": 51025885,
+        "title": "Shellvetica",
+        "url": "https://eieio.games/shellvetica/",
+        "domain": "eieio.games",
+        "score": 280,
+        "descendants": 54,
+        "by": "samwho",
+        "tags": [],
+        "summary": "一款采用终端字符界面风格的复古拼字游戏。"
+      },
+      {
+        "id": 51025260,
+        "title": "Beating optimized CUDA with ordinary Rust",
+        "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+        "domain": "vectorware.com",
+        "score": 129,
+        "descendants": 51,
+        "by": "solaarphunk",
+        "tags": [
+          "Rust"
+        ],
+        "summary": "通过深入优化Rust底层代码，成功超越了CUDA实现的计算性能。"
+      },
+      {
+        "id": 51026332,
+        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+        "domain": "adriankrebs.ch",
+        "score": 28,
+        "descendants": 6,
+        "by": "hubraumhugo",
+        "tags": [
+          "AI",
+          "Show HN"
+        ],
+        "summary": "展示一个实时追踪Hacker News社区对AI实验室及模型情绪变化的仪表盘。"
+      },
+      {
+        "id": 51022963,
+        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "url": "https://github.com/erfanzar/inferrex",
+        "domain": "github.com",
+        "score": 233,
+        "descendants": 58,
+        "by": "erfanzar",
+        "tags": [
+          "AI",
+          "Rust",
+          "Show HN"
+        ],
+        "summary": "基于Rust和Metal开发的开源LLM推理引擎，能够以极低显存运行大型MoE模型。"
+      },
+      {
+        "id": 51019938,
+        "title": "Tell HN: Claude Is Stopping My Everything",
+        "url": "https://news.ycombinator.com/item?id=51019938",
+        "domain": "news.ycombinator.com",
+        "score": 1472,
+        "descendants": 629,
+        "by": "cik",
+        "tags": [
+          "AI"
+        ],
+        "summary": "讨论Claude近期频繁出现的运行中断与不稳定问题对用户工作流造成的严重干扰。"
+      },
+      {
+        "id": 51025904,
+        "title": "Inference Engineering for Decision Models",
+        "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+        "domain": "baseten.co",
+        "score": 22,
+        "descendants": 0,
+        "by": "philipkiely",
+        "tags": [
+          "AI"
+        ],
+        "summary": "探讨决策模型在生产环境中的推理工程实践与技术选型。"
+      },
+      {
+        "id": 51025030,
+        "title": "Anthropic doesn't need you forever",
+        "url": "https://news.ycombinator.com/item?id=51025030",
+        "domain": "news.ycombinator.com",
+        "score": 94,
+        "descendants": 88,
+        "by": "ianmatson",
+        "tags": [
+          "AI"
+        ],
+        "summary": "深度分析Anthropic模型生命周期管理及其对开发者依赖关系的现实考量。"
+      },
+      {
+        "id": 51022703,
+        "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "domain": "notebookcheck.net",
+        "score": 494,
+        "descendants": 142,
+        "by": "cromka",
+        "tags": [
+          "AI"
+        ],
+        "summary": "报道Claude新版更新导致的JSON输出质量下降及故障计费引发的社区不满。"
+      },
+      {
+        "id": 51022690,
+        "title": "Undocumented Hacker News Features",
+        "url": "https://github.com/minimaxir/hacker-news-undocumented",
+        "domain": "github.com",
+        "score": 404,
+        "descendants": 126,
+        "by": "matheusmoreira",
+        "tags": [
+          "Security"
+        ],
+        "summary": "整理并揭示了Hacker News平台中鲜为人知的隐藏功能与操作技巧。"
+      },
+      {
+        "id": 51022194,
+        "title": "The UK Web Archive: continuing our work behind the scenes",
+        "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+        "domain": "bl.uk",
+        "score": 90,
+        "descendants": 8,
+        "by": "latein",
+        "tags": [
+          "Web"
+        ],
+        "summary": "英国Web档案馆回顾其后台工作及如何保障数字遗产的长期保存。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "news.ycombinator.com",
+          "count": 2
+        },
+        {
+          "domain": "eieio.games",
+          "count": 1
+        }
+      ],
+      "avg_score": 325,
+      "max_score": {
+        "title": "Tell HN: Claude Is Stopping My Everything",
+        "score": 1472
+      },
+      "most_discussed": {
+        "title": "Tell HN: Claude Is Stopping My Everything",
+        "comments": 629
+      },
+      "hot_tags": [
+        "AI",
+        "Rust",
+        "Show HN",
+        "Security",
+        "Web"
+      ]
+    },
+    "summary": "本期Hacker News焦点高度集中在AI模型生态的动荡与工程优化上，Claude系列模型近期因可靠性与成本问题引发广泛争议与讨论。同时，技术社区在Rust高性能推理引擎和底层算子优化方面表现出极高的创新热情。"
+  }
+}
