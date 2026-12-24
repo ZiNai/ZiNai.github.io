@@ -167,5 +167,155 @@
       ]
     },
     "summary": "本期Hacker News焦点高度集中在AI模型生态的动荡与工程优化上，Claude系列模型近期因可靠性与成本问题引发广泛争议与讨论。同时，技术社区在Rust高性能推理引擎和底层算子优化方面表现出极高的创新热情。"
+  },
+  "noon": {
+    "time": "2026-12-24 11:56",
+    "stories": [
+      {
+        "id": 50999769,
+        "title": "We are entering the software singularity",
+        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+        "domain": "borischerny.com",
+        "score": 481,
+        "descendants": 739,
+        "by": "carnevalem",
+        "tags": [],
+        "summary": "探讨软件开发领域即将进入奇点阶段的可能性及其带来的深远影响。"
+      },
+      {
+        "id": 51025885,
+        "title": "Shellvetica",
+        "url": "https://eieio.games/shellvetica/",
+        "domain": "eieio.games",
+        "score": 976,
+        "descendants": 135,
+        "by": "samwho",
+        "tags": [],
+        "summary": "介绍一款名为Shellvetica的排版或视觉项目。"
+      },
+      {
+        "id": 51032133,
+        "title": "A Sonnet for Another Machine",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "domain": "openai.com",
+        "score": 122,
+        "descendants": 105,
+        "by": "frabjoused",
+        "tags": [],
+        "summary": "OpenAI发布的一首关于机器本质的十四行诗。"
+      },
+      {
+        "id": 51030446,
+        "title": "I Stand with ASML",
+        "url": "https://lithowar.com/stand-with-asml/",
+        "domain": "lithowar.com",
+        "score": 133,
+        "descendants": 76,
+        "by": "anigbrowl",
+        "tags": [],
+        "summary": "作者表达对光刻机巨头ASML的公开支持及其技术战略的分析。"
+      },
+      {
+        "id": 51030873,
+        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+        "domain": "micjm.com",
+        "score": 297,
+        "descendants": 175,
+        "by": "seizethecheese",
+        "tags": [
+          "AI"
+        ],
+        "summary": "调侃Opus 5.6模型在语气上比前代版本表现得更为傲慢。"
+      },
+      {
+        "id": 51010247,
+        "title": "The PalmPilot was a software wonderland–no app store required",
+        "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+        "domain": "fastcompany.com",
+        "score": 31,
+        "descendants": 14,
+        "by": "rbanffy",
+        "tags": [],
+        "summary": "回顾PalmPilot时代无需应用商店的自由软件生态体验。"
+      },
+      {
+        "id": 51030851,
+        "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+        "url": "https://devin.ai/blog/neon-vs-opus",
+        "domain": "devin.ai",
+        "score": 152,
+        "descendants": 50,
+        "by": "gmays",
+        "tags": [],
+        "summary": "通过对比测试，揭示基准测试无法反映出的Neon与Opus模型的实际表现差异。"
+      },
+      {
+        "id": 51026332,
+        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+        "domain": "adriankrebs.ch",
+        "score": 372,
+        "descendants": 176,
+        "by": "hubraumhugo",
+        "tags": [
+          "AI",
+          "Show HN"
+        ],
+        "summary": "展示一个实时追踪Hacker News用户对各大AI实验室及其模型评价趋势的项目。"
+      },
+      {
+        "id": 51029028,
+        "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+        "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+        "domain": "jamanetwork.com",
+        "score": 146,
+        "descendants": 80,
+        "by": "pavel_lishin",
+        "tags": [],
+        "summary": "报道DEA新规永久允许通过远程医疗方式开具受控物质处方。"
+      },
+      {
+        "id": 51031812,
+        "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+        "url": "https://news.ycombinator.com/item?id=51031812",
+        "domain": "news.ycombinator.com",
+        "score": 50,
+        "descendants": 13,
+        "by": "nojs",
+        "tags": [],
+        "summary": "警告：Vultr服务器持续宕机三日且官方支持渠道处于失联状态。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "borischerny.com",
+          "count": 1
+        },
+        {
+          "domain": "eieio.games",
+          "count": 1
+        },
+        {
+          "domain": "openai.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 276,
+      "max_score": {
+        "title": "Shellvetica",
+        "score": 976
+      },
+      "most_discussed": {
+        "title": "We are entering the software singularity",
+        "comments": 739
+      },
+      "hot_tags": [
+        "AI",
+        "Show HN"
+      ]
+    },
+    "summary": "今日Hacker News的讨论焦点高度集中于AI领域的快速迭代、模型性能对比以及对行业未来走向的深入思考。同时，开发者社区对基础设施可靠性与数字化政策变化的关注度也显著提升。"
   }
 }
