@@ -317,5 +317,151 @@
       ]
     },
     "summary": "今日Hacker News的讨论焦点高度集中于AI领域的快速迭代、模型性能对比以及对行业未来走向的深入思考。同时，开发者社区对基础设施可靠性与数字化政策变化的关注度也显著提升。"
+  },
+  "evening": {
+    "time": "2026-12-24 19:02",
+    "stories": [
+      {
+        "id": 51033885,
+        "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+        "url": "https://www.fermionresearch.com/research/neutrino-2/",
+        "domain": "fermionresearch.com",
+        "score": 372,
+        "descendants": 168,
+        "by": "thrtythreeforty",
+        "tags": [],
+        "summary": "介绍一款仅需4.8GB内存的轻量级26B推理模型Neutrino-2。"
+      },
+      {
+        "id": 51025885,
+        "title": "Shellvetica",
+        "url": "https://eieio.games/shellvetica/",
+        "domain": "eieio.games",
+        "score": 1149,
+        "descendants": 153,
+        "by": "samwho",
+        "tags": [],
+        "summary": "一款以字体设计为核心的复古风格网页游戏Shellvetica。"
+      },
+      {
+        "id": 51034783,
+        "title": "Samsung moves SmartThings API access behind paywall",
+        "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+        "domain": "community.smartthings.com",
+        "score": 45,
+        "descendants": 13,
+        "by": "mnkypete",
+        "tags": [],
+        "summary": "讨论三星将SmartThings API访问权限转为付费模式的争议。"
+      },
+      {
+        "id": 50999769,
+        "title": "We are entering the software singularity",
+        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+        "domain": "borischerny.com",
+        "score": 731,
+        "descendants": 1058,
+        "by": "carnevalem",
+        "tags": [],
+        "summary": "探讨软件开发正处于从人工编码向自动化智能生成的“奇点”时刻。"
+      },
+      {
+        "id": 51011477,
+        "title": "New Inkling Interaction Model",
+        "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+        "domain": "thinkingmachines.ai",
+        "score": 91,
+        "descendants": 15,
+        "by": "maxall4",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍一种名为Inkling的创新人机交互模型设计。"
+      },
+      {
+        "id": 51010247,
+        "title": "The PalmPilot was a software wonderland–no app store required",
+        "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+        "domain": "fastcompany.com",
+        "score": 166,
+        "descendants": 107,
+        "by": "rbanffy",
+        "tags": [],
+        "summary": "回顾PalmPilot时代无需应用商店却拥有丰富软件生态的开发模式。"
+      },
+      {
+        "id": 51030851,
+        "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+        "url": "https://devin.ai/blog/neon-vs-opus",
+        "domain": "devin.ai",
+        "score": 369,
+        "descendants": 122,
+        "by": "gmays",
+        "tags": [],
+        "summary": "通过实际应用测试对比Neon与Opus模型，揭示基准测试之外的真实表现。"
+      },
+      {
+        "id": 51035653,
+        "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+        "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+        "domain": "conductorshare.nd.edu",
+        "score": 11,
+        "descendants": 3,
+        "by": "giuliomagnifico",
+        "tags": [],
+        "summary": "介绍一项仅需微量血液即可在一小时内诊断四种致命疾病的突破性技术。"
+      },
+      {
+        "id": 51014394,
+        "title": "Ugly (But Fast) Dot Product",
+        "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+        "domain": "fedemagnani.github.io",
+        "score": 51,
+        "descendants": 7,
+        "by": "goshtasb",
+        "tags": [],
+        "summary": "分享一种为了极致性能而牺牲代码可读性的点积运算实现方式。"
+      },
+      {
+        "id": 51034426,
+        "title": "Derek Lowe: A Clinical Trial Nightmare",
+        "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+        "domain": "science.org",
+        "score": 37,
+        "descendants": 7,
+        "by": "400thecat",
+        "tags": [],
+        "summary": "分析Derek Lowe记录的一起充满乱象与错误的临床试验案例。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "fermionresearch.com",
+          "count": 1
+        },
+        {
+          "domain": "eieio.games",
+          "count": 1
+        },
+        {
+          "domain": "community.smartthings.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 302,
+      "max_score": {
+        "title": "Shellvetica",
+        "score": 1149
+      },
+      "most_discussed": {
+        "title": "We are entering the software singularity",
+        "comments": 1058
+      },
+      "hot_tags": [
+        "AI"
+      ]
+    },
+    "summary": "今日Hacker News讨论焦点集中在高性能AI模型与软件开发范式的演变，人工智能在推理优化、医学诊断及编程效率提升方面展现出巨大潜力。同时，社区也对科技巨头的闭环商业模式及怀旧计算平台的简洁性表达了深度关注。"
   }
 }
