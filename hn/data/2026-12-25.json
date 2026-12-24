@@ -1,0 +1,157 @@
+{
+  "morning": {
+    "time": "2026-12-25 02:13",
+    "stories": [
+      {
+        "id": 51039008,
+        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+        "domain": "jeffgeerling.com",
+        "score": 207,
+        "descendants": 95,
+        "by": "trollied",
+        "tags": [
+          "Security",
+          "Hardware"
+        ],
+        "summary": "Jeff Geerling成功在ARM架构的Hackintosh上驱动AMD RDNA3显卡，展示了软硬件兼容性突破。"
+      },
+      {
+        "id": 51040075,
+        "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+        "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+        "domain": "nsarchive.gwu.edu",
+        "score": 31,
+        "descendants": 0,
+        "by": "Jimmc414",
+        "tags": [],
+        "summary": "公开文件揭示了中情局在墨西哥的秘密据点及其与肯尼迪总统遇刺案的潜在关联。"
+      },
+      {
+        "id": 51036098,
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+        "domain": "reuters.com",
+        "score": 345,
+        "descendants": 835,
+        "by": "jacquesm",
+        "tags": [],
+        "summary": "荷兰法院以隐私侵权为由，裁定Meta必须停止在该国销售雷朋智能眼镜。"
+      },
+      {
+        "id": 51036170,
+        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "domain": "vectorwire.ai",
+        "score": 826,
+        "descendants": 492,
+        "by": "theanonymousone",
+        "tags": [
+          "AI",
+          "Hardware"
+        ],
+        "summary": "英伟达CEO黄仁勋明确表态，公司正从单纯的硬件供应商转型为前沿AI模型开发商。"
+      },
+      {
+        "id": 51039205,
+        "title": "Tell HN: Merry Christmas",
+        "url": "https://news.ycombinator.com/item?id=51039205",
+        "domain": "news.ycombinator.com",
+        "score": 334,
+        "descendants": 98,
+        "by": "Bluestein",
+        "tags": [],
+        "summary": "社区用户发帖分享圣诞节日祝愿，展现了HN社区的节日互动氛围。"
+      },
+      {
+        "id": 51025885,
+        "title": "Shellvetica",
+        "url": "https://eieio.games/shellvetica/",
+        "domain": "eieio.games",
+        "score": 1269,
+        "descendants": 162,
+        "by": "samwho",
+        "tags": [],
+        "summary": "名为Shellvetica的游戏化项目，将Unix Shell环境与设计元素巧妙融合，极具极客风格。"
+      },
+      {
+        "id": 51015581,
+        "title": "Anatomy of a Shakespeare Discovery",
+        "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/",
+        "domain": "folger.edu",
+        "score": 18,
+        "descendants": 6,
+        "by": "benbreen",
+        "tags": [],
+        "summary": "学者通过解构文本分析，详细记录了关于莎士比亚作品的一项重要学术发现过程。"
+      },
+      {
+        "id": 51035653,
+        "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+        "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+        "domain": "conductorshare.nd.edu",
+        "score": 154,
+        "descendants": 73,
+        "by": "giuliomagnifico",
+        "tags": [],
+        "summary": "圣母大学研究人员开发出一种新技术，仅需少量血液即可在一小时内诊断四种致命疾病。"
+      },
+      {
+        "id": 51035998,
+        "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+        "url": "https://mackgrenfell.com/berlin-wall",
+        "domain": "mackgrenfell.com",
+        "score": 140,
+        "descendants": 66,
+        "by": "mektrik",
+        "tags": [
+          "Show HN"
+        ],
+        "summary": "开发者使用3D技术高精度还原了1984年带有涂鸦的5.3公里柏林墙遗址。"
+      },
+      {
+        "id": 50999769,
+        "title": "We are entering the software singularity",
+        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+        "domain": "borischerny.com",
+        "score": 858,
+        "descendants": 1230,
+        "by": "carnevalem",
+        "tags": [],
+        "summary": "文章探讨了软件研发效率的指数级增长，认为人类正处于迈向“软件奇异点”的关键转折点。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "jeffgeerling.com",
+          "count": 1
+        },
+        {
+          "domain": "nsarchive.gwu.edu",
+          "count": 1
+        },
+        {
+          "domain": "reuters.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 418,
+      "max_score": {
+        "title": "Shellvetica",
+        "score": 1269
+      },
+      "most_discussed": {
+        "title": "We are entering the software singularity",
+        "comments": 1230
+      },
+      "hot_tags": [
+        "Hardware",
+        "Security",
+        "AI",
+        "Show HN"
+      ]
+    },
+    "summary": "今日Hacker News重点关注AI技术的行业变革与争议，英伟达宣布转型AI模型公司及软件奇异点引发热议。此外，有关元宇宙设备法规、硬件黑客项目及科技医疗领域的进展也占据了技术社群的讨论焦点。"
+  }
+}
