@@ -153,5 +153,166 @@
       ]
     },
     "summary": "今日Hacker News重点关注AI技术的行业变革与争议，英伟达宣布转型AI模型公司及软件奇异点引发热议。此外，有关元宇宙设备法规、硬件黑客项目及科技医疗领域的进展也占据了技术社群的讨论焦点。"
+  },
+  "noon": {
+    "time": "2026-12-25 11:42",
+    "stories": [
+      {
+        "id": 51027595,
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "domain": "semafor.com",
+        "score": 1170,
+        "descendants": 406,
+        "by": "jorispeeters",
+        "tags": [
+          "AI",
+          "Open Source"
+        ],
+        "summary": "开源AI支持者正联合起来，在华盛顿就相关AI政策与监管展开游说博弈。"
+      },
+      {
+        "id": 51045612,
+        "title": "What's New in Ruby 4.1",
+        "url": "https://nithinbekal.com/posts/ruby-4-1/",
+        "domain": "nithinbekal.com",
+        "score": 22,
+        "descendants": 0,
+        "by": "nithinbekal",
+        "tags": [],
+        "summary": "概览Ruby 4.1版本中引入的最新特性与改进。"
+      },
+      {
+        "id": 50991550,
+        "title": "Getting Started with Open Models",
+        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+        "domain": "gist.github.com",
+        "score": 802,
+        "descendants": 111,
+        "by": "abalashov",
+        "tags": [
+          "AI"
+        ],
+        "summary": "为开发者提供了一份关于使用开源模型（Open Models）的入门指南。"
+      },
+      {
+        "id": 51041924,
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "domain": "openwall.com",
+        "score": 375,
+        "descendants": 98,
+        "by": "amlweems",
+        "tags": [
+          "Security"
+        ],
+        "summary": "披露自2025年12月起，上游anacron项目中存在的一个严重后门漏洞。"
+      },
+      {
+        "id": 51043148,
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "url": "https://calif.io/research/airdrop",
+        "domain": "calif.io",
+        "score": 181,
+        "descendants": 56,
+        "by": "tech234a",
+        "tags": [
+          "AI"
+        ],
+        "summary": "详细分析如何利用TLS漏洞实现对AirDrop的零点击攻击链。"
+      },
+      {
+        "id": 51039008,
+        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+        "domain": "jeffgeerling.com",
+        "score": 445,
+        "descendants": 211,
+        "by": "trollied",
+        "tags": [
+          "Security",
+          "Hardware"
+        ],
+        "summary": "介绍在Arm架构的硬件上为AMD RDNA3 GPU编写Metal驱动程序以实现Hackintosh的实验。"
+      },
+      {
+        "id": 51045551,
+        "title": "Zerotier Data Security Incident",
+        "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+        "domain": "status.zerotier.com",
+        "score": 14,
+        "descendants": 4,
+        "by": "deepspace",
+        "tags": [
+          "Security"
+        ],
+        "summary": "Zerotier官方通报近期发生的数据安全事件。"
+      },
+      {
+        "id": 51039205,
+        "title": "Tell HN: Merry Christmas",
+        "url": "https://news.ycombinator.com/item?id=51039205",
+        "domain": "news.ycombinator.com",
+        "score": 987,
+        "descendants": 321,
+        "by": "Bluestein",
+        "tags": [],
+        "summary": "Hacker News社区一年一度的圣诞节节日问候帖。"
+      },
+      {
+        "id": 51036098,
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+        "domain": "reuters.com",
+        "score": 709,
+        "descendants": 1034,
+        "by": "jacquesm",
+        "tags": [],
+        "summary": "荷兰法院下令Meta停止在该国销售其智能眼镜产品。"
+      },
+      {
+        "id": 51042528,
+        "title": "Roc is sans-io",
+        "url": "https://arjunbajaj.com/roc-is-sans-io/",
+        "domain": "arjunbajaj.com",
+        "score": 108,
+        "descendants": 15,
+        "by": "arjunbajaj",
+        "tags": [],
+        "summary": "探讨Roc语言如何通过sans-io设计模式提升组件的解耦与测试效率。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "semafor.com",
+          "count": 1
+        },
+        {
+          "domain": "nithinbekal.com",
+          "count": 1
+        },
+        {
+          "domain": "gist.github.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 481,
+      "max_score": {
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "score": 1170
+      },
+      "most_discussed": {
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "comments": 1034
+      },
+      "hot_tags": [
+        "AI",
+        "Security",
+        "Open Source",
+        "Hardware"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中于开源AI的政策博弈与技术应用，同时网络安全议题频发，包括anacron后门、TLS漏洞及Zerotier安全事件。此外，硬件黑客技术、Meta法律纠纷以及编程语言生态动态也受到社区高度关注。"
   }
 }
