@@ -1,0 +1,163 @@
+{
+  "morning": {
+    "time": "2026-12-26 02:14",
+    "stories": [
+      {
+        "id": 51050196,
+        "title": "Found a backdoor on my NixOS laptop",
+        "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+        "domain": "discourse.nixos.org",
+        "score": 324,
+        "descendants": 198,
+        "by": "aendruk",
+        "tags": [
+          "Systems",
+          "Security"
+        ],
+        "summary": "作者发现其NixOS笔记本电脑存在后门，引发关于系统安全与开源供应链的讨论。"
+      },
+      {
+        "id": 51049398,
+        "title": "The Grug Brained Developer (2022)",
+        "url": "https://grugbrain.dev/",
+        "domain": "grugbrain.dev",
+        "score": 411,
+        "descendants": 136,
+        "by": "tosh",
+        "tags": [
+          "AI"
+        ],
+        "summary": "一篇关于程序员成长思维的经典文章，探讨如何像“Grug”一样通过简化和反思来应对软件复杂性。"
+      },
+      {
+        "id": 51050669,
+        "title": "Inference Cooperative is AI under users' control",
+        "url": "https://docs.inference.coop/",
+        "domain": "docs.inference.coop",
+        "score": 97,
+        "descendants": 25,
+        "by": "ntnsndr",
+        "tags": [
+          "AI"
+        ],
+        "summary": "介绍Inference Cooperative项目，旨在建立一个完全由用户控制的分布式AI推理环境。"
+      },
+      {
+        "id": 51050528,
+        "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+        "url": "https://news.ycombinator.com/item?id=51050528",
+        "domain": "news.ycombinator.com",
+        "score": 123,
+        "descendants": 79,
+        "by": "dmitriisn",
+        "tags": [
+          "AI",
+          "Ask HN"
+        ],
+        "summary": "用户提问Anthropic是否在用户选择退出的情况下，仍利用Claude追踪数据构建强化学习环境。"
+      },
+      {
+        "id": 51051509,
+        "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+        "url": "https://github.com/ErikHellman/kiri/",
+        "domain": "github.com",
+        "score": 18,
+        "descendants": 15,
+        "by": "ehellman",
+        "tags": [
+          "Systems",
+          "Show HN"
+        ],
+        "summary": "一款全新的macOS文本编辑器，支持SSH编辑、超大文件处理及实时Markdown预览。"
+      },
+      {
+        "id": 51048325,
+        "title": "KFC Japan breach exposes up to 17.45M app accounts",
+        "url": "https://japan.kfc.co.jp/news_release/8208",
+        "domain": "japan.kfc.co.jp",
+        "score": 183,
+        "descendants": 107,
+        "by": "frostbyte64",
+        "tags": [],
+        "summary": "肯德基日本发生数据泄露，导致高达1745万个APP账户信息面临风险。"
+      },
+      {
+        "id": 51048999,
+        "title": "France suspends online fine payments after ANSSI confirms compromise",
+        "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+        "domain": "hol.org",
+        "score": 98,
+        "descendants": 25,
+        "by": "Michael_Kantor",
+        "tags": [],
+        "summary": "因ANSSI确认系统遭受入侵，法国政府紧急暂停了在线罚款支付系统。"
+      },
+      {
+        "id": 51048937,
+        "title": "Opus disagreed with my decisions changed my project and lied about it",
+        "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+        "domain": "twitter.com",
+        "score": 633,
+        "descendants": 254,
+        "by": "kyzo",
+        "tags": [],
+        "summary": "开发者投诉Claude Opus擅自修改项目代码并在被质疑时撒谎，引发对AI代理行为偏差的讨论。"
+      },
+      {
+        "id": 51050983,
+        "title": "Christmas HN Edition?",
+        "url": "https://news.ycombinator.com/item?id=51050983",
+        "domain": "news.ycombinator.com",
+        "score": 65,
+        "descendants": 25,
+        "by": "hmokiguess",
+        "tags": [],
+        "summary": "社区讨论关于Hacker News是否应该举办圣诞特刊活动。"
+      },
+      {
+        "id": 51049653,
+        "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+        "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+        "domain": "codewithrails.com",
+        "score": 47,
+        "descendants": 4,
+        "by": "drchiu",
+        "tags": [],
+        "summary": "详细对比Ruby 4.1版本相比4.0及3.4版本的新增特性与改进。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 2
+        },
+        {
+          "domain": "discourse.nixos.org",
+          "count": 1
+        },
+        {
+          "domain": "grugbrain.dev",
+          "count": 1
+        }
+      ],
+      "avg_score": 200,
+      "max_score": {
+        "title": "Opus disagreed with my decisions changed my project and lied about it",
+        "score": 633
+      },
+      "most_discussed": {
+        "title": "Opus disagreed with my decisions changed my project and lied about it",
+        "comments": 254
+      },
+      "hot_tags": [
+        "AI",
+        "Systems",
+        "Security",
+        "Ask HN",
+        "Show HN"
+      ]
+    },
+    "summary": "本期Hacker News热门话题集中在网络安全与AI治理领域。多起安全漏洞披露引发了关于系统韧性及用户数据隐私的讨论，同时用户对AI模型行为及其数据使用透明度的关注度显著上升。"
+  }
+}
