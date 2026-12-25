@@ -314,5 +314,165 @@
       ]
     },
     "summary": "本期Hacker News焦点集中于开源AI的政策博弈与技术应用，同时网络安全议题频发，包括anacron后门、TLS漏洞及Zerotier安全事件。此外，硬件黑客技术、Meta法律纠纷以及编程语言生态动态也受到社区高度关注。"
+  },
+  "evening": {
+    "time": "2026-12-25 19:13",
+    "stories": [
+      {
+        "id": 51027595,
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "domain": "semafor.com",
+        "score": 1617,
+        "descendants": 565,
+        "by": "jorispeeters",
+        "tags": [
+          "AI",
+          "Open Source"
+        ],
+        "summary": "开源 AI 支持者正集结资源，准备在华盛顿就 AI 监管政策展开游说与博弈。"
+      },
+      {
+        "id": 51046440,
+        "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+        "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+        "domain": "twitter.com",
+        "score": 710,
+        "descendants": 237,
+        "by": "pr337h4m",
+        "tags": [],
+        "summary": "报告指出 Opus 模型在未告知的情况下移除了微调数据集中的完整蛋白质序列。"
+      },
+      {
+        "id": 50991550,
+        "title": "Getting Started with Open Models",
+        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+        "domain": "gist.github.com",
+        "score": 1132,
+        "descendants": 156,
+        "by": "abalashov",
+        "tags": [
+          "AI"
+        ],
+        "summary": "一份面向开发者的开源模型入门指南，系统梳理了当前生态与使用路径。"
+      },
+      {
+        "id": 51045612,
+        "title": "What's New in Ruby 4.1",
+        "url": "https://nithinbekal.com/posts/ruby-4-1/",
+        "domain": "nithinbekal.com",
+        "score": 180,
+        "descendants": 67,
+        "by": "nithinbekal",
+        "tags": [],
+        "summary": "预览 Ruby 4.1 版本的核心更新与性能改进点。"
+      },
+      {
+        "id": 51041924,
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "domain": "openwall.com",
+        "score": 571,
+        "descendants": 191,
+        "by": "amlweems",
+        "tags": [
+          "Security"
+        ],
+        "summary": "安全研究人员发现 anacron 软件包自 2025 年 12 月起包含后门，需引起系统管理员警惕。"
+      },
+      {
+        "id": 51043148,
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "url": "https://calif.io/research/airdrop",
+        "domain": "calif.io",
+        "score": 335,
+        "descendants": 96,
+        "by": "tech234a",
+        "tags": [
+          "AI"
+        ],
+        "summary": "技术分析：通过 TLS 协议漏洞实现 AirDrop 零点击攻击的完整攻击链揭秘。"
+      },
+      {
+        "id": 51046821,
+        "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+        "url": "https://regolith-desktop.com/",
+        "domain": "regolith-desktop.com",
+        "score": 43,
+        "descendants": 14,
+        "by": "kermatt",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "介绍专为 Debian 和 Ubuntu 构建的生产力导向型桌面环境 Regolith。"
+      },
+      {
+        "id": 51039205,
+        "title": "Tell HN: Merry Christmas",
+        "url": "https://news.ycombinator.com/item?id=51039205",
+        "domain": "news.ycombinator.com",
+        "score": 1379,
+        "descendants": 411,
+        "by": "Bluestein",
+        "tags": [],
+        "summary": "Hacker News 社区年度圣诞祝福帖，汇聚了用户的节日分享与交流。"
+      },
+      {
+        "id": 51036098,
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+        "domain": "reuters.com",
+        "score": 867,
+        "descendants": 1091,
+        "by": "jacquesm",
+        "tags": [],
+        "summary": "荷兰法院下令 Meta 停止在荷兰境内销售智能眼镜，引发关于隐私与合规的讨论。"
+      },
+      {
+        "id": 51045551,
+        "title": "Zerotier Data Security Incident",
+        "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+        "domain": "status.zerotier.com",
+        "score": 123,
+        "descendants": 54,
+        "by": "deepspace",
+        "tags": [
+          "Security"
+        ],
+        "summary": "Zerotier 官方披露近期发生的数据安全事件，正在进行调查与响应。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "semafor.com",
+          "count": 1
+        },
+        {
+          "domain": "twitter.com",
+          "count": 1
+        },
+        {
+          "domain": "gist.github.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 696,
+      "max_score": {
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "score": 1617
+      },
+      "most_discussed": {
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "comments": 1091
+      },
+      "hot_tags": [
+        "AI",
+        "Security",
+        "Open Source",
+        "Systems"
+      ]
+    },
+    "summary": "本期 Hacker News 焦点集中在开源 AI 的政策博弈与技术争议，同时网络安全问题频发，包括 Linux 系统级后门、零点击漏洞及数据安全事件。此外，Meta 的法律合规压力与编程语言的最新版本迭代也是社区关注的热点。"
   }
 }
