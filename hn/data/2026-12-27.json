@@ -1,0 +1,162 @@
+{
+  "morning": {
+    "time": "2026-12-27 01:14",
+    "stories": [
+      {
+        "id": 51062875,
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "domain": "epoch.ai",
+        "score": 115,
+        "descendants": 42,
+        "by": "ksec",
+        "tags": [
+          "AI"
+        ],
+        "summary": "探讨前沿AI模型如何以更小体积实现高性能，并分析了技术扩散的速度。"
+      },
+      {
+        "id": 51061881,
+        "title": "Everyone is building something and no one is using anything",
+        "url": "https://news.ycombinator.com/item?id=51061881",
+        "domain": "news.ycombinator.com",
+        "score": 305,
+        "descendants": 226,
+        "by": "thelamer",
+        "tags": [],
+        "summary": "犀利点评当前科技生态中开发过剩而应用匮乏的结构性矛盾。"
+      },
+      {
+        "id": 51062716,
+        "title": "Global Blackboard service outage due to security incident",
+        "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+        "domain": "status.blackboard.com",
+        "score": 27,
+        "descendants": 6,
+        "by": "dwm",
+        "tags": [
+          "Security"
+        ],
+        "summary": "Blackboard服务因安全事件引发全球范围的大规模宕机。"
+      },
+      {
+        "id": 51061402,
+        "title": "We are investigating a security incident affecting the Gem platform",
+        "url": "https://status.gem.com",
+        "domain": "status.gem.com",
+        "score": 56,
+        "descendants": 35,
+        "by": "jequals5",
+        "tags": [
+          "Security"
+        ],
+        "summary": "Gem平台正在调查一起影响其服务的安全入侵事件。"
+      },
+      {
+        "id": 51062162,
+        "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+        "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+        "domain": "reddit.com",
+        "score": 168,
+        "descendants": 51,
+        "by": "Betelbuddy",
+        "tags": [],
+        "summary": "展示如何利用ESPHome和LVGL为Home Assistant实现触摸屏控制功能。"
+      },
+      {
+        "id": 51060641,
+        "title": "Simpler, Faster, Alternative to Nix",
+        "url": "https://namios.dev/#",
+        "domain": "namios.dev",
+        "score": 195,
+        "descendants": 102,
+        "by": "kunnbb",
+        "tags": [],
+        "summary": "介绍一种声称比Nix更简单、更快速的包管理替代方案。"
+      },
+      {
+        "id": 51059526,
+        "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+        "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+        "domain": "github.com",
+        "score": 175,
+        "descendants": 50,
+        "by": "tuct",
+        "tags": [
+          "Show HN"
+        ]
+      },
+      {
+        "id": 51052051,
+        "title": "Freenet 1.0",
+        "url": "https://freenet.org/about/news/freenet-1-0/",
+        "domain": "freenet.org",
+        "score": 1322,
+        "descendants": 481,
+        "by": "theanonymousone",
+        "tags": [],
+        "summary": "标志性匿名网络项目Freenet正式发布1.0版本。"
+      },
+      {
+        "id": 51061126,
+        "title": "Ask HN: Why are phone networks not compromised yet?",
+        "url": "https://news.ycombinator.com/item?id=51061126",
+        "domain": "news.ycombinator.com",
+        "score": 78,
+        "descendants": 79,
+        "by": "ilumanty",
+        "tags": [
+          "Ask HN"
+        ],
+        "summary": "探讨现代移动通信网络的安全性，分析为何核心基础设施尚未被大规模攻破。"
+      },
+      {
+        "id": 51062125,
+        "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "url": "https://github.com/CyberTofue/Superintelligence-1",
+        "domain": "github.com",
+        "score": 115,
+        "descendants": 82,
+        "by": "Bluestein",
+        "tags": [
+          "AI",
+          "Hardware"
+        ],
+        "summary": "介绍拥有7290万参数的前沿推理语言模型Superintelligence 1。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 2
+        },
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "epoch.ai",
+          "count": 1
+        }
+      ],
+      "avg_score": 256,
+      "max_score": {
+        "title": "Freenet 1.0",
+        "score": 1322
+      },
+      "most_discussed": {
+        "title": "Freenet 1.0",
+        "comments": 481
+      },
+      "hot_tags": [
+        "AI",
+        "Security",
+        "Show HN",
+        "Ask HN",
+        "Hardware"
+      ]
+    },
+    "summary": "今日Hacker News焦点聚焦于AI模型能力的快速迭代与普及，同时也展现了开发者对当前技术过度饱和与软件工程安全性的深切忧虑。多起安全事件的爆发引发了社区对基础设施防御能力的广泛讨论，技术实用主义与防御心态成为当前讨论的主流趋势。"
+  }
+}
