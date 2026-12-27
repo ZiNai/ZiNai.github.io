@@ -158,5 +158,149 @@
       ]
     },
     "summary": "今日Hacker News焦点聚焦于AI模型能力的快速迭代与普及，同时也展现了开发者对当前技术过度饱和与软件工程安全性的深切忧虑。多起安全事件的爆发引发了社区对基础设施防御能力的广泛讨论，技术实用主义与防御心态成为当前讨论的主流趋势。"
+  },
+  "noon": {
+    "time": "2026-12-27 11:10",
+    "stories": [
+      {
+        "id": 51062875,
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "domain": "epoch.ai",
+        "score": 822,
+        "descendants": 348,
+        "by": "ksec",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 51066798,
+        "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+        "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+        "domain": "lesswrong.com",
+        "score": 129,
+        "descendants": 28,
+        "by": "dguard",
+        "tags": []
+      },
+      {
+        "id": 51066416,
+        "title": "UK Pirate Radio – Archive of British pirate radio stations",
+        "url": "https://ukpirateradio.co.uk/",
+        "domain": "ukpirateradio.co.uk",
+        "score": 137,
+        "descendants": 41,
+        "by": "rdmuser",
+        "tags": []
+      },
+      {
+        "id": 51061881,
+        "title": "Tell HN: Everyone is building something and no one is using anything",
+        "url": "https://news.ycombinator.com/item?id=51061881",
+        "domain": "news.ycombinator.com",
+        "score": 1387,
+        "descendants": 1003,
+        "by": "thelamer",
+        "tags": []
+      },
+      {
+        "id": 51055663,
+        "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+        "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+        "domain": "michiganmedicine.org",
+        "score": 269,
+        "descendants": 63,
+        "by": "geox",
+        "tags": []
+      },
+      {
+        "id": 51068052,
+        "title": "The Art of the Holzhausen",
+        "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+        "domain": "slate.com",
+        "score": 37,
+        "descendants": 7,
+        "by": "flannery",
+        "tags": []
+      },
+      {
+        "id": 51047491,
+        "title": "Rethinking the Linux desktop as a terminal multiplexer",
+        "url": "https://ratspace.io/",
+        "domain": "ratspace.io",
+        "score": 35,
+        "descendants": 12,
+        "by": "orhunp",
+        "tags": [
+          "Systems"
+        ]
+      },
+      {
+        "id": 51062572,
+        "title": "How BART Works",
+        "url": "https://gaissmai.github.io/bart/",
+        "domain": "gaissmai.github.io",
+        "score": 14,
+        "descendants": 7,
+        "by": "todsacerdoti",
+        "tags": []
+      },
+      {
+        "id": 51061657,
+        "title": "The bitter lesson of biology: Compute doesn’t always win",
+        "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+        "domain": "aaronfeller.substack.com",
+        "score": 300,
+        "descendants": 335,
+        "by": "JohnHammersley",
+        "tags": [
+          "Science"
+        ]
+      },
+      {
+        "id": 51057952,
+        "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+        "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+        "domain": "archaeologymag.com",
+        "score": 185,
+        "descendants": 47,
+        "by": "geox",
+        "tags": [
+          "AI"
+        ]
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "epoch.ai",
+          "count": 1
+        },
+        {
+          "domain": "lesswrong.com",
+          "count": 1
+        },
+        {
+          "domain": "ukpirateradio.co.uk",
+          "count": 1
+        }
+      ],
+      "avg_score": 332,
+      "max_score": {
+        "title": "Tell HN: Everyone is building something and no one is using anything",
+        "score": 1387
+      },
+      "most_discussed": {
+        "title": "Tell HN: Everyone is building something and no one is using anything",
+        "comments": 1003
+      },
+      "hot_tags": [
+        "AI",
+        "Systems",
+        "Science"
+      ]
+    },
+    "summary": ""
   }
 }
