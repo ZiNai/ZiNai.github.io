@@ -302,5 +302,161 @@
       ]
     },
     "summary": ""
+  },
+  "evening": {
+    "time": "2026-12-27 18:47",
+    "stories": [
+      {
+        "id": 51071146,
+        "title": "Dav1d 1.6.0 Concorde",
+        "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+        "domain": "jbkempf.com",
+        "score": 130,
+        "descendants": 21,
+        "by": "ksec",
+        "tags": [],
+        "summary": "AV1 视频解码器 Dav1d 发布 1.6.0 版本，进一步提升性能与兼容性。"
+      },
+      {
+        "id": 51062875,
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "domain": "epoch.ai",
+        "score": 1049,
+        "descendants": 405,
+        "by": "ksec",
+        "tags": [
+          "AI"
+        ],
+        "summary": "报告分析了前沿 AI 模型在便携化趋势下的快速演进过程。"
+      },
+      {
+        "id": 51065904,
+        "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+        "domain": "media.mit.edu",
+        "score": 333,
+        "descendants": 24,
+        "by": "ndr",
+        "tags": [],
+        "summary": "探讨如何利用算法自动填充任意形状并生成非重叠的花卉纹样。"
+      },
+      {
+        "id": 51072023,
+        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "url": "https://www.nippon.com/en/articles/-/58275",
+        "domain": "nippon.com",
+        "score": 75,
+        "descendants": 29,
+        "by": "DeepLogin",
+        "tags": [
+          "AI"
+        ],
+        "summary": "日本将“因 AI 失业”选为年度词汇，反映社会对人工智能冲击就业的深层忧虑。"
+      },
+      {
+        "id": 51070087,
+        "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+        "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+        "domain": "bsos.umd.edu",
+        "score": 103,
+        "descendants": 124,
+        "by": "gmays",
+        "tags": [],
+        "summary": "一项元分析研究评估了各类预防犯罪与暴力措施的实际有效性。"
+      },
+      {
+        "id": 51072218,
+        "title": "Show HN: OpenSurgery – practice surgery in your browser",
+        "url": "https://www.opensurgery.com",
+        "domain": "opensurgery.com",
+        "score": 9,
+        "descendants": 1,
+        "by": "samaralihussain",
+        "tags": [
+          "Web",
+          "Show HN"
+        ],
+        "summary": "一个可以在浏览器中直接体验外科手术练习的趣味工具。"
+      },
+      {
+        "id": 51071138,
+        "title": "Stryker – What is mutation testing?",
+        "url": "https://stryker-mutator.io/docs/",
+        "domain": "stryker-mutator.io",
+        "score": 50,
+        "descendants": 24,
+        "by": "doodlesdev",
+        "tags": [],
+        "summary": "深入浅出地介绍了突变测试的核心概念及其在软件质量保障中的作用。"
+      },
+      {
+        "id": 51035138,
+        "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+        "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+        "domain": "saasmag.com",
+        "score": 63,
+        "descendants": 20,
+        "by": "luu",
+        "tags": [],
+        "summary": "Colin Percival 在采访中探讨了在复杂组织中推动问题修复的局限性与挑战。"
+      },
+      {
+        "id": 51070142,
+        "title": "Dither is a programming language for creative coding",
+        "url": "https://dither-lang.netlify.app/",
+        "domain": "dither-lang.netlify.app",
+        "score": 98,
+        "descendants": 18,
+        "by": "droidjj",
+        "tags": [],
+        "summary": "介绍一款专为创意编程设计的编程语言 Dither。"
+      },
+      {
+        "id": 51070392,
+        "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+        "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+        "domain": "tianxingwu.github.io",
+        "score": 75,
+        "descendants": 6,
+        "by": "JDDunn9",
+        "tags": [
+          "Science"
+        ],
+        "summary": "提出了一种在表征空间中进行大规模文本转视频生成的新框架 WorldFlow。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "jbkempf.com",
+          "count": 1
+        },
+        {
+          "domain": "epoch.ai",
+          "count": 1
+        },
+        {
+          "domain": "media.mit.edu",
+          "count": 1
+        }
+      ],
+      "avg_score": 198,
+      "max_score": {
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "score": 1049
+      },
+      "most_discussed": {
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "comments": 405
+      },
+      "hot_tags": [
+        "AI",
+        "Web",
+        "Show HN",
+        "Science"
+      ]
+    },
+    "summary": "本期 Hacker News 焦点集中在 AI 技术及其广泛的社会影响，从前沿模型进展到 AI 取代就业的社会舆论。同时，技术社区对创意编码语言、医学模拟工具及程序生成算法表现出浓厚兴趣，反映了开发者对跨领域创新应用的持续关注。"
   }
 }
