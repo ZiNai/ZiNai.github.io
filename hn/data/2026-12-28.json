@@ -1,0 +1,165 @@
+{
+  "morning": {
+    "time": "2026-12-28 01:43",
+    "stories": [
+      {
+        "id": 51073598,
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "domain": "epoch.ai",
+        "score": 169,
+        "descendants": 94,
+        "by": "acossta",
+        "tags": [
+          "AI",
+          "Hardware"
+        ],
+        "summary": "Nvidia对EUV光刻机产能的消耗从1%激增至9%，反映出AI芯片市场极端的算力扩张速度。"
+      },
+      {
+        "id": 51072633,
+        "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+        "url": "https://eprint.iacr.org/2026/3595",
+        "domain": "eprint.iacr.org",
+        "score": 378,
+        "descendants": 123,
+        "by": "quantumauditlab",
+        "tags": [],
+        "summary": "研究人员在SHA-512哈希算法中发现了新的实用性碰撞攻击路径，展示了加密算法面临的持续威胁。"
+      },
+      {
+        "id": 51073734,
+        "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+        "url": "https://tinyapps.org/",
+        "domain": "tinyapps.org",
+        "score": 151,
+        "descendants": 20,
+        "by": "_mpn_",
+        "tags": [],
+        "summary": "一个汇集了体积小于1.44MB的Windows与Mac软件的精选目录，重温轻量化软件时代的简洁之美。"
+      },
+      {
+        "id": 51074546,
+        "title": "Pulling Up the Ladder, Locking Down the Future",
+        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "domain": "joshstrange.com",
+        "score": 72,
+        "descendants": 29,
+        "by": "joshstrange",
+        "tags": [],
+        "summary": "探讨社会阶层流动性与未来机会封锁的深度思考文章。"
+      },
+      {
+        "id": 51074580,
+        "title": "Model_Citizens: 40th Chaos Communication Congress",
+        "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+        "domain": "events.ccc.de",
+        "score": 74,
+        "descendants": 21,
+        "by": "sebastian_z",
+        "tags": [
+          "AI",
+          "Systems"
+        ],
+        "summary": "第40届混沌通信大会（37C3）回顾，汇集了前沿黑客文化与技术议题。"
+      },
+      {
+        "id": 51072336,
+        "title": "Asahi Linux Progress Linux 7.4",
+        "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+        "domain": "asahilinux.org",
+        "score": 306,
+        "descendants": 130,
+        "by": "hjun1052",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "Asahi Linux在Apple Silicon设备上的最新进展，详细介绍了对Linux 7.4内核及硬件驱动的支持更新。"
+      },
+      {
+        "id": 51075712,
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "url": "http://chunkofcoal.com/posts/gpu-json/",
+        "domain": "chunkofcoal.com",
+        "score": 19,
+        "descendants": 5,
+        "by": "matthewmatthew",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "介绍一种利用GPU并行计算能力实现高效JSON解析的新算法。"
+      },
+      {
+        "id": 51035710,
+        "title": "I spent 4 days trying to fake a human mouse",
+        "url": "https://sylvestre.dev/blog/human-mouse-movement",
+        "domain": "sylvestre.dev",
+        "score": 219,
+        "descendants": 65,
+        "by": "kugurerdem",
+        "tags": [],
+        "summary": "开发者分享其模拟人类鼠标移动轨迹以规避自动化检测的四天心路历程。"
+      },
+      {
+        "id": 51036693,
+        "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+        "url": "https://github.com/LewisOrton/tailremote",
+        "domain": "github.com",
+        "score": 58,
+        "descendants": 17,
+        "by": "gigatexal",
+        "tags": [
+          "AI",
+          "Web"
+        ],
+        "summary": "基于WebRTC的远程桌面串流方案，体积小到可以存入一张软盘中。"
+      },
+      {
+        "id": 51073273,
+        "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+        "url": "https://news.ycombinator.com/item?id=51073273",
+        "domain": "news.ycombinator.com",
+        "score": 180,
+        "descendants": 203,
+        "by": "joddystreet",
+        "tags": [
+          "Ask HN"
+        ],
+        "summary": "Hacker News社区互动讨论：邀请用户分享那些让你豁然开朗的深刻且优雅的技术解释。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "epoch.ai",
+          "count": 1
+        },
+        {
+          "domain": "eprint.iacr.org",
+          "count": 1
+        },
+        {
+          "domain": "tinyapps.org",
+          "count": 1
+        }
+      ],
+      "avg_score": 163,
+      "max_score": {
+        "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+        "score": 378
+      },
+      "most_discussed": {
+        "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+        "comments": 203
+      },
+      "hot_tags": [
+        "AI",
+        "Hardware",
+        "Systems",
+        "Web",
+        "Ask HN"
+      ]
+    },
+    "summary": "今日热门话题集中在硬件基础设施、底层安全与性能优化领域。从Nvidia芯片对半导体产能的高需求，到SHA-512哈希算法的安全性突破，以及Linux与GPU计算的性能探索，反映了极客群体对硬核技术趋势和效率工具的持续关注。"
+  }
+}
