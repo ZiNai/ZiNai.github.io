@@ -319,5 +319,159 @@
       ]
     },
     "summary": "本期 Hacker News 焦点集中在高性能计算与安全领域，涵盖了 M4 芯片在 Linux 上的能效表现、SHA-512 的新型攻击研究及 AI 应用的安全性担忧。同时，开发者社区对基础设施故障（Ansible）和前沿算法（GPU 解析 JSON）表现出高度关注，显示出技术界在硬件优化与深度底层协议研究上的持续投入。"
+  },
+  "evening": {
+    "time": "2026-12-28 20:38",
+    "stories": [
+      {
+        "id": 51083345,
+        "title": "I'm Exhausted",
+        "url": "https://news.ycombinator.com/item?id=51083345",
+        "domain": "news.ycombinator.com",
+        "score": 929,
+        "descendants": 373,
+        "by": "eayurt",
+        "tags": [],
+        "summary": "作者分享了在科技行业长期高压环境下的职业倦怠与身心疲惫感。"
+      },
+      {
+        "id": 51081074,
+        "title": "Writing Leads to Thinking",
+        "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+        "domain": "historians.org",
+        "score": 503,
+        "descendants": 116,
+        "by": "pavel_lishin",
+        "tags": [],
+        "summary": "探讨写作作为一种思维工具，如何帮助人们更深入地分析和整理复杂想法。"
+      },
+      {
+        "id": 51085372,
+        "title": "I Give Up on Games",
+        "url": "https://ivysly.com/blog/i-give-up-on-games",
+        "domain": "ivysly.com",
+        "score": 168,
+        "descendants": 140,
+        "by": "Fraterkes",
+        "tags": [],
+        "summary": "作者剖析了为何决定放弃参与游戏开发及游玩，反思了该行业的现状。"
+      },
+      {
+        "id": 51080048,
+        "title": "M4 Max on Linux: up to 2.8× the battery life",
+        "url": "https://axxzywastaken.github.io/aurora-feed/",
+        "domain": "axxzywastaken.github.io",
+        "score": 575,
+        "descendants": 295,
+        "by": "cwaffles",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "测试显示M4 Max芯片在Linux环境下实现了极高的续航提升。"
+      },
+      {
+        "id": 51084032,
+        "title": "Joining Thinking Machines",
+        "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+        "domain": "andyrdt.com",
+        "score": 76,
+        "descendants": 20,
+        "by": "gwgundersen",
+        "tags": [],
+        "summary": "分享加入Thinking Machines公司的职场经历与个人感触。"
+      },
+      {
+        "id": 51084462,
+        "title": "NetHack 5.0.1",
+        "url": "https://www.nethack.org/common/index.html",
+        "domain": "nethack.org",
+        "score": 48,
+        "descendants": 4,
+        "by": "paraiuspau",
+        "tags": [
+          "Security"
+        ],
+        "summary": "经典开源游戏NetHack发布5.0.1版本更新。"
+      },
+      {
+        "id": 51081476,
+        "title": "University of Arizona Systems Down After Cybersecurity Incident",
+        "url": "https://it.arizona.edu/incident",
+        "domain": "it.arizona.edu",
+        "score": 124,
+        "descendants": 10,
+        "by": "ircompute",
+        "tags": [
+          "Security"
+        ],
+        "summary": "亚利桑那大学因遭遇网络安全事件导致系统全面瘫痪。"
+      },
+      {
+        "id": 51080837,
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "domain": "twitter.com",
+        "score": 1714,
+        "descendants": 480,
+        "by": "stefan_",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Anthropic工程师针对Claude桌面端被植入后门的争议做出说明。"
+      },
+      {
+        "id": 51085553,
+        "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+        "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+        "domain": "blog.hboeck.de",
+        "score": 37,
+        "descendants": 1,
+        "by": "hannob",
+        "tags": [],
+        "summary": "研究指出中国护照签发证书中存在不安全的RSA密钥漏洞。"
+      },
+      {
+        "id": 51084326,
+        "title": "U.S. Has Launched Military Strike on Cuba",
+        "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+        "domain": "nytimes.com",
+        "score": 433,
+        "descendants": 368,
+        "by": "illidan1000",
+        "tags": [],
+        "summary": "报道称美国已对古巴发动军事打击，引发了关于地缘政治的关注。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 1
+        },
+        {
+          "domain": "historians.org",
+          "count": 1
+        },
+        {
+          "domain": "ivysly.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 461,
+      "max_score": {
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "score": 1714
+      },
+      "most_discussed": {
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "comments": 480
+      },
+      "hot_tags": [
+        "Security",
+        "Systems",
+        "AI"
+      ]
+    },
+    "summary": "本期Hacker News热门话题涵盖了深度科技探讨与严肃社会事件，包括对软硬件性能的极致分析及Claude桌面端的安全争议。同时，用户对职业倦怠和游戏创作的感悟引发了关于科技行业心态的广泛讨论。"
   }
 }
