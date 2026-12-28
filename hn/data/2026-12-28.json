@@ -161,5 +161,163 @@
       ]
     },
     "summary": "今日热门话题集中在硬件基础设施、底层安全与性能优化领域。从Nvidia芯片对半导体产能的高需求，到SHA-512哈希算法的安全性突破，以及Linux与GPU计算的性能探索，反映了极客群体对硬核技术趋势和效率工具的持续关注。"
+  },
+  "noon": {
+    "time": "2026-12-28 11:43",
+    "stories": [
+      {
+        "id": 51080048,
+        "title": "M4 Max on Linux: up to 2.8× the battery life",
+        "url": "https://axxzywastaken.github.io/aurora-feed/",
+        "domain": "axxzywastaken.github.io",
+        "score": 210,
+        "descendants": 89,
+        "by": "cwaffles",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "实测显示 M4 Max 芯片在 Linux 环境下可获得高达 2.8 倍的续航提升。"
+      },
+      {
+        "id": 51074546,
+        "title": "Pulling up the ladder, locking down the future",
+        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "domain": "joshstrange.com",
+        "score": 1165,
+        "descendants": 533,
+        "by": "joshstrange",
+        "tags": [],
+        "summary": "深度探讨当前社会中特权阶层如何通过政策与机制阻碍后进者的上升通道。"
+      },
+      {
+        "id": 51079983,
+        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+        "url": "https://status.ansible.community",
+        "domain": "status.ansible.community",
+        "score": 81,
+        "descendants": 21,
+        "by": "geerlingguy",
+        "tags": [],
+        "summary": "Ansible Galaxy 服务中断超过 24 小时，目前仍无明确的恢复时间表。"
+      },
+      {
+        "id": 51075712,
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "url": "http://chunkofcoal.com/posts/gpu-json/",
+        "domain": "chunkofcoal.com",
+        "score": 494,
+        "descendants": 92,
+        "by": "matthewmatthew",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "介绍一种利用 GPU 并行处理能力高效解析 JSON 数据的新型算法。"
+      },
+      {
+        "id": 51079804,
+        "title": "AI in 2050: Three obsessions and a utopia",
+        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+        "domain": "royalsociety.org",
+        "score": 48,
+        "descendants": 17,
+        "by": "andsoitis",
+        "tags": [
+          "AI"
+        ],
+        "summary": "对 2050 年人工智能发展路径的展望，探讨了三大核心趋势与理想化的乌托邦愿景。"
+      },
+      {
+        "id": 51079811,
+        "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+        "url": "https://echo.ls/smb1-ace/",
+        "domain": "echo.ls",
+        "score": 38,
+        "descendants": 13,
+        "by": "maplet",
+        "tags": [
+          "AI"
+        ],
+        "summary": "展示如何通过任意代码执行技术，在超级马里奥兄弟游戏中运行神经网络。"
+      },
+      {
+        "id": 51072633,
+        "title": "New Collision Attacks on SHA-512",
+        "url": "https://eprint.iacr.org/2026/3595",
+        "domain": "eprint.iacr.org",
+        "score": 565,
+        "descendants": 175,
+        "by": "quantumauditlab",
+        "tags": [],
+        "summary": "学术界披露了针对 SHA-512 哈希算法的最新碰撞攻击研究成果。"
+      },
+      {
+        "id": 51080837,
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "domain": "twitter.com",
+        "score": 190,
+        "descendants": 61,
+        "by": "stefan_",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Anthropic 工程师确认 Claude Desktop 桌面端中存在包含后门功能的代码。"
+      },
+      {
+        "id": 51045308,
+        "title": "Everything I know about arithmetic tensor geometry",
+        "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+        "domain": "blog.sigfpe.com",
+        "score": 140,
+        "descendants": 38,
+        "by": "u1hcw9nx",
+        "tags": [],
+        "summary": "深入解析算术张量几何领域的知识体系与数学逻辑。"
+      },
+      {
+        "id": 51061178,
+        "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+        "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+        "domain": "spectrum.ieee.org",
+        "score": 11,
+        "descendants": 0,
+        "by": "yubblegum",
+        "tags": [
+          "AI"
+        ],
+        "summary": "探讨如何利用无线电波干扰特性实现“空中计算”，从而在传输过程中直接完成数据处理。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "axxzywastaken.github.io",
+          "count": 1
+        },
+        {
+          "domain": "joshstrange.com",
+          "count": 1
+        },
+        {
+          "domain": "status.ansible.community",
+          "count": 1
+        }
+      ],
+      "avg_score": 294,
+      "max_score": {
+        "title": "Pulling up the ladder, locking down the future",
+        "score": 1165
+      },
+      "most_discussed": {
+        "title": "Pulling up the ladder, locking down the future",
+        "comments": 533
+      },
+      "hot_tags": [
+        "AI",
+        "Systems",
+        "Hardware"
+      ]
+    },
+    "summary": "本期 Hacker News 焦点集中在高性能计算与安全领域，涵盖了 M4 芯片在 Linux 上的能效表现、SHA-512 的新型攻击研究及 AI 应用的安全性担忧。同时，开发者社区对基础设施故障（Ansible）和前沿算法（GPU 解析 JSON）表现出高度关注，显示出技术界在硬件优化与深度底层协议研究上的持续投入。"
   }
 }
