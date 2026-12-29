@@ -155,5 +155,155 @@
       ]
     },
     "summary": "本期Hacker News焦点集中于科技圈的安全与治理危机，包括Claude系列插件引发的安全恐慌、Ansible官方注册表的重大漏洞，以及Linux man-pages因资金匮乏停更的行业警示。与此同时，开发者社区仍保持对前沿图形技术、开源软件更新及经典游戏文化的热情探索。"
+  },
+  "noon": {
+    "time": "2026-12-29 13:07",
+    "stories": [
+      {
+        "id": 51098769,
+        "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+        "url": "https://emeraldbook.org/news/dec-2526-2/",
+        "domain": "emeraldbook.org",
+        "score": 26,
+        "descendants": 10,
+        "by": "razorbeamz",
+        "tags": [
+          "AI"
+        ],
+        "summary": "探讨所谓“AI 失控”案例多为提示词引导下的特定行为，质疑 AI 风险论调的客观性。"
+      },
+      {
+        "id": 51097445,
+        "title": "Removing a fraud prevention test from Claude",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "domain": "support.claude.com",
+        "score": 207,
+        "descendants": 158,
+        "by": "matthieu_bl",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Claude 因移除防欺诈测试引发用户讨论，关注 AI 平台在合规与功能易用性间的平衡。"
+      },
+      {
+        "id": 51097400,
+        "title": "Humane",
+        "url": "https://www.yanirnulman.com/humane",
+        "domain": "yanirnulman.com",
+        "score": 116,
+        "descendants": 41,
+        "by": "jxmorris12",
+        "tags": [],
+        "summary": "对 Humane 公司发展现状的深度剖析，审视其产品理念与商业模式的落地挑战。"
+      },
+      {
+        "id": 51098444,
+        "title": "A rare look inside the shuttered San Francisco Centre mall",
+        "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+        "domain": "mrericsir.com",
+        "score": 39,
+        "descendants": 34,
+        "by": "MrEricSir",
+        "tags": [],
+        "summary": "实地探访旧金山关闭后的购物中心，展现城市商业景观变迁背后的零售业危机。"
+      },
+      {
+        "id": 51090336,
+        "title": "Claymation with Three.js",
+        "url": "https://github.com/fournarin/claymation",
+        "domain": "github.com",
+        "score": 730,
+        "descendants": 126,
+        "by": "_doctor_love",
+        "tags": [],
+        "summary": "分享如何利用 Three.js 技术在网页中实现精美的定格动画效果。"
+      },
+      {
+        "id": 51092981,
+        "title": "What will enter the public domain in 2027?",
+        "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+        "domain": "publicdomainreview.org",
+        "score": 374,
+        "descendants": 116,
+        "by": "ChrisArchitect",
+        "tags": [
+          "AI"
+        ],
+        "summary": "盘点即将在 2027 年进入公共版权领域的文化作品，引发关于版权期限与文化遗产的讨论。"
+      },
+      {
+        "id": 51093131,
+        "title": "The Mind of a DeepSeek Engineer",
+        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+        "domain": "fredgao.com",
+        "score": 403,
+        "descendants": 213,
+        "by": "airhangerf15",
+        "tags": [],
+        "summary": "通过深度调研分析 DeepSeek 工程师的工作方式，解读这家 AI 公司的技术文化与效率基因。"
+      },
+      {
+        "id": 51090466,
+        "title": "Major breach of Ansible's official registry",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise",
+        "domain": "lava.security",
+        "score": 505,
+        "descendants": 131,
+        "by": "geerlingguy",
+        "tags": [],
+        "summary": "Ansible 官方仓库遭遇重大安全漏洞，引发对开源供应链安全性的担忧。"
+      },
+      {
+        "id": 51095312,
+        "title": "The recovery of the Morris Worm's original source code, after 38 years",
+        "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+        "domain": "stratosphereips.org",
+        "score": 163,
+        "descendants": 28,
+        "by": "WaluigiBSOD",
+        "tags": [],
+        "summary": "记录 38 年后成功恢复莫里斯蠕虫原始代码的过程，重现这一互联网早期安全里程碑的细节。"
+      },
+      {
+        "id": 51071582,
+        "title": "NetBSD: The operating system that refuses to retire",
+        "url": "https://yespress.io/netbsd",
+        "domain": "yespress.io",
+        "score": 14,
+        "descendants": 0,
+        "by": "jaypatelani",
+        "tags": [],
+        "summary": "探讨 NetBSD 操作系统如何凭借其稳健的架构与设计哲学，在现代计算生态中保持长久生命力。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "emeraldbook.org",
+          "count": 1
+        },
+        {
+          "domain": "support.claude.com",
+          "count": 1
+        },
+        {
+          "domain": "yanirnulman.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 258,
+      "max_score": {
+        "title": "Claymation with Three.js",
+        "score": 730
+      },
+      "most_discussed": {
+        "title": "The Mind of a DeepSeek Engineer",
+        "comments": 213
+      },
+      "hot_tags": [
+        "AI"
+      ]
+    },
+    "summary": "本期 Hacker News 重点聚焦 AI 技术挑战与行业风向，涉及 DeepSeek 工程实践及 Claude 的安全机制调整，引发了对 AI 鲁棒性与伪需求的深度探讨。此外，网络安全事件（Ansible 漏洞）与计算机科学历史的回溯（莫里斯蠕虫源码恢复）也吸引了广泛关注。"
   }
 }
