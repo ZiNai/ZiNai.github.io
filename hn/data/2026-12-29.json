@@ -305,5 +305,159 @@
       ]
     },
     "summary": "本期 Hacker News 重点聚焦 AI 技术挑战与行业风向，涉及 DeepSeek 工程实践及 Claude 的安全机制调整，引发了对 AI 鲁棒性与伪需求的深度探讨。此外，网络安全事件（Ansible 漏洞）与计算机科学历史的回溯（莫里斯蠕虫源码恢复）也吸引了广泛关注。"
+  },
+  "evening": {
+    "time": "2026-12-29 19:48",
+    "stories": [
+      {
+        "id": 51101836,
+        "title": "Those times the US military tried to shoot down the planet Venus",
+        "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+        "domain": "news.txst.edu",
+        "score": 23,
+        "descendants": 1,
+        "by": "vincengomes",
+        "tags": [],
+        "summary": "回顾美国军方曾误将金星当作苏联侦察机而试图将其击落的冷战轶事。"
+      },
+      {
+        "id": 51097445,
+        "title": "Removing a fraud prevention test from Claude",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "domain": "support.claude.com",
+        "score": 757,
+        "descendants": 552,
+        "by": "matthieu_bl",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Claude移除反欺诈测试引发用户对模型安全机制透明度与决策逻辑的质疑。"
+      },
+      {
+        "id": 51097527,
+        "title": "OpenRouter for Uncensored Models",
+        "url": "https://openuncensored.com",
+        "domain": "openuncensored.com",
+        "score": 396,
+        "descendants": 139,
+        "by": "mmh0000",
+        "tags": [
+          "AI"
+        ],
+        "summary": "探讨OpenRouter平台上提供无审查人工智能模型的现状及其应用价值。"
+      },
+      {
+        "id": 51102198,
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "domain": "notebookcheck.net",
+        "score": 7,
+        "descendants": 0,
+        "by": "g0xA52A2A",
+        "tags": [
+          "AI",
+          "Security"
+        ],
+        "summary": "索尼更新PlayStation隐私条款，强制用户接受无法退出的AI相关数据处理规则。"
+      },
+      {
+        "id": 51093131,
+        "title": "The Mind of a DeepSeek Engineer",
+        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+        "domain": "fredgao.com",
+        "score": 679,
+        "descendants": 312,
+        "by": "airhangerf15",
+        "tags": [],
+        "summary": "深度剖析DeepSeek工程师的工作心态与技术挑战背后的思维方式。"
+      },
+      {
+        "id": 51090336,
+        "title": "Claymation with Three.js",
+        "url": "https://github.com/fournarin/claymation",
+        "domain": "github.com",
+        "score": 870,
+        "descendants": 148,
+        "by": "_doctor_love",
+        "tags": [],
+        "summary": "展示如何利用Three.js技术在网页端实现独特的定格动画视觉效果。"
+      },
+      {
+        "id": 51092981,
+        "title": "What will enter the public domain in 2027?",
+        "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+        "domain": "publicdomainreview.org",
+        "score": 489,
+        "descendants": 162,
+        "by": "ChrisArchitect",
+        "tags": [
+          "AI"
+        ],
+        "summary": "前瞻2027年进入公共领域的著作及艺术作品，盘点版权过期的经典资源。"
+      },
+      {
+        "id": 51085018,
+        "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+        "url": "https://iamtechartist.com/medical-imaging/",
+        "domain": "iamtechartist.com",
+        "score": 41,
+        "descendants": 8,
+        "by": "Diraan",
+        "tags": [],
+        "summary": "通俗解释X光、CT、超声、PET及MRI等医学影像技术的底层物理原理。"
+      },
+      {
+        "id": 51097400,
+        "title": "Humane",
+        "url": "https://www.yanirnulman.com/humane",
+        "domain": "yanirnulman.com",
+        "score": 249,
+        "descendants": 92,
+        "by": "jxmorris12",
+        "tags": [],
+        "summary": "对Humane AI Pin产品及其市场表现的深度复盘与分析。"
+      },
+      {
+        "id": 51090466,
+        "title": "Major breach of Ansible's official registry",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise",
+        "domain": "lava.security",
+        "score": 588,
+        "descendants": 162,
+        "by": "geerlingguy",
+        "tags": [],
+        "summary": "Ansible官方注册表遭遇重大安全漏洞，引发社区对自动化基础设施供应链安全的担忧。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.txst.edu",
+          "count": 1
+        },
+        {
+          "domain": "support.claude.com",
+          "count": 1
+        },
+        {
+          "domain": "openuncensored.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 410,
+      "max_score": {
+        "title": "Claymation with Three.js",
+        "score": 870
+      },
+      "most_discussed": {
+        "title": "Removing a fraud prevention test from Claude",
+        "comments": 552
+      },
+      "hot_tags": [
+        "AI",
+        "Security"
+      ]
+    },
+    "summary": "本期Hacker News焦点聚焦于AI领域的动态，包括Claude的安全测试争议、DeepSeek的工程实践以及非审查模型的发展。此外，技术安全事件（如Ansible注册表漏洞）与Web开发创意应用也引起了社区的高度关注。"
   }
 }
