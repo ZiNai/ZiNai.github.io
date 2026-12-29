@@ -1,0 +1,166 @@
+{
+  "morning": {
+    "time": "2026-12-30 03:32",
+    "stories": [
+      {
+        "id": 51104011,
+        "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "domain": "blog.google",
+        "score": 1120,
+        "descendants": 591,
+        "by": "acossta",
+        "tags": [
+          "AI"
+        ],
+        "summary": "谷歌披露Gemini模型代码遭到黑客窃取的安全事件详情。"
+      },
+      {
+        "id": 51106419,
+        "title": "Europe's Electricity, Live",
+        "url": "https://380kv.eu/",
+        "domain": "380kv.eu",
+        "score": 266,
+        "descendants": 77,
+        "by": "plurby",
+        "tags": [],
+        "summary": "一个实时展示欧洲各国电力结构与消耗情况的交互式地图工具。"
+      },
+      {
+        "id": 51105330,
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "url": "https://github.com/simeronAI/marlin",
+        "domain": "github.com",
+        "score": 285,
+        "descendants": 72,
+        "by": "CostasSarantino",
+        "tags": [
+          "AI"
+        ],
+        "summary": "Marlin-4B模型展示了极高的推理性能，在小体积下超越了多个主流大参数模型。"
+      },
+      {
+        "id": 51102198,
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "domain": "notebookcheck.net",
+        "score": 597,
+        "descendants": 341,
+        "by": "g0xA52A2A",
+        "tags": [
+          "AI",
+          "Security"
+        ],
+        "summary": "索尼更新PlayStation隐私政策，加入用户无法拒绝的AI数据处理条款引发广泛争议。"
+      },
+      {
+        "id": 51108402,
+        "title": "SBCL 2.7.0 Released",
+        "url": "https://sbcl.org/news.html#2.7.0",
+        "domain": "sbcl.org",
+        "score": 15,
+        "descendants": 1,
+        "by": "slyrus",
+        "tags": [],
+        "summary": "高性能Common Lisp编译器SBCL发布2.7.0版本更新。"
+      },
+      {
+        "id": 51106023,
+        "title": "Building language models from scratch [video]",
+        "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+        "domain": "media.ccc.de",
+        "score": 136,
+        "descendants": 13,
+        "by": "freelaptops",
+        "tags": [
+          "AI"
+        ],
+        "summary": "探讨从零开始构建语言模型的视频教程，深入解析模型训练基础。"
+      },
+      {
+        "id": 51107070,
+        "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+        "url": "https://github.com/kpdyer/dualcoll",
+        "domain": "github.com",
+        "score": 56,
+        "descendants": 9,
+        "by": "kpdyer",
+        "tags": [],
+        "summary": "研究者公布了针对MD5、SHA-1及SHA-0哈希算法的最新碰撞漏洞分析。"
+      },
+      {
+        "id": 51107845,
+        "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+        "url": "https://osano.ai/words/anthropic-is-evil",
+        "domain": "osano.ai",
+        "score": 129,
+        "descendants": 53,
+        "by": "arlogilbert",
+        "tags": [
+          "AI"
+        ],
+        "summary": "一篇针对Anthropic公司商业决策与企业文化的批评性深度观察文章。"
+      },
+      {
+        "id": 51104266,
+        "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+        "url": "https://kantiai.com/",
+        "domain": "kantiai.com",
+        "score": 170,
+        "descendants": 66,
+        "by": "saretup",
+        "tags": [
+          "AI",
+          "Systems",
+          "Show HN",
+          "Open Source"
+        ],
+        "summary": "一个名为Kanti TTS的超轻量化CPU专用神经网络语音合成模型。"
+      },
+      {
+        "id": 51102377,
+        "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+        "url": "https://github.com/constantterm/gln",
+        "domain": "github.com",
+        "score": 217,
+        "descendants": 151,
+        "by": "eab-",
+        "tags": [],
+        "summary": "关于数域上GL_n朗兰兹互反律与广义黎曼猜想的学术探讨与数学证明思路。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 3
+        },
+        {
+          "domain": "blog.google",
+          "count": 1
+        },
+        {
+          "domain": "380kv.eu",
+          "count": 1
+        }
+      ],
+      "avg_score": 299,
+      "max_score": {
+        "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+        "score": 1120
+      },
+      "most_discussed": {
+        "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+        "comments": 591
+      },
+      "hot_tags": [
+        "AI",
+        "Security",
+        "Systems",
+        "Show HN",
+        "Open Source"
+      ]
+    },
+    "summary": "本期Hacker News热门榜单聚焦人工智能领域的最新进展，包括安全漏洞披露、轻量化模型突破及大模型相关技术讨论。同时，榜单也涵盖了科技行业隐私政策争议、底层编程语言工具更新以及前沿数学理论探索等多样化议题。"
+  }
+}
