@@ -1,0 +1,164 @@
+{
+  "morning": {
+    "time": "2026-12-31 02:58",
+    "stories": [
+      {
+        "id": 51120999,
+        "title": "Ladybird is now available for Windows",
+        "url": "https://ladybird.org/posts/windows-alpha/",
+        "domain": "ladybird.org",
+        "score": 430,
+        "descendants": 176,
+        "by": "frabjoused",
+        "tags": [
+          "AI"
+        ],
+        "summary": "独立浏览器Ladybird正式推出Windows版本，进一步扩大其跨平台支持。"
+      },
+      {
+        "id": 51121758,
+        "title": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+        "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+        "domain": "lawcommentary.com",
+        "score": 115,
+        "descendants": 35,
+        "by": "duhast",
+        "tags": [],
+        "summary": "IBM决定终止签证资助政策，要求相关员工在年底前搬迁或离职。"
+      },
+      {
+        "id": 51120884,
+        "title": "How LLMs work, an intuitive and visual guide",
+        "url": "https://www.jonathanlhuang.com/llms/",
+        "domain": "jonathanlhuang.com",
+        "score": 261,
+        "descendants": 40,
+        "by": "jonathanhuang",
+        "tags": [
+          "AI"
+        ],
+        "summary": "一篇通过直观视觉设计详细解析大语言模型运作原理的科普指南。"
+      },
+      {
+        "id": 51121362,
+        "title": "Embracing USB-C",
+        "url": "https://chuck.is/usb-c/",
+        "domain": "chuck.is",
+        "score": 116,
+        "descendants": 46,
+        "by": "speckx",
+        "tags": [],
+        "summary": "探讨全面拥抱USB-C接口的必要性及其实际带来的便利与兼容挑战。"
+      },
+      {
+        "id": 51090202,
+        "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+        "url": "https://news.ycombinator.com/item?id=51090202",
+        "domain": "news.ycombinator.com",
+        "score": 936,
+        "descendants": 645,
+        "by": "amarlearning",
+        "tags": [
+          "Ask HN"
+        ],
+        "summary": "针对面试要求获得全盘访问权限（Full Disk Access）的招聘乱象引发社区热议。"
+      },
+      {
+        "id": 51120843,
+        "title": "Shrooms.md – recreational drugs for your agent",
+        "url": "https://github.com/xraymemory/shrooms.md",
+        "domain": "github.com",
+        "score": 104,
+        "descendants": 38,
+        "by": "idempotent_",
+        "tags": [],
+        "summary": "一个名为Shrooms.md的项目，旨在为AI智能体提供“娱乐性药物”配置的功能模块。"
+      },
+      {
+        "id": 51121682,
+        "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+        "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
+        "domain": "money.bearblog.dev",
+        "score": 32,
+        "descendants": 27,
+        "by": "speckx",
+        "tags": [
+          "Security"
+        ],
+        "summary": "作者认为软件行业并未迎来普遍复苏，当前市场的焦点已转向网络安全领域。"
+      },
+      {
+        "id": 51117176,
+        "title": "Show HN: Websites that closed for the holidays for security reasons",
+        "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+        "domain": "adriankrebs.ch",
+        "score": 314,
+        "descendants": 187,
+        "by": "hubraumhugo",
+        "tags": [
+          "Web",
+          "Security",
+          "Show HN"
+        ],
+        "summary": "收集并展示了那些因安全考量而在假期期间主动选择下线的网站清单。"
+      },
+      {
+        "id": 51076195,
+        "title": "ARMing Java: digging into an obscure hardware JVM",
+        "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+        "domain": "fractalfir.github.io",
+        "score": 124,
+        "descendants": 38,
+        "by": "mands",
+        "tags": [
+          "Hardware"
+        ],
+        "summary": "深入研究一种罕见的、基于特定硬件指令集的ARM架构JVM实现。"
+      },
+      {
+        "id": 51118740,
+        "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+        "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+        "domain": "media.ccc.de",
+        "score": 139,
+        "descendants": 38,
+        "by": "ryan-c",
+        "tags": [],
+        "summary": "通过分析终端环境特征，探讨如何根据特定的终端行为模式识别用户的在线习惯。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "ladybird.org",
+          "count": 1
+        },
+        {
+          "domain": "lawcommentary.com",
+          "count": 1
+        },
+        {
+          "domain": "jonathanlhuang.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 257,
+      "max_score": {
+        "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+        "score": 936
+      },
+      "most_discussed": {
+        "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+        "comments": 645
+      },
+      "hot_tags": [
+        "AI",
+        "Security",
+        "Ask HN",
+        "Web",
+        "Show HN"
+      ]
+    },
+    "summary": "今日Hacker News讨论焦点集中在技术基建与安全隐私，包括独立浏览器Ladybird对Windows的支持及企业级软件安全风险的警示。同时，社区关注AI技术的直观解释，以及职场与开发环境安全实践等话题。"
+  }
+}
