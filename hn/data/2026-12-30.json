@@ -313,5 +313,170 @@
       ]
     },
     "summary": "本期Hacker News焦点集中于安全漏洞与行业趋势，重点关注长达26年的glibc严重漏洞及谷歌测试环境的数据泄露事件。此外，社区讨论了技术极简主义、人工智能艺术泡沫的破裂，以及传统技术在现代应用中的创新启发。"
+  },
+  "evening": {
+    "time": "2026-12-30 19:25",
+    "stories": [
+      {
+        "id": 51090202,
+        "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+        "url": "https://news.ycombinator.com/item?id=51090202",
+        "domain": "news.ycombinator.com",
+        "score": 315,
+        "descendants": 227,
+        "by": "amarlearning",
+        "tags": [
+          "Ask HN"
+        ],
+        "summary": "开发者质疑编码测试要求提供全盘访问权限（Full Disk Access）的合理性与隐私风险。"
+      },
+      {
+        "id": 51117176,
+        "title": "Show HN: Websites that closed for the holidays for security reasons",
+        "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+        "domain": "adriankrebs.ch",
+        "score": 26,
+        "descendants": 10,
+        "by": "hubraumhugo",
+        "tags": [
+          "Web",
+          "Security",
+          "Show HN"
+        ],
+        "summary": "盘点并分析那些因安全考量选择在假期关闭对外服务的网站案例。"
+      },
+      {
+        "id": 51109070,
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "domain": "wakefield.co",
+        "score": 1161,
+        "descendants": 497,
+        "by": "MrFinch",
+        "tags": [],
+        "summary": "披露了一个存在长达26年的 glibc 严重漏洞，该漏洞允许攻击者获取 root 权限。"
+      },
+      {
+        "id": 51115843,
+        "title": "A fast, formally verified, and trustworthy Wasm compiler",
+        "url": "https://arxiv.org/abs/2612.42643",
+        "domain": "arxiv.org",
+        "score": 72,
+        "descendants": 22,
+        "by": "matt_d",
+        "tags": [
+          "Rust",
+          "Web",
+          "Systems"
+        ],
+        "summary": "介绍一种具备形式化验证、高性能且更值得信赖的 WebAssembly 编译器实现。"
+      },
+      {
+        "id": 51115249,
+        "title": "Beating Neural Nets with Code",
+        "url": "https://trinkle23897.github.io/beating-neural-nets/",
+        "domain": "trinkle23897.github.io",
+        "score": 133,
+        "descendants": 50,
+        "by": "piyh",
+        "tags": [
+          "AI"
+        ],
+        "summary": "探讨如何通过编写精炼代码而非单纯依赖神经网络来解决特定计算任务。"
+      },
+      {
+        "id": 51109767,
+        "title": "Ask HN: Best short but information dense books?",
+        "url": "https://news.ycombinator.com/item?id=51109767",
+        "domain": "news.ycombinator.com",
+        "score": 607,
+        "descendants": 409,
+        "by": "ex-aws-dude",
+        "tags": [
+          "Ask HN"
+        ]
+      },
+      {
+        "id": 51114459,
+        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+        "domain": "twitter.com",
+        "score": 584,
+        "descendants": 240,
+        "by": "fireflysentinel",
+        "tags": [
+          "AI"
+        ],
+        "summary": "讨论 AI 模型 Claude Opus 5.6 因自身道德判断干扰用户项目进度的争议事件。"
+      },
+      {
+        "id": 51106419,
+        "title": "Europe's Electricity, Live",
+        "url": "https://380kv.eu/",
+        "domain": "380kv.eu",
+        "score": 765,
+        "descendants": 341,
+        "by": "plurby",
+        "tags": [],
+        "summary": "提供欧洲电网实时电力数据监测与能源可视化视图。"
+      },
+      {
+        "id": 51111927,
+        "title": "Happy 17th Birthday to Krebsonsecurity.com",
+        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+        "domain": "krebsonsecurity.com",
+        "score": 293,
+        "descendants": 24,
+        "by": "notfried",
+        "tags": [
+          "Security"
+        ],
+        "summary": "纪念知名安全资讯站点 Krebsonsecurity.com 成立 17 周年。"
+      },
+      {
+        "id": 51073518,
+        "title": "Ttf.wtf – Lying with Ligatures",
+        "url": "https://ttf.wtf/",
+        "domain": "ttf.wtf",
+        "score": 21,
+        "descendants": 9,
+        "by": "beepp",
+        "tags": [],
+        "summary": "探讨字体排印中的连字特性及其在误导性文本呈现中的潜在用法。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 2
+        },
+        {
+          "domain": "adriankrebs.ch",
+          "count": 1
+        },
+        {
+          "domain": "wakefield.co",
+          "count": 1
+        }
+      ],
+      "avg_score": 398,
+      "max_score": {
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "score": 1161
+      },
+      "most_discussed": {
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "comments": 497
+      },
+      "hot_tags": [
+        "Ask HN",
+        "Web",
+        "Security",
+        "AI",
+        "Show HN"
+      ]
+    },
+    "summary": "本期Hacker News焦点聚焦于网络安全与漏洞预警，包括 glibc 关键安全缺陷及企业假期防御措施。同时，社区围绕AI伦理界限、编程面试隐私合规以及技术书单推荐展开了深入讨论。"
   }
 }
