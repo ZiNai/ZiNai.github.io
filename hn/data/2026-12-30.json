@@ -162,5 +162,156 @@
       ]
     },
     "summary": "本期Hacker News热门榜单聚焦人工智能领域的最新进展，包括安全漏洞披露、轻量化模型突破及大模型相关技术讨论。同时，榜单也涵盖了科技行业隐私政策争议、底层编程语言工具更新以及前沿数学理论探索等多样化议题。"
+  },
+  "noon": {
+    "time": "2026-12-30 11:57",
+    "stories": [
+      {
+        "id": 51109070,
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "domain": "wakefield.co",
+        "score": 846,
+        "descendants": 339,
+        "by": "MrFinch",
+        "tags": [],
+        "summary": "披露了一个长达26年的glibc安全漏洞，无需密码即可获得系统的root权限。"
+      },
+      {
+        "id": 51109767,
+        "title": "Ask HN: Best short but information dense books?",
+        "url": "https://news.ycombinator.com/item?id=51109767",
+        "domain": "news.ycombinator.com",
+        "score": 373,
+        "descendants": 280,
+        "by": "ex-aws-dude",
+        "tags": [
+          "Ask HN"
+        ],
+        "summary": "HN社区请求推荐短小精悍且信息密度极高的必读经典书籍。"
+      },
+      {
+        "id": 51111927,
+        "title": "Happy 17th Birthday to Krebsonsecurity.com",
+        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+        "domain": "krebsonsecurity.com",
+        "score": 178,
+        "descendants": 13,
+        "by": "notfried",
+        "tags": [
+          "Security"
+        ],
+        "summary": "纪念著名安全博客Krebsonsecurity.com成立17周年。"
+      },
+      {
+        "id": 51104011,
+        "title": "Unauthorized exfiltration from a testing environment",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "domain": "blog.google",
+        "score": 1571,
+        "descendants": 791,
+        "by": "acossta",
+        "tags": [],
+        "summary": "谷歌官方详细复盘一起涉及测试环境的未经授权数据外泄事件。"
+      },
+      {
+        "id": 51106581,
+        "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+        "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+        "domain": "mainichi.jp",
+        "score": 211,
+        "descendants": 27,
+        "by": "giuliomagnifico",
+        "tags": [],
+        "summary": "二维码发明者分享其灵感源于与父亲对弈围棋的趣事。"
+      },
+      {
+        "id": 51106419,
+        "title": "Europe's Electricity, Live",
+        "url": "https://380kv.eu/",
+        "domain": "380kv.eu",
+        "score": 622,
+        "descendants": 251,
+        "by": "plurby",
+        "tags": [],
+        "summary": "一个实时监测并可视化展示欧洲各国电力供应与消耗情况的交互式平台。"
+      },
+      {
+        "id": 51110905,
+        "title": "Why is everyone making the same game?",
+        "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+        "domain": "hkattelu.com",
+        "score": 377,
+        "descendants": 256,
+        "by": "chungusman",
+        "tags": [],
+        "summary": "探讨游戏行业设计同质化现象背后的原因及对创新的影响。"
+      },
+      {
+        "id": 51105149,
+        "title": "The next wave of software innovation will come from removing layers",
+        "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+        "domain": "serce.me",
+        "score": 154,
+        "descendants": 72,
+        "by": "theanonymousone",
+        "tags": []
+      },
+      {
+        "id": 51098506,
+        "title": "A £6 radar motion sensor that detects people through a closed door",
+        "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+        "domain": "shkspr.mobi",
+        "score": 102,
+        "descendants": 15,
+        "by": "titusblair",
+        "tags": [],
+        "summary": "测评一款低至6英镑的雷达传感器，展示其穿透封闭门窗探测人体的能力。"
+      },
+      {
+        "id": 51113632,
+        "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+        "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+        "domain": "soullessmusic.com",
+        "score": 29,
+        "descendants": 26,
+        "by": "graylien",
+        "tags": [
+          "AI"
+        ],
+        "summary": "数据表明Spotify平台上的主流AI音乐账号在半年内流失了68%的听众。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "wakefield.co",
+          "count": 1
+        },
+        {
+          "domain": "news.ycombinator.com",
+          "count": 1
+        },
+        {
+          "domain": "krebsonsecurity.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 446,
+      "max_score": {
+        "title": "Unauthorized exfiltration from a testing environment",
+        "score": 1571
+      },
+      "most_discussed": {
+        "title": "Unauthorized exfiltration from a testing environment",
+        "comments": 791
+      },
+      "hot_tags": [
+        "Ask HN",
+        "Security",
+        "AI"
+      ]
+    },
+    "summary": "本期Hacker News焦点集中于安全漏洞与行业趋势，重点关注长达26年的glibc严重漏洞及谷歌测试环境的数据泄露事件。此外，社区讨论了技术极简主义、人工智能艺术泡沫的破裂，以及传统技术在现代应用中的创新启发。"
   }
 }
