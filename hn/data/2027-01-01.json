@@ -1,0 +1,158 @@
+{
+  "morning": {
+    "time": "2027-01-01 03:26",
+    "stories": [
+      {
+        "id": 51137223,
+        "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+        "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+        "domain": "github.com",
+        "score": 148,
+        "descendants": 55,
+        "by": "miohtama",
+        "tags": [
+          "AI"
+        ],
+        "summary": "披露新任民主党众议员竞选资金来源与 Anthropic 的关联。"
+      },
+      {
+        "id": 51130170,
+        "title": "Claude Sift Beacon Evidence",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "domain": "github.com",
+        "score": 1283,
+        "descendants": 424,
+        "by": "jacquesm",
+        "tags": [
+          "AI"
+        ],
+        "summary": "分析 Claude 模型的 Sift Beacon 技术及其相关证据。"
+      },
+      {
+        "id": 51133672,
+        "title": "ChatGPT Desktop uploads local code with training and analytics off",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "domain": "mooth.ai",
+        "score": 992,
+        "descendants": 361,
+        "by": "ff00rr",
+        "tags": [
+          "AI"
+        ],
+        "summary": "发现即便关闭训练与分析选项，ChatGPT 桌面端仍会上传本地代码。"
+      },
+      {
+        "id": 51135759,
+        "title": "Most frontier labs are tracking you, and you cannot stop them",
+        "url": "https://awfulaitools.com/blog",
+        "domain": "awfulaitools.com",
+        "score": 311,
+        "descendants": 135,
+        "by": "ajbt200128",
+        "tags": [],
+        "summary": "探讨前沿 AI 实验室难以规避的用户行为跟踪问题。"
+      },
+      {
+        "id": 51135159,
+        "title": "Nimony 6.0.0 – The final evolution of Nim",
+        "url": "https://nimony.org/version_6_0_0.html",
+        "domain": "nimony.org",
+        "score": 86,
+        "descendants": 20,
+        "by": "SJMG",
+        "tags": [],
+        "summary": "Nim 语言演进版本 Nimony 6.0.0 正式发布。"
+      },
+      {
+        "id": 51133629,
+        "title": "Niri 26.12 Released",
+        "url": "https://lwn.net/Articles/1117144/",
+        "domain": "lwn.net",
+        "score": 124,
+        "descendants": 66,
+        "by": "ndr",
+        "tags": [],
+        "summary": "平铺式窗口管理器 Niri 26.12 版本更新发布。"
+      },
+      {
+        "id": 51132881,
+        "title": "\"Good Enough\" Local Inference on Mac",
+        "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+        "domain": "wwws.nightwatchcybersecurity.com",
+        "score": 176,
+        "descendants": 107,
+        "by": "nwcs",
+        "tags": [
+          "AI"
+        ],
+        "summary": "评估并探讨在 Mac 设备上实现“足够好用”的本地 AI 推理方案。"
+      },
+      {
+        "id": 51131787,
+        "title": "Performance Prompts",
+        "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+        "domain": "brendangregg.com",
+        "score": 217,
+        "descendants": 36,
+        "by": "mfrw",
+        "tags": [],
+        "summary": "Brendan Gregg 分享关于大模型性能提示词的优化技巧。"
+      },
+      {
+        "id": 51130763,
+        "title": "Tell HN: Happy New Year",
+        "url": "https://news.ycombinator.com/item?id=51130763",
+        "domain": "news.ycombinator.com",
+        "score": 551,
+        "descendants": 208,
+        "by": "pranshuchittora",
+        "tags": [],
+        "summary": "Hacker News 社区用户的新年祝福与交流帖。"
+      },
+      {
+        "id": 51103500,
+        "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+        "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+        "domain": "petapixel.com",
+        "score": 86,
+        "descendants": 59,
+        "by": "bookofjoe",
+        "tags": [
+          "AI",
+          "Science"
+        ],
+        "summary": "研究人员利用 iPhone 摄像头和 AI 技术通过震动重构黑胶唱片音频。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "mooth.ai",
+          "count": 1
+        },
+        {
+          "domain": "awfulaitools.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 397,
+      "max_score": {
+        "title": "Claude Sift Beacon Evidence",
+        "score": 1283
+      },
+      "most_discussed": {
+        "title": "Claude Sift Beacon Evidence",
+        "comments": 424
+      },
+      "hot_tags": [
+        "AI",
+        "Science"
+      ]
+    },
+    "summary": "本期 Hacker News 焦点高度集中于人工智能领域的隐私安全与企业伦理，多篇热帖揭露了 AI 模型的数据采集行为及实验室的跟踪机制。此外，技术社区还关注了软件开发工具的最新版本发布及本地推理技术的性能优化实践。"
+  }
+}
