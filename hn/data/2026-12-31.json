@@ -310,5 +310,166 @@
       ]
     },
     "summary": "本期 Hacker News 聚焦于前沿技术动态，包括浏览器新进展、AI 模型原理及争议，以及深度的工程实践与硬件研究。整体趋势显示技术社区正持续关注底层架构演进、大模型生态的安全性，以及跨学科的硬核技术探讨。"
+  },
+  "evening": {
+    "time": "2026-12-31 19:43",
+    "stories": [
+      {
+        "id": 51130170,
+        "title": "Claude Sift Beacon Evidence",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "domain": "github.com",
+        "score": 369,
+        "descendants": 144,
+        "by": "jacquesm",
+        "tags": [
+          "AI"
+        ],
+        "summary": "关于 Claude Sift Beacon 证据链的讨论，涉及对模型输出溯源与安全性分析的技术探讨。"
+      },
+      {
+        "id": 51130327,
+        "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+        "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+        "domain": "tamilguardian.com",
+        "score": 160,
+        "descendants": 107,
+        "by": "vrganj",
+        "tags": [
+          "AI"
+        ],
+        "summary": "报道指出斯里兰卡某机构利用 AI 大规模生成仇恨言论并针对英国舆论进行干预的调查。"
+      },
+      {
+        "id": 51130763,
+        "title": "Tell HN: Happy New Year",
+        "url": "https://news.ycombinator.com/item?id=51130763",
+        "domain": "news.ycombinator.com",
+        "score": 102,
+        "descendants": 38,
+        "by": "pranshuchittora",
+        "tags": [],
+        "summary": "Hacker News 社区新年祝贺帖，分享节日氛围与社区交流。"
+      },
+      {
+        "id": 51125724,
+        "title": "Cryptographic Algorithm Transitions",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions",
+        "domain": "csrc.nist.gov",
+        "score": 613,
+        "descendants": 371,
+        "by": "jacobedawson",
+        "tags": [],
+        "summary": "NIST 发布关于加密算法过渡的指南，详细说明了系统升级至后量子加密标准的路径。"
+      },
+      {
+        "id": 51129807,
+        "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+        "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+        "domain": "f-droid.org",
+        "score": 58,
+        "descendants": 10,
+        "by": "_ZeD_",
+        "tags": [
+          "Web",
+          "Open Source"
+        ],
+        "summary": "开源浏览器 Chromium 已正式入驻 F-Droid 应用商店，方便 Android 用户获取。"
+      },
+      {
+        "id": 51120999,
+        "title": "Ladybird is now available for Windows",
+        "url": "https://ladybird.org/posts/windows-alpha/",
+        "domain": "ladybird.org",
+        "score": 1178,
+        "descendants": 543,
+        "by": "frabjoused",
+        "tags": [
+          "AI"
+        ],
+        "summary": "独立浏览器项目 Ladybird 正式发布 Windows 版本，标志着其多平台扩展的关键进展。"
+      },
+      {
+        "id": 51129845,
+        "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+        "url": "https://github.com/sunmodza/picgrep",
+        "domain": "github.com",
+        "score": 52,
+        "descendants": 5,
+        "by": "sunmodza",
+        "tags": [
+          "Show HN"
+        ],
+        "summary": "Picgrep 是一款基于 OCR 和 CLIP 技术的图像搜索工具，支持通过自然语言语义查找图片内容。"
+      },
+      {
+        "id": 51129195,
+        "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+        "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+        "domain": "symbolic.software",
+        "score": 269,
+        "descendants": 99,
+        "by": "rzk",
+        "tags": [
+          "Security"
+        ],
+        "summary": "分析指出 WhatsApp 的元数据收集机制削弱了端到端加密的实际隐私保护效果。"
+      },
+      {
+        "id": 51127216,
+        "title": "Computer, Please",
+        "url": "https://computerplease.dev/",
+        "domain": "computerplease.dev",
+        "score": 239,
+        "descendants": 73,
+        "by": "handfuloflight",
+        "tags": [],
+        "summary": "讨论通过类科幻的“计算机交互”方式实现更高效的个人计算辅助体验。"
+      },
+      {
+        "id": 51120843,
+        "title": "Shrooms.md – recreational drugs for your agent",
+        "url": "https://github.com/xraymemory/shrooms.md",
+        "domain": "github.com",
+        "score": 599,
+        "descendants": 175,
+        "by": "idempotent_",
+        "tags": [],
+        "summary": "介绍 Shrooms.md 项目，旨在为 AI Agent 提供增强型的记忆与行为控制机制。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 3
+        },
+        {
+          "domain": "tamilguardian.com",
+          "count": 1
+        },
+        {
+          "domain": "news.ycombinator.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 364,
+      "max_score": {
+        "title": "Ladybird is now available for Windows",
+        "score": 1178
+      },
+      "most_discussed": {
+        "title": "Ladybird is now available for Windows",
+        "comments": 543
+      },
+      "hot_tags": [
+        "AI",
+        "Web",
+        "Open Source",
+        "Show HN",
+        "Security"
+      ]
+    },
+    "summary": "今日 Hacker News 社区热点集中在 AI 工具开发、隐私安全与浏览器技术演进。技术讨论涵盖了从算法加密标准、AI 代理增强到开源浏览器跨平台移植等前沿进展，同时也关注了 AI 生成内容在舆论安全领域的负面挑战。"
   }
 }
