@@ -160,5 +160,155 @@
       ]
     },
     "summary": "今日Hacker News讨论焦点集中在技术基建与安全隐私，包括独立浏览器Ladybird对Windows的支持及企业级软件安全风险的警示。同时，社区关注AI技术的直观解释，以及职场与开发环境安全实践等话题。"
+  },
+  "noon": {
+    "time": "2026-12-31 12:06",
+    "stories": [
+      {
+        "id": 51125724,
+        "title": "NIST – Cryptographic Algorithm Transitions",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions",
+        "domain": "csrc.nist.gov",
+        "score": 399,
+        "descendants": 233,
+        "by": "jacobedawson",
+        "tags": [],
+        "summary": "NIST 发布了关于加密算法过渡的最新指南，旨在引导技术界向抗量子密码架构演进。"
+      },
+      {
+        "id": 51120999,
+        "title": "Ladybird is now available for Windows",
+        "url": "https://ladybird.org/posts/windows-alpha/",
+        "domain": "ladybird.org",
+        "score": 995,
+        "descendants": 472,
+        "by": "frabjoused",
+        "tags": [
+          "AI"
+        ],
+        "summary": "全新独立浏览器 Ladybird 正式宣布支持 Windows 平台，提供不依赖现有主流内核的浏览体验。"
+      },
+      {
+        "id": 51120884,
+        "title": "How LLMs work, an intuitive and visual guide",
+        "url": "https://www.jonathanlhuang.com/llms/",
+        "domain": "jonathanlhuang.com",
+        "score": 831,
+        "descendants": 177,
+        "by": "jonathanhuang",
+        "tags": [
+          "AI"
+        ],
+        "summary": "通过直观的可视化图解，深入浅出地解释了大语言模型（LLM）的工作原理与数学基础。"
+      },
+      {
+        "id": 51120890,
+        "title": "Vegetables are now half as nutritious than 60 years ago",
+        "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+        "domain": "independent.co.uk",
+        "score": 235,
+        "descendants": 99,
+        "by": "Tomte",
+        "tags": [],
+        "summary": "探讨现代农业生产中蔬菜营养价值相比 60 年前大幅下降的科学原因与社会影响。"
+      },
+      {
+        "id": 51127216,
+        "title": "Computer, Please",
+        "url": "https://computerplease.dev/",
+        "domain": "computerplease.dev",
+        "score": 56,
+        "descendants": 29,
+        "by": "handfuloflight",
+        "tags": [],
+        "summary": "通过模拟“计算机”交互界面，探索人机交互的新范式与实验性功能设计。"
+      },
+      {
+        "id": 51127182,
+        "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+        "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+        "domain": "reddit.com",
+        "score": 191,
+        "descendants": 47,
+        "by": "devy",
+        "tags": [
+          "AI"
+        ],
+        "summary": "讨论有关 Anthropic 模型数据监控争议的最新动态，引发关于 AI 公司透明度与隐私权的讨论。"
+      },
+      {
+        "id": 51125212,
+        "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+        "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+        "domain": "nickdrozd.github.io",
+        "score": 126,
+        "descendants": 41,
+        "by": "nickdrozd",
+        "tags": [],
+        "summary": "探讨数学中超大数增长率的概念，分析 Busy Beaver 函数的复杂度与逻辑极限。"
+      },
+      {
+        "id": 51121362,
+        "title": "Down the USB-C rabbit hole",
+        "url": "https://chuck.is/usb-c/",
+        "domain": "chuck.is",
+        "score": 352,
+        "descendants": 217,
+        "by": "speckx",
+        "tags": [],
+        "summary": "深入解析 USB-C 接口的复杂标准与协议架构，揭示其物理接口与逻辑通信背后的技术坑位。"
+      },
+      {
+        "id": 51120843,
+        "title": "Shrooms.md – recreational drugs for your agent",
+        "url": "https://github.com/xraymemory/shrooms.md",
+        "domain": "github.com",
+        "score": 444,
+        "descendants": 143,
+        "by": "idempotent_",
+        "tags": [],
+        "summary": "一个名为 Shrooms.md 的开源项目，旨在为 AI Agent 框架提供用于实验与增强的工具库。"
+      },
+      {
+        "id": 51116563,
+        "title": "Why I love Julia",
+        "url": "https://blog.ofdisorder.de/blogs/006.html",
+        "domain": "blog.ofdisorder.de",
+        "score": 85,
+        "descendants": 31,
+        "by": "ndr",
+        "tags": [],
+        "summary": "作者基于个人开发实践，分享使用 Julia 语言进行高性能计算与科学编程的心得体会。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "csrc.nist.gov",
+          "count": 1
+        },
+        {
+          "domain": "ladybird.org",
+          "count": 1
+        },
+        {
+          "domain": "jonathanlhuang.com",
+          "count": 1
+        }
+      ],
+      "avg_score": 371,
+      "max_score": {
+        "title": "Ladybird is now available for Windows",
+        "score": 995
+      },
+      "most_discussed": {
+        "title": "Ladybird is now available for Windows",
+        "comments": 472
+      },
+      "hot_tags": [
+        "AI"
+      ]
+    },
+    "summary": "本期 Hacker News 聚焦于前沿技术动态，包括浏览器新进展、AI 模型原理及争议，以及深度的工程实践与硬件研究。整体趋势显示技术社区正持续关注底层架构演进、大模型生态的安全性，以及跨学科的硬核技术探讨。"
   }
 }
