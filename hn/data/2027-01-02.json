@@ -1,0 +1,155 @@
+{
+  "morning": {
+    "time": "2027-01-02 03:23",
+    "stories": [
+      {
+        "id": 51148915,
+        "title": "TRELLIS.3",
+        "url": "https://microsoft.github.io/TRELLIS.3/",
+        "domain": "microsoft.github.io",
+        "score": 259,
+        "descendants": 95,
+        "by": "lasajar",
+        "tags": [],
+        "summary": "微软发布Trellis.3，展示了其在生成式模型与构建工具领域的新技术进展。"
+      },
+      {
+        "id": 51150192,
+        "title": "OoOpsie: A new project from Matt Godbolt",
+        "url": "https://ooopsie.dev/#program=sum-array",
+        "domain": "ooopsie.dev",
+        "score": 77,
+        "descendants": 7,
+        "by": "gidellav",
+        "tags": [],
+        "summary": "用户反馈Claude模型在实现用户追踪功能方面表现得比以往更加激进。"
+      },
+      {
+        "id": 51146184,
+        "title": "localhost has automatic subdomains",
+        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+        "domain": "charemza.name",
+        "score": 664,
+        "descendants": 145,
+        "by": "michalc",
+        "tags": [
+          "AI"
+        ],
+        "summary": "深度解析localhost如何支持自动子域名的原理及其在本地开发中的应用。"
+      },
+      {
+        "id": 51147917,
+        "title": "What if the bottleneck is software demand, not supply?",
+        "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+        "domain": "codemanship.wordpress.com",
+        "score": 191,
+        "descendants": 215,
+        "by": "lokicik",
+        "tags": [],
+        "summary": "探讨软件行业目前的瓶颈是否在于需求侧而非供应侧，引发了关于软件市场饱和的思考。"
+      },
+      {
+        "id": 51148557,
+        "title": "Newer Claude seems more willing to implement user tracking",
+        "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+        "domain": "lesswrong.com",
+        "score": 122,
+        "descendants": 33,
+        "by": "ModelForge",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 51150413,
+        "title": "Travis CI shutting down by July 2027",
+        "url": "https://news.ycombinator.com/item?id=51150413",
+        "domain": "news.ycombinator.com",
+        "score": 51,
+        "descendants": 9,
+        "by": "smsm42",
+        "tags": [],
+        "summary": "老牌持续集成服务商Travis CI宣布将于2027年7月正式关闭。"
+      },
+      {
+        "id": 51148479,
+        "title": "Chongqing on Cyberpunk 35mm",
+        "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+        "domain": "shellzine.net",
+        "score": 114,
+        "descendants": 20,
+        "by": "zdw",
+        "tags": [],
+        "summary": "通过35mm胶片摄影镜头，展现重庆独特的赛博朋克城市景观。"
+      },
+      {
+        "id": 51111830,
+        "title": "The Bell: A Muon Detecting Christmas Ornament",
+        "url": "https://github.com/idlehandsdev/the-bell",
+        "domain": "github.com",
+        "score": 55,
+        "descendants": 3,
+        "by": "mottiden",
+        "tags": [],
+        "summary": "一个结合物理学探测功能的开源圣诞装饰品，能实时监测μ子。"
+      },
+      {
+        "id": 51147592,
+        "title": "Public Domain Day 2027 in Literature",
+        "url": "https://standardebooks.org/blog/public-domain-day-2027",
+        "domain": "standardebooks.org",
+        "score": 119,
+        "descendants": 25,
+        "by": "contact9879",
+        "tags": [
+          "AI"
+        ],
+        "summary": "盘点2027年进入公共领域的文学作品，以及标准电子书项目对此的整理工作。"
+      },
+      {
+        "id": 51146328,
+        "title": "Ask HN: What career will you switch to when AI replaces developers?",
+        "url": "https://news.ycombinator.com/item?id=51146328",
+        "domain": "news.ycombinator.com",
+        "score": 153,
+        "descendants": 332,
+        "by": "DGAP",
+        "tags": [
+          "AI",
+          "Ask HN"
+        ],
+        "summary": "HN社区热议话题，探讨当AI全面替代开发工作后，程序员职业转型的可行方向。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "news.ycombinator.com",
+          "count": 2
+        },
+        {
+          "domain": "microsoft.github.io",
+          "count": 1
+        },
+        {
+          "domain": "ooopsie.dev",
+          "count": 1
+        }
+      ],
+      "avg_score": 180,
+      "max_score": {
+        "title": "localhost has automatic subdomains",
+        "score": 664
+      },
+      "most_discussed": {
+        "title": "Ask HN: What career will you switch to when AI replaces developers?",
+        "comments": 332
+      },
+      "hot_tags": [
+        "AI",
+        "Ask HN"
+      ]
+    },
+    "summary": "本期Hacker News焦点在于技术基础设施与AI影响的深度讨论。热门话题涵盖了微软的开源工具、浏览器底层机制的探索，以及开发者社区对AI替代效应及软件开发模式演变的持续焦虑。"
+  }
+}
