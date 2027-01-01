@@ -304,5 +304,156 @@
       ]
     },
     "summary": "本期Hacker News焦点集中在AI模型与技术工具的演进，包括超大规模开源模型River-1-Base的发布及Claude系列工具的争议。此外，内容涵盖了数学历史、学术回顾以及关于工作效率与安全工具的实用讨论，展现了开发者社区对AI应用深度和技术实务的持续关注。"
+  },
+  "evening": {
+    "time": "2027-01-01 19:57",
+    "stories": [
+      {
+        "id": 51143884,
+        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+        "url": "https://github.com/openai/codex/issues/71902",
+        "domain": "github.com",
+        "score": 454,
+        "descendants": 116,
+        "by": "aiunpacks",
+        "tags": [],
+        "summary": "Codex Desktop被曝即便在禁用分析功能后，仍会将原始Git差异数据发送至后端。"
+      },
+      {
+        "id": 51137492,
+        "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+        "url": "https://thelastshelf.org/",
+        "domain": "thelastshelf.org",
+        "score": 627,
+        "descendants": 124,
+        "by": "rzk",
+        "tags": [],
+        "summary": "介绍一个旨在实现Anna's Archive去中心化存储与访问的全新架构项目。"
+      },
+      {
+        "id": 51143406,
+        "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+        "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+        "domain": "floodlightnews.org",
+        "score": 222,
+        "descendants": 66,
+        "by": "Jimmc414",
+        "tags": [],
+        "summary": "调查显示陶氏化学向密西西比河排放了创纪录的疑似致癌毒素。"
+      },
+      {
+        "id": 51144190,
+        "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+        "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+        "domain": "aaddrick.com",
+        "score": 87,
+        "descendants": 24,
+        "by": "felineflock",
+        "tags": [],
+        "summary": "亚马逊在售的一款儿童玩具手机被发现内置秘密程序，可擅自联网并发送短信。"
+      },
+      {
+        "id": 51136885,
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "url": "https://river.ai/river-1-base",
+        "domain": "river.ai",
+        "score": 892,
+        "descendants": 222,
+        "by": "jasondavies",
+        "tags": [
+          "AI"
+        ],
+        "summary": "River-1-Base开源模型发布，参数量达到2.66万亿，引发开发者对其性能的关注。"
+      },
+      {
+        "id": 51139671,
+        "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+        "url": "https://news.ycombinator.com/item?id=51139671",
+        "domain": "news.ycombinator.com",
+        "score": 676,
+        "descendants": 492,
+        "by": "matt3210",
+        "tags": [],
+        "summary": "社区热议Opus 5.5版本更新中激进的许可证验证机制带来的合规与使用困扰。"
+      },
+      {
+        "id": 51114427,
+        "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+        "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+        "domain": "apnews.com",
+        "score": 86,
+        "descendants": 26,
+        "by": "1659447091",
+        "tags": [
+          "AI"
+        ],
+        "summary": "亚利桑那州再次发现美洲豹踪迹，为该物种在美国领土的复苏增添了新希望。"
+      },
+      {
+        "id": 51139122,
+        "title": "Squid reveal a different evolutionary route to complex nervous systems",
+        "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+        "domain": "scitechdaily.com",
+        "score": 123,
+        "descendants": 16,
+        "by": "momentmaker",
+        "tags": [],
+        "summary": "科学研究表明，鱿鱼的神经系统演化路径与脊椎动物截然不同，展现了复杂生物的独特性。"
+      },
+      {
+        "id": 51136895,
+        "title": "Bliss lies on the other side of boredom",
+        "url": "https://www.henrikkarlsson.xyz/p/boredom",
+        "domain": "henrikkarlsson.xyz",
+        "score": 156,
+        "descendants": 23,
+        "by": "saikatsg",
+        "tags": [],
+        "summary": "探讨通过拥抱无聊来克服分心、实现创造性心流的心理学观点。"
+      },
+      {
+        "id": 51145206,
+        "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+        "url": "https://github.com/ianchitdas/Cadence",
+        "domain": "github.com",
+        "score": 6,
+        "descendants": 0,
+        "by": "anchit555",
+        "tags": [
+          "Show HN"
+        ],
+        "summary": "一款无需滚动、能在一张屏幕上完整展示全年计划的极简日历工具。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "github.com",
+          "count": 2
+        },
+        {
+          "domain": "thelastshelf.org",
+          "count": 1
+        },
+        {
+          "domain": "floodlightnews.org",
+          "count": 1
+        }
+      ],
+      "avg_score": 333,
+      "max_score": {
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "score": 892
+      },
+      "most_discussed": {
+        "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+        "comments": 492
+      },
+      "hot_tags": [
+        "AI",
+        "Show HN"
+      ]
+    },
+    "summary": "今日Hacker News讨论焦点集中在技术安全与伦理问题上，包括Codex与玩具产品的隐私监控风险，以及对开源模型的发展与商业软件合规性的关注。此外，环境生态保护、科学发现及生产力工具等话题也引发了用户的广泛探讨。"
   }
 }
