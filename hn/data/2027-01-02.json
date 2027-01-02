@@ -151,5 +151,165 @@
       ]
     },
     "summary": "本期Hacker News焦点在于技术基础设施与AI影响的深度讨论。热门话题涵盖了微软的开源工具、浏览器底层机制的探索，以及开发者社区对AI替代效应及软件开发模式演变的持续焦虑。"
+  },
+  "noon": {
+    "time": "2027-01-02 11:54",
+    "stories": [
+      {
+        "id": 51155532,
+        "title": "Stewart Brand has died",
+        "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+        "domain": "nytimes.com",
+        "score": 57,
+        "descendants": 9,
+        "by": "loganfrederick",
+        "tags": [],
+        "summary": "传奇作家、生态学家及《全球概览》创始人 Stewart Brand 去世，享年 86 岁。"
+      },
+      {
+        "id": 51147014,
+        "title": "Ask HN: What tools are you using to avoid AI lock in?",
+        "url": "https://news.ycombinator.com/item?id=51147014",
+        "domain": "news.ycombinator.com",
+        "score": 376,
+        "descendants": 332,
+        "by": "newswangerd",
+        "tags": [
+          "AI",
+          "Ask HN"
+        ],
+        "summary": "开发者们热议如何通过本地化工具和开源方案减少对特定 AI 厂商的依赖。"
+      },
+      {
+        "id": 51154827,
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "domain": "simonwillison.net",
+        "score": 80,
+        "descendants": 26,
+        "by": "simonw",
+        "tags": [
+          "AI"
+        ],
+        "summary": "作者分析认为 2026 年 LLM 的核心将从单纯的模型转向自动化的工具执行循环。"
+      },
+      {
+        "id": 51148915,
+        "title": "TRELLIS.3",
+        "url": "https://microsoft.github.io/TRELLIS.3/",
+        "domain": "microsoft.github.io",
+        "score": 720,
+        "descendants": 240,
+        "by": "lasajar",
+        "tags": [],
+        "summary": "微软发布 TRELLIS.3，展示了高效的 3D 生成与建模能力。"
+      },
+      {
+        "id": 51146566,
+        "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+        "url": "https://ooopsie.dev/",
+        "domain": "ooopsie.dev",
+        "score": 189,
+        "descendants": 99,
+        "by": "mattgodbolt",
+        "tags": [
+          "Python",
+          "Show HN"
+        ],
+        "summary": "一款交互式的 CPU 乱序执行流水线模拟器，旨在帮助开发者直观理解底层硬件行为。"
+      },
+      {
+        "id": 51092557,
+        "title": "Vim flaw allows Linux, macOS command execution when opening files",
+        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+        "domain": "github.com",
+        "score": 151,
+        "descendants": 40,
+        "by": "wondersky",
+        "tags": [
+          "Systems"
+        ],
+        "summary": "Vim 存在严重的命令执行漏洞，攻击者可通过恶意文件在 Linux 和 macOS 上远程执行指令。"
+      },
+      {
+        "id": 51151577,
+        "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+        "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+        "domain": "blog.archive.org",
+        "score": 175,
+        "descendants": 58,
+        "by": "ChrisArchitect",
+        "tags": [],
+        "summary": "互联网档案馆整理并发布了 1931 年版《烹饪之乐》的电子书格式，适配手机和阅读器。"
+      },
+      {
+        "id": 51155182,
+        "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+        "url": "https://www.petervijeh.com/projects/iran-strike",
+        "domain": "petervijeh.com",
+        "score": 141,
+        "descendants": 62,
+        "by": "p-s-v",
+        "tags": [],
+        "summary": "数据分析指出在伊朗空袭前夕，数百个异常账户在 Polymarket 上进行了可疑的精准押注。"
+      },
+      {
+        "id": 51146184,
+        "title": "localhost has automatic subdomains",
+        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+        "domain": "charemza.name",
+        "score": 918,
+        "descendants": 203,
+        "by": "michalc",
+        "tags": [
+          "AI"
+        ],
+        "summary": "深度解析 localhost 如何在操作系统层面自动支持子域名，并讨论其背后的网络逻辑。"
+      },
+      {
+        "id": 51147917,
+        "title": "What if the bottleneck is software demand, not supply?",
+        "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+        "domain": "codemanship.wordpress.com",
+        "score": 510,
+        "descendants": 473,
+        "by": "lokicik",
+        "tags": [],
+        "summary": "探讨软件行业当前面临的真正瓶颈可能是需求方的各种掣肘，而非单纯的开发供给不足。"
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "nytimes.com",
+          "count": 1
+        },
+        {
+          "domain": "news.ycombinator.com",
+          "count": 1
+        },
+        {
+          "domain": "simonwillison.net",
+          "count": 1
+        }
+      ],
+      "avg_score": 332,
+      "max_score": {
+        "title": "localhost has automatic subdomains",
+        "score": 918
+      },
+      "most_discussed": {
+        "title": "What if the bottleneck is software demand, not supply?",
+        "comments": 473
+      },
+      "hot_tags": [
+        "AI",
+        "Ask HN",
+        "Python",
+        "Show HN",
+        "Systems"
+      ]
+    },
+    "summary": "今日 Hacker News 焦点集中在 AI 生态的演进与反思，包括模型工具化趋势及对 AI 依赖的忧虑。同时，技术社区对网络基础设施（localhost）、开源安全漏洞以及科技界重要人物的逝世保持高度关注。"
   }
 }
