@@ -311,5 +311,150 @@
       ]
     },
     "summary": "今日 Hacker News 焦点集中在 AI 生态的演进与反思，包括模型工具化趋势及对 AI 依赖的忧虑。同时，技术社区对网络基础设施（localhost）、开源安全漏洞以及科技界重要人物的逝世保持高度关注。"
+  },
+  "evening": {
+    "time": "2027-01-02 18:57",
+    "stories": [
+      {
+        "id": 51155532,
+        "title": "Stewart Brand has died",
+        "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+        "domain": "nytimes.com",
+        "score": 551,
+        "descendants": 98,
+        "by": "loganfrederick",
+        "tags": []
+      },
+      {
+        "id": 51156787,
+        "title": "Blood language: More sweat and tears than proper benchmarking",
+        "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+        "domain": "gist.github.com",
+        "score": 259,
+        "descendants": 111,
+        "by": "ai_critic",
+        "tags": []
+      },
+      {
+        "id": 51157653,
+        "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+        "url": "https://font.subf.dev/?v=8",
+        "domain": "font.subf.dev",
+        "score": 73,
+        "descendants": 23,
+        "by": "gpessia",
+        "tags": [
+          "Science",
+          "Open Source"
+        ]
+      },
+      {
+        "id": 51147014,
+        "title": "Ask HN: What tools are you using to avoid AI lock in?",
+        "url": "https://news.ycombinator.com/item?id=51147014",
+        "domain": "news.ycombinator.com",
+        "score": 569,
+        "descendants": 500,
+        "by": "newswangerd",
+        "tags": [
+          "AI",
+          "Ask HN"
+        ]
+      },
+      {
+        "id": 51156201,
+        "title": "StarCraft Ghost Full Game Restored (Mostly)",
+        "url": "https://ghost.hack.build",
+        "domain": "ghost.hack.build",
+        "score": 186,
+        "descendants": 60,
+        "by": "virgilvox",
+        "tags": []
+      },
+      {
+        "id": 51122560,
+        "title": "3D printing: How we print our own server parts",
+        "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+        "domain": "hetzner.com",
+        "score": 141,
+        "descendants": 67,
+        "by": "_____k",
+        "tags": []
+      },
+      {
+        "id": 51154827,
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "domain": "simonwillison.net",
+        "score": 277,
+        "descendants": 137,
+        "by": "simonw",
+        "tags": [
+          "AI"
+        ]
+      },
+      {
+        "id": 51130398,
+        "title": "How many hours does it take to make a friend?",
+        "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+        "domain": "journals.sagepub.com",
+        "score": 63,
+        "descendants": 26,
+        "by": "AFF87",
+        "tags": []
+      },
+      {
+        "id": 51148915,
+        "title": "TRELLIS.3",
+        "url": "https://microsoft.github.io/TRELLIS.3/",
+        "domain": "microsoft.github.io",
+        "score": 805,
+        "descendants": 253,
+        "by": "lasajar",
+        "tags": []
+      },
+      {
+        "id": 51126426,
+        "title": "My 250-kilowatt home radar system",
+        "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+        "domain": "beala.substack.com",
+        "score": 59,
+        "descendants": 5,
+        "by": "beala",
+        "tags": []
+      }
+    ],
+    "insights": {
+      "top_domains": [
+        {
+          "domain": "nytimes.com",
+          "count": 1
+        },
+        {
+          "domain": "gist.github.com",
+          "count": 1
+        },
+        {
+          "domain": "font.subf.dev",
+          "count": 1
+        }
+      ],
+      "avg_score": 298,
+      "max_score": {
+        "title": "TRELLIS.3",
+        "score": 805
+      },
+      "most_discussed": {
+        "title": "Ask HN: What tools are you using to avoid AI lock in?",
+        "comments": 500
+      },
+      "hot_tags": [
+        "AI",
+        "Science",
+        "Open Source",
+        "Ask HN"
+      ]
+    },
+    "summary": ""
   }
 }
